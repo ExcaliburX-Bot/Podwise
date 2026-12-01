@@ -1,14 +1,40 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-11-30 06:19  
+> 📅 **更新时间**: 2026-12-01 01:07  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招
+### 1. 第3220期:A guide to winter wellbeing
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIDoO4BZ2ABHxgQUC6jJE.m4a?channel=rss&album_id=14812466&track_id=1036258578&uid=83949625&jt=https://podcast.xmcdn.com/storages/3e43-audiofreehighqps/8B/C8/GKwRIDoO4BZ2ABHxgQUC6jJE.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. Vol.363 手机上瘾：想健康地用手机，现在还来得及吗？
+
+**播客**: 文化有限
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEO4xZxAuZOXgUEirBi.m4a?channel=rss&album_id=29887212&track_id=1036733802&uid=68693381&jt=https://podcast.xmcdn.com/storages/c289-audiofreehighqps/30/EA/GKwRIUEO4xZxAuZOXgUEirBi.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 3. 191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招
 
 **播客**: 晚点聊 LateTalk
 
@@ -21,7 +47,7 @@
 
 ---
 
-### 2. 11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！
+### 4. 11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！
 
 **播客**: Vibration 歪波音室
 
@@ -34,20 +60,7 @@
 
 ---
 
-### 3. 第3219期:UK doctors to trial new blood test for cancer
-
-**播客**: 英语每日一听 | 每天少于5分钟
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJEO4BPVAAXi2wUC6H2_.m4a?channel=rss&album_id=14812466&track_id=1036256637&uid=83949625&jt=https://podcast.xmcdn.com/storages/3534-audiofreehighqps/70/64/GKwRIJEO4BPVAAXi2wUC6H2_.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 4. 479: Little War on the Prairie
+### 5. 479: Little War on the Prairie
 
 **播客**: This American Life
 
@@ -60,7 +73,20 @@
 
 ---
 
-### 5. BYM357｜后会友期：脆弱之时我们不恨敌人，只恨爱人
+### 6. E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
+
+**播客**: 硅谷101
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 7. BYM357｜后会友期：脆弱之时我们不恨敌人，只恨爱人
 
 **播客**: Blow Your Mind (BYM S02)
 
@@ -73,7 +99,20 @@
 
 ---
 
-### 6. The economics of podcasting and NPR+
+### 8. 153 ✪ 从互联网到线下连锁：一家上市公司的二次创业——用信任破局复杂服务
+
+**播客**: 疯投圈
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep153.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 9. The economics of podcasting and NPR+
 
 **播客**: Planet Money
 
@@ -86,54 +125,15 @@
 
 ---
 
-### 7. S8 Vol.33 复盘AI时代的攻击链：币安63亿美元是怎么丢的？
+### 10. 极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37
 
-**播客**: 创业内幕 Startup Insider
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIaIO3bJAAZt73wUBoqxW.m4a?channel=rss&album_id=20119986&track_id=1035763413&uid=103704303&jt=https://podcast.xmcdn.com/storages/8c6d-audiofreehighqps/BB/62/GKwRIaIO3bJAAZt73wUBoqxW.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 8. 69 生命里那些虚惊一场：命运如何温柔地放过了我们？
-
-**播客**: 放学以后After school
+**播客**: What's Next｜科技早知道
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://anchor.fm/s/81d05f80/podcast/play/129976179/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F9df51ffe-fa43-00f1-f885-5472f5f81dba.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. Vol.362 万历十五年：大失败时代的人还能拿到大结果吗？
-
-**播客**: 文化有限
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIW4O2aT_A_VjHwT_4dVr.m4a?channel=rss&album_id=29887212&track_id=1034860419&uid=68693381&jt=https://podcast.xmcdn.com/storages/4332-audiofreehighqps/1B/D4/GKwRIW4O2aT_A_VjHwT_4dVr.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 【随机波动182】谈《可能的爱》：电影作为一个开罐器
-
-**播客**: 随机波动StochasticVolatility
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/13a7787b-5312-459b-a8c9-26d07e709f2a.mp3)
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/a2f80cf4-a36c-4650-9801-56e2049fdc08.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
