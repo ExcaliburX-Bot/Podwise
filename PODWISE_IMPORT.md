@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-01 01:07:19
+> 📅 生成时间: 2026-12-02 01:16:21
 > 📊 总计: 10 个播客
 
 ---
@@ -19,7 +19,7 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3220期:A guide to winter wellbeing
+### 1. 第3221期:Zelenskyy expressed strong dissatisfaction with the United States
 
 **播客名称**: 英语每日一听 | 每天少于5分钟
 
@@ -27,7 +27,7 @@
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIDoO4BZ2ABHxgQUC6jJE.m4a?channel=rss&album_id=14812466&track_id=1036258578&uid=83949625&jt=https://podcast.xmcdn.com/storages/3e43-audiofreehighqps/8B/C8/GKwRIDoO4BZ2ABHxgQUC6jJE.m4a
+https://jt.ximalaya.com//GKwRIW4O4EDWABFEOQUDBBq4.m4a?channel=rss&album_id=14812466&track_id=1036278056&uid=83949625&jt=https://podcast.xmcdn.com/storages/f4b2-audiofreehighqps/D9/A7/GKwRIW4O4EDWABFEOQUDBBq4.m4a
 ```
 
 **导入状态**: ⬜ 待导入
@@ -39,14 +39,95 @@ https://jt.ximalaya.com//GKwRIDoO4BZ2ABHxgQUC6jJE.m4a?channel=rss&album_id=14812
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIDoO4BZ2ABHxgQUC6jJE.m4a?channel=rss&album_id=14812466&track_id=1036258578&uid=83949625&jt=https://podcast.xmcdn.com/storages/3e43-audiofreehighqps/8B/C8/GKwRIDoO4BZ2ABHxgQUC6jJE.m4a
+https://jt.ximalaya.com//GKwRIW4O4EDWABFEOQUDBBq4.m4a?channel=rss&album_id=14812466&track_id=1036278056&uid=83949625&jt=https://podcast.xmcdn.com/storages/f4b2-audiofreehighqps/D9/A7/GKwRIW4O4EDWABFEOQUDBBq4.m4a
 ```
 
 </details>
 
 ---
 
-### 2. Vol.363 手机上瘾：想健康地用手机，现在还来得及吗？
+### 2. E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业
+
+**播客名称**: 硅谷101
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/d7fb0d26-b036-4b72-89db-cbe5babc3e57.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/d7fb0d26-b036-4b72-89db-cbe5babc3e57.mp3
+```
+
+</details>
+
+---
+
+### 3. BYM 358｜纪录片 you can see everything
+
+**播客名称**: Blow Your Mind (BYM S02)
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a
+```
+
+</details>
+
+---
+
+### 4. 孙晓凡：在日常的细流中，拼贴不宏大的爱
+
+**播客名称**: 周末变奏 Key Change
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4OTU0MCwidCI6MX0.fwGSSgo0LROjNmC8bJI4p-A0W1k/keychangefm/8203887421_240255.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4OTU0MCwidCI6MX0.fwGSSgo0LROjNmC8bJI4p-A0W1k/keychangefm/8203887421_240255.mp3
+```
+
+</details>
+
+---
+
+### 5. Vol.363 手机上瘾：想健康地用手机，现在还来得及吗？
 
 **播客名称**: 文化有限
 
@@ -73,34 +154,7 @@ https://jt.ximalaya.com//GKwRIUEO4xZxAuZOXgUEirBi.m4a?channel=rss&album_id=29887
 
 ---
 
-### 3. 191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招
-
-**播客名称**: 晚点聊 LateTalk
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/3dfdbeaa-042f-4374-932f-49e16034e493.mp3
-```
-
-</details>
-
----
-
-### 4. 11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！
+### 6. 11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！
 
 **播客名称**: Vibration 歪波音室
 
@@ -127,7 +181,7 @@ https://tk.wavpub.com/WPTK_DkmA6lFUZqq5CAUr.m4a
 
 ---
 
-### 5. 479: Little War on the Prairie
+### 7. 479: Little War on the Prairie
 
 **播客名称**: This American Life
 
@@ -154,88 +208,7 @@ https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audi
 
 ---
 
-### 6. E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美
-
-**播客名称**: 硅谷101
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/9bea3e0f-8ae1-4832-a35a-cf4fd14608e1.mp3
-```
-
-</details>
-
----
-
-### 7. BYM357｜后会友期：脆弱之时我们不恨敌人，只恨爱人
-
-**播客名称**: Blow Your Mind (BYM S02)
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIRwO3_SEAP2phAUC0qCD.m4a?channel=rss&album_id=6990384&track_id=1036228517&uid=43720750&jt=https://podcast.xmcdn.com/storages/d962-audiofreehighqps/92/AD/GKwRIRwO3_SEAP2phAUC0qCD.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIRwO3_SEAP2phAUC0qCD.m4a?channel=rss&album_id=6990384&track_id=1036228517&uid=43720750&jt=https://podcast.xmcdn.com/storages/d962-audiofreehighqps/92/AD/GKwRIRwO3_SEAP2phAUC0qCD.m4a
-```
-
-</details>
-
----
-
-### 8. 153 ✪ 从互联网到线下连锁：一家上市公司的二次创业——用信任破局复杂服务
-
-**播客名称**: 疯投圈
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://rio.xyzcdn.net/crazycapital/ep153.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://rio.xyzcdn.net/crazycapital/ep153.mp3
-```
-
-</details>
-
----
-
-### 9. The economics of podcasting and NPR+
+### 8. The economics of podcasting and NPR+
 
 **播客名称**: Planet Money
 
@@ -262,7 +235,7 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 ---
 
-### 10. 极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37
+### 9. 极端年代：万亿市值、AI 泡沫与资本的信仰｜2026 科技股复盘 S10E37
 
 **播客名称**: What's Next｜科技早知道
 
@@ -283,6 +256,33 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/a2f8
 音频链接（点击复制）:
 ```
 https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/a2f80cf4-a36c-4650-9801-56e2049fdc08.mp3
+```
+
+</details>
+
+---
+
+### 10. S8 Vol.33 复盘AI时代的攻击链：币安63亿美元是怎么丢的？
+
+**播客名称**: 创业内幕 Startup Insider
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIaIO3bJAAZt73wUBoqxW.m4a?channel=rss&album_id=20119986&track_id=1035763413&uid=103704303&jt=https://podcast.xmcdn.com/storages/8c6d-audiofreehighqps/BB/62/GKwRIaIO3bJAAZt73wUBoqxW.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIaIO3bJAAZt73wUBoqxW.m4a?channel=rss&album_id=20119986&track_id=1035763413&uid=103704303&jt=https://podcast.xmcdn.com/storages/8c6d-audiofreehighqps/BB/62/GKwRIaIO3bJAAZt73wUBoqxW.m4a
 ```
 
 </details>
