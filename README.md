@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-04 07:31  
+> 📅 **更新时间**: 2026-12-04 20:20  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？
+### 1. 第3223期:SpaceX will launch 1 million data centers into space
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIDoO4EOhAA-hqAUDBpH6.m4a?channel=rss&album_id=14812466&track_id=1036279674&uid=83949625&jt=https://podcast.xmcdn.com/storages/ce21-audiofreehighqps/39/BC/GKwRIDoO4EOhAA-hqAUDBpH6.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？
 
 **播客**: 创业内幕 Startup Insider
 
@@ -21,7 +34,7 @@
 
 ---
 
-### 2. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
+### 3. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
 
 **播客**: 晚点聊 LateTalk
 
@@ -34,7 +47,7 @@
 
 ---
 
-### 3. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
+### 4. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
 
 **播客**: What's Next｜科技早知道
 
@@ -47,7 +60,7 @@
 
 ---
 
-### 4. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
+### 5. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
 
 **播客**: AI炼金术
 
@@ -60,59 +73,7 @@
 
 ---
 
-### 5. 【随机波动】在明亮的房间里，重新想象自主和照护的可能
-
-**播客**: 随机波动StochasticVolatility
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/98770197-e2b8-4932-82bf-2641625cad9c.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 6. Remembering Warren Buffett’s big bet
-
-**播客**: Planet Money
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉
-
-**播客**: 硅谷101
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/d7fb0d26-b036-4b72-89db-cbe5babc3e57.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 8. BYM 358｜纪录片 you can see everything
-
-**播客**: Blow Your Mind (BYM S02)
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. 孙晓凡：在日常的细流中，拼贴不宏大的爱
+### 6. 孙晓凡：在日常的细流中，拼贴不宏大的爱
 
 **播客**: 周末变奏 Key Change
 
@@ -125,15 +86,54 @@
 
 ---
 
-### 10. Vol.363 手机上瘾：想健康地用手机，现在还来得及吗？
+### 7. 11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！
 
-**播客**: 文化有限
+**播客**: Vibration 歪波音室
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEO4xZxAuZOXgUEirBi.m4a?channel=rss&album_id=29887212&track_id=1036733802&uid=68693381&jt=https://podcast.xmcdn.com/storages/c289-audiofreehighqps/30/EA/GKwRIUEO4xZxAuZOXgUEirBi.m4a)
+- 🎵 [音频文件](https://tk.wavpub.com/WPTK_DkmA6lFUZqq5CAUr.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 8. 479: Little War on the Prairie
+
+**播客**: This American Life
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 9. 153 ✪ 轻医美是暴利生意吗？
+
+**播客**: 疯投圈
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep153.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 10. 线索若隐若现：深入 Tim Cook 和 Nike 的商业连接
+
+**播客**: 少数派播客 SSPAI Podcast
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxODkzLCJlIjo4Nzg0NCwidCI6MX0.tnM4OCkZPaXBDROwALgWKqbArkk/sspai/8218162930_348547.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
