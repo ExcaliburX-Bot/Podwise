@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-03T06:17:10.392181",
+  "generated_at": "2026-12-04T07:31:44.250416",
   "total_count": 10,
   "episodes": [
     {
       "rank": 1,
+      "title": "S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？",
+      "podcast": "创业内幕 Startup Insider",
+      "audio_url": "https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119986&track_id=1037912969&uid=103704303&jt=https://podcast.xmcdn.com/storages/3604-audiofreehighqps/17/FA/GKwRIW4O5vucAV4zGwUGUcrs.m4a",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 2,
       "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
       "podcast": "晚点聊 LateTalk",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3",
@@ -13,7 +23,7 @@
       "notes": ""
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
       "podcast": "What's Next｜科技早知道",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/1e03a6d6-d1cb-479b-b671-5e97dc9289e0.mp3",
@@ -23,7 +33,7 @@
       "notes": ""
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "AIAgent工程实战：瓶颈不在模型，而在人适应的速度",
       "podcast": "AI炼金术",
       "audio_url": "https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a",
@@ -33,7 +43,7 @@
       "notes": ""
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "【随机波动】在明亮的房间里，重新想象自主和照护的可能",
       "podcast": "随机波动StochasticVolatility",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/98770197-e2b8-4932-82bf-2641625cad9c.mp3",
@@ -43,7 +53,17 @@
       "notes": ""
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "Remembering Warren Buffett’s big bet",
+      "podcast": "Planet Money",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 7,
       "title": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
       "podcast": "硅谷101",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/d7fb0d26-b036-4b72-89db-cbe5babc3e57.mp3",
@@ -53,7 +73,7 @@
       "notes": ""
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "BYM 358｜纪录片 you can see everything",
       "podcast": "Blow Your Mind (BYM S02)",
       "audio_url": "https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a",
@@ -63,7 +83,7 @@
       "notes": ""
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "孙晓凡：在日常的细流中，拼贴不宏大的爱",
       "podcast": "周末变奏 Key Change",
       "audio_url": "https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4OTU0MCwidCI6MX0.fwGSSgo0LROjNmC8bJI4p-A0W1k/keychangefm/8203887421_240255.mp3",
@@ -73,30 +93,10 @@
       "notes": ""
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "Vol.363 手机上瘾：想健康地用手机，现在还来得及吗？",
       "podcast": "文化有限",
       "audio_url": "https://jt.ximalaya.com//GKwRIUEO4xZxAuZOXgUEirBi.m4a?channel=rss&album_id=29887212&track_id=1036733802&uid=68693381&jt=https://podcast.xmcdn.com/storages/c289-audiofreehighqps/30/EA/GKwRIUEO4xZxAuZOXgUEirBi.m4a",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 9,
-      "title": "11⽉新歌推荐⼁hyukoh吴赫、郭亭序、Chanmina… 本⽉冷门但值得！",
-      "podcast": "Vibration 歪波音室",
-      "audio_url": "https://tk.wavpub.com/WPTK_DkmA6lFUZqq5CAUr.m4a",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 10,
-      "title": "S8 Vol.33 复盘AI时代的攻击链：币安63亿美元是怎么丢的？",
-      "podcast": "创业内幕 Startup Insider",
-      "audio_url": "https://jt.ximalaya.com//GKwRIaIO3bJAAZt73wUBoqxW.m4a?channel=rss&album_id=20119986&track_id=1035763413&uid=103704303&jt=https://podcast.xmcdn.com/storages/8c6d-audiofreehighqps/BB/62/GKwRIaIO3bJAAZt73wUBoqxW.m4a",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
