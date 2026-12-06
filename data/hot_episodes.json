@@ -20,6 +20,16 @@
     "source_rss": "https://www.ximalaya.com/album/14812466.xml"
   },
   {
+    "eid": "8&size=19499116",
+    "title": "How Warren Buffett actually got rich ",
+    "podcast": {
+      "title": "Planet Money"
+    },
+    "enclosureUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
+    "pubDate": "2026-12-04T22:35:02+00:00",
+    "source_rss": "https://feeds.npr.org/510289/podcast.xml"
+  },
+  {
     "eid": "V4zGwUGUcrs.m4a",
     "title": "S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？",
     "podcast": {
@@ -70,24 +80,24 @@
     "source_rss": "https://feeds.fireside.fm/stovol/rss"
   },
   {
-    "eid": "T4KaQUFN5VS.m4a",
-    "title": "BYM 358｜纪录片 you can see everything",
+    "eid": "be5babc3e57.mp3",
+    "title": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
     "podcast": {
-      "title": "Blow Your Mind (BYM S02)"
+      "title": "硅谷101"
     },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a",
-    "pubDate": "2026-12-01T12:04:11+00:00",
-    "source_rss": "https://www.ximalaya.com/album/6990384.xml"
+    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/d7fb0d26-b036-4b72-89db-cbe5babc3e57.mp3",
+    "pubDate": "2026-12-01T15:00:00-08:00",
+    "source_rss": "https://feeds.fireside.fm/sv101/rss"
   },
   {
-    "eid": "7421_240255.mp3",
-    "title": "孙晓凡：在日常的细流中，拼贴不宏大的爱",
+    "eid": "uZOXgUEirBi.m4a",
+    "title": "Vol.363 手机上瘾：想健康地用手机，现在还来得及吗？",
     "podcast": {
-      "title": "周末变奏 Key Change"
+      "title": "文化有限"
     },
-    "enclosureUrl": "https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4OTU0MCwidCI6MX0.fwGSSgo0LROjNmC8bJI4p-A0W1k/keychangefm/8203887421_240255.mp3",
-    "pubDate": "2026-12-01T09:29:05+00:00",
-    "source_rss": "https://keychange.xyz/episodes/feed.xml"
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIUEO4xZxAuZOXgUEirBi.m4a?channel=rss&album_id=29887212&track_id=1036733802&uid=68693381&jt=https://podcast.xmcdn.com/storages/c289-audiofreehighqps/30/EA/GKwRIUEO4xZxAuZOXgUEirBi.m4a",
+    "pubDate": "2026-11-30T23:00:00+00:00",
+    "source_rss": "https://www.ximalaya.com/album/29887212.xml"
   },
   {
     "eid": "lFUZqq5CAUr.m4a",
@@ -98,16 +108,6 @@
     "enclosureUrl": "https://tk.wavpub.com/WPTK_DkmA6lFUZqq5CAUr.m4a",
     "pubDate": "2026-11-30T05:00:00+08:00",
     "source_rss": "https://s2.proxy.wavpub.com/vibration.xml"
-  },
-  {
-    "eid": "0ff115e&nocache",
-    "title": "479: Little War on the Prairie",
-    "podcast": {
-      "title": "This American Life"
-    },
-    "enclosureUrl": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache",
-    "pubDate": "2026-11-29T20:00:00-05:00",
-    "source_rss": "https://www.thisamericanlife.org/podcast/rss.xml"
   },
   {
     "eid": "pital/ep153.mp3",
@@ -130,6 +130,16 @@
     "source_rss": "https://anchor.fm/s/81d05f80/podcast/rss"
   },
   {
+    "eid": "2930_348547.mp3",
+    "title": "线索若隐若现：深入 Tim Cook 和 Nike 的商业连接",
+    "podcast": {
+      "title": "少数派播客 SSPAI Podcast"
+    },
+    "enclosureUrl": "https://r.typlog.com/eyJzIjoxODkzLCJlIjo4Nzg0NCwidCI6MX0.tnM4OCkZPaXBDROwALgWKqbArkk/sspai/8218162930_348547.mp3",
+    "pubDate": "2026-06-16T03:09:31+00:00",
+    "source_rss": "https://sspai.typlog.io/episodes/feed.xml"
+  },
+  {
     "eid": "i15AARpYX8B.m4a",
     "title": "一位自由译者转型之路和她经历的AI未来",
     "podcast": {
@@ -150,14 +160,24 @@
     "source_rss": "https://www.ximalaya.com/album/58531642.xml"
   },
   {
-    "eid": "w-aacv2-48K.m4a",
-    "title": "BYM 职场50: 职场成功，不需要做什么惊天动地的事情【大结局】",
+    "eid": "a7e460d19ed.mp3",
+    "title": "好词，若龙",
     "podcast": {
-      "title": "BYM职场系列 | 50个真实的职场干货问答"
+      "title": "8090有限公司"
     },
-    "enclosureUrl": "https://jt.ximalaya.com//CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a?channel=rss&album_id=23446672&track_id=420278002&uid=43720750&jt=https://podcast.xmcdn.com/storages/4df6-audiofreehighqps/44/40/CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a",
-    "pubDate": "2021-05-31T02:45:34+00:00",
-    "source_rss": "https://www.ximalaya.com/album/23446672.xml"
+    "enclosureUrl": "https://sw.soundon.fm/p/WJBXP2/aphid.fireside.fm/d/1437767933/a2a4d3d1-b8dc-4db4-b6d9-013a5534a6f1/d5061e29-f3e0-4e6f-96a6-0a7e460d19ed.mp3",
+    "pubDate": "2025-09-18T13:15:00+08:00",
+    "source_rss": "https://feeds.fireside.fm/8090/rss"
+  },
+  {
+    "eid": "o-aacv2-48K.m4a",
+    "title": "00.美音磨耳朵28句（词汇简单）",
+    "podcast": {
+      "title": "高效磨耳朵 | 最好的英语听力资源"
+    },
+    "enclosureUrl": "https://jt.ximalaya.com//CKwRINsEAmKjAE5qdQCIedho-aacv2-48K.m4a?channel=rss&album_id=46602128&track_id=386545338&uid=16647096&jt=https://podcast.xmcdn.com/storages/52ff-audiofreehighqps/A9/FA/CKwRINsEAmKjAE5qdQCIedho-aacv2-48K.m4a",
+    "pubDate": "2021-02-17T04:46:18+00:00",
+    "source_rss": "https://www.ximalaya.com/album/46602128.xml"
   },
   {
     "eid": "y=172BB350-0089",
