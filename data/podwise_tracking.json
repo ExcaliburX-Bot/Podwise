@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T19:54:16.308223",
+  "generated_at": "2026-12-06T05:55:15.460334",
   "total_count": 10,
   "episodes": [
     {
       "rank": 1,
-      "title": "第3224期:74-Year-Old Ill Senior Survives 11 Days",
-      "podcast": "英语每日一听 | 每天少于5分钟",
-      "audio_url": "https://jt.ximalaya.com//GKwRIaIO4EXeAA6MMQUDCFu-.m4a?channel=rss&album_id=14812466&track_id=1036280546&uid=83949625&jt=https://podcast.xmcdn.com/storages/e75d-audiofreehighqps/B3/62/GKwRIaIO4EXeAA6MMQUDCFu-.m4a",
+      "title": "How Warren Buffett actually got rich ",
+      "podcast": "Planet Money",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
@@ -14,9 +14,9 @@
     },
     {
       "rank": 2,
-      "title": "S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？",
-      "podcast": "创业内幕 Startup Insider",
-      "audio_url": "https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119986&track_id=1037912969&uid=103704303&jt=https://podcast.xmcdn.com/storages/3604-audiofreehighqps/17/FA/GKwRIW4O5vucAV4zGwUGUcrs.m4a",
+      "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
+      "podcast": "晚点聊 LateTalk",
+      "audio_url": "https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
@@ -34,6 +34,16 @@
     },
     {
       "rank": 4,
+      "title": "AIAgent工程实战：瓶颈不在模型，而在人适应的速度",
+      "podcast": "AI炼金术",
+      "audio_url": "https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 5,
       "title": "【随机波动】在明亮的房间里，重新想象自主和照护的可能",
       "podcast": "随机波动StochasticVolatility",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/98770197-e2b8-4932-82bf-2641625cad9c.mp3",
@@ -43,7 +53,7 @@
       "notes": ""
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "E263｜数据成为AI投资新焦点：数据库如何被Agent重做｜对话OceanBase CTO 杨传辉",
       "podcast": "硅谷101",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/d7fb0d26-b036-4b72-89db-cbe5babc3e57.mp3",
@@ -53,7 +63,17 @@
       "notes": ""
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "title": "BYM 358｜纪录片 you can see everything",
+      "podcast": "Blow Your Mind (BYM S02)",
+      "audio_url": "https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 8,
       "title": "孙晓凡：在日常的细流中，拼贴不宏大的爱",
       "podcast": "周末变奏 Key Change",
       "audio_url": "https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4OTU0MCwidCI6MX0.fwGSSgo0LROjNmC8bJI4p-A0W1k/keychangefm/8203887421_240255.mp3",
@@ -63,30 +83,10 @@
       "notes": ""
     },
     {
-      "rank": 7,
-      "title": "153 ✪ 轻医美是暴利生意吗？",
-      "podcast": "疯投圈",
-      "audio_url": "https://rio.xyzcdn.net/crazycapital/ep153.mp3",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 8,
-      "title": "线索若隐若现：深入 Tim Cook 和 Nike 的商业连接",
-      "podcast": "少数派播客 SSPAI Podcast",
-      "audio_url": "https://r.typlog.com/eyJzIjoxODkzLCJlIjo4Nzg0NCwidCI6MX0.tnM4OCkZPaXBDROwALgWKqbArkk/sspai/8218162930_348547.mp3",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
       "rank": 9,
-      "title": "神探霍克尼：真实世界的观看之道",
-      "podcast": "艺术有读",
-      "audio_url": "https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/3db07743-2b2e-4477-82a0-ab3ab2b616d2/media.mp3",
+      "title": "Vol.363 手机上瘾：想健康地用手机，现在还来得及吗？",
+      "podcast": "文化有限",
+      "audio_url": "https://jt.ximalaya.com//GKwRIUEO4xZxAuZOXgUEirBi.m4a?channel=rss&album_id=29887212&track_id=1036733802&uid=68693381&jt=https://podcast.xmcdn.com/storages/c289-audiofreehighqps/30/EA/GKwRIUEO4xZxAuZOXgUEirBi.m4a",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
@@ -94,9 +94,9 @@
     },
     {
       "rank": 10,
-      "title": "一位自由译者转型之路和她经历的AI未来",
-      "podcast": "二维吾码",
-      "audio_url": "https://jt.ximalaya.com//GKwRIJENYaQrAi15AARpYX8B.m4a?channel=rss&album_id=44299765&track_id=956278605&uid=273061034&jt=https://podcast.xmcdn.com/storages/ae64-audiofreehighqps/53/9C/GKwRIJENYaQrAi15AARpYX8B.m4a",
+      "title": "479: Little War on the Prairie",
+      "podcast": "This American Life",
+      "audio_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/5bc6fe7a-b011-4f83-bcda-0a7140ff115e/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=5bc6fe7a-b011-4f83-bcda-0a7140ff115e&nocache",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
