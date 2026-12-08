@@ -20,14 +20,24 @@
     "source_rss": "https://www.ximalaya.com/album/14812466.xml"
   },
   {
-    "eid": "1GpmAUIsFld.m4a",
-    "title": "Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？",
+    "eid": "008364eeddf.mp3",
+    "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
     "podcast": {
-      "title": "文化有限"
+      "title": "硅谷101"
     },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJIO7HC-A1GpmAUIsFld.m4a?channel=rss&album_id=29887212&track_id=1039142968&uid=68693381&jt=https://podcast.xmcdn.com/storages/becf-audiofreehighqps/4C/DF/GKwRIJIO7HC-A1GpmAUIsFld.m4a",
-    "pubDate": "2026-12-07T23:00:00+00:00",
-    "source_rss": "https://www.ximalaya.com/album/29887212.xml"
+    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3",
+    "pubDate": "2026-12-07T15:00:00-08:00",
+    "source_rss": "https://feeds.fireside.fm/sv101/rss"
+  },
+  {
+    "eid": "f04cfad&nocache",
+    "title": "189: Hitler’s Yacht",
+    "podcast": {
+      "title": "This American Life"
+    },
+    "enclosureUrl": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache",
+    "pubDate": "2026-12-06T20:00:00-05:00",
+    "source_rss": "https://www.thisamericanlife.org/podcast/rss.xml"
   },
   {
     "eid": "e689d/media.mp3",
@@ -80,6 +90,16 @@
     "source_rss": "https://www.ximalaya.com/album/74194808.xml"
   },
   {
+    "eid": "641625cad9c.mp3",
+    "title": "【随机波动】在明亮的房间里，重新想象自主和照护的可能",
+    "podcast": {
+      "title": "随机波动StochasticVolatility"
+    },
+    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/98770197-e2b8-4932-82bf-2641625cad9c.mp3",
+    "pubDate": "2026-12-02T12:00:00+08:00",
+    "source_rss": "https://feeds.fireside.fm/stovol/rss"
+  },
+  {
     "eid": "T4KaQUFN5VS.m4a",
     "title": "BYM 358｜纪录片 you can see everything",
     "podcast": {
@@ -88,16 +108,6 @@
     "enclosureUrl": "https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a",
     "pubDate": "2026-12-01T12:04:11+00:00",
     "source_rss": "https://www.ximalaya.com/album/6990384.xml"
-  },
-  {
-    "eid": "7421_240255.mp3",
-    "title": "孙晓凡：在日常的细流中，拼贴不宏大的爱",
-    "podcast": {
-      "title": "周末变奏 Key Change"
-    },
-    "enclosureUrl": "https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4OTU0MCwidCI6MX0.fwGSSgo0LROjNmC8bJI4p-A0W1k/keychangefm/8203887421_240255.mp3",
-    "pubDate": "2026-12-01T09:29:05+00:00",
-    "source_rss": "https://keychange.xyz/episodes/feed.xml"
   },
   {
     "eid": "pital/ep153.mp3",
@@ -118,6 +128,16 @@
     "enclosureUrl": "https://r.typlog.com/eyJzIjoxODkzLCJlIjo4Nzg0NCwidCI6MX0.tnM4OCkZPaXBDROwALgWKqbArkk/sspai/8218162930_348547.mp3",
     "pubDate": "2026-06-16T03:09:31+00:00",
     "source_rss": "https://sspai.typlog.io/episodes/feed.xml"
+  },
+  {
+    "eid": "i15AARpYX8B.m4a",
+    "title": "一位自由译者转型之路和她经历的AI未来",
+    "podcast": {
+      "title": "二维吾码"
+    },
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJENYaQrAi15AARpYX8B.m4a?channel=rss&album_id=44299765&track_id=956278605&uid=273061034&jt=https://podcast.xmcdn.com/storages/ae64-audiofreehighqps/53/9C/GKwRIJENYaQrAi15AARpYX8B.m4a",
+    "pubDate": "2026-02-11T06:00:00+00:00",
+    "source_rss": "https://www.ximalaya.com/album/44299765.xml"
   },
   {
     "eid": "ZwgVQQePavV.m4a",

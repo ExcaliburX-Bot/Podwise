@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-08 01:18:54
+> 📅 生成时间: 2026-12-08 17:42:08
 > 📊 总计: 10 个播客
 
 ---
@@ -73,15 +73,15 @@ https://jt.ximalaya.com//GKwRIUEO4WXyABH0cAUDpI87.m4a?channel=rss&album_id=14812
 
 ---
 
-### 3. Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？
+### 3. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
 
-**播客名称**: 文化有限
+**播客名称**: 硅谷101
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIJIO7HC-A1GpmAUIsFld.m4a?channel=rss&album_id=29887212&track_id=1039142968&uid=68693381&jt=https://podcast.xmcdn.com/storages/becf-audiofreehighqps/4C/DF/GKwRIJIO7HC-A1GpmAUIsFld.m4a
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -93,14 +93,41 @@ https://jt.ximalaya.com//GKwRIJIO7HC-A1GpmAUIsFld.m4a?channel=rss&album_id=29887
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIJIO7HC-A1GpmAUIsFld.m4a?channel=rss&album_id=29887212&track_id=1039142968&uid=68693381&jt=https://podcast.xmcdn.com/storages/becf-audiofreehighqps/4C/DF/GKwRIJIO7HC-A1GpmAUIsFld.m4a
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
 ```
 
 </details>
 
 ---
 
-### 4. 谁能成为鉴赏家：一部文化史
+### 4. 189: Hitler’s Yacht
+
+**播客名称**: This American Life
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache
+```
+
+</details>
+
+---
+
+### 5. 谁能成为鉴赏家：一部文化史
 
 **播客名称**: 艺术有读
 
@@ -127,7 +154,7 @@ https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157
 
 ---
 
-### 5. How Warren Buffett actually got rich 
+### 6. How Warren Buffett actually got rich 
 
 **播客名称**: Planet Money
 
@@ -154,7 +181,7 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 ---
 
-### 6. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
+### 7. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
 
 **播客名称**: 晚点聊 LateTalk
 
@@ -181,7 +208,7 @@ https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa9
 
 ---
 
-### 7. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
+### 8. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
 
 **播客名称**: What's Next｜科技早知道
 
@@ -208,7 +235,7 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/1e03
 
 ---
 
-### 8. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
+### 9. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
 
 **播客名称**: AI炼金术
 
@@ -235,15 +262,15 @@ https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194
 
 ---
 
-### 9. BYM 358｜纪录片 you can see everything
+### 10. 【随机波动】在明亮的房间里，重新想象自主和照护的可能
 
-**播客名称**: Blow Your Mind (BYM S02)
+**播客名称**: 随机波动StochasticVolatility
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a
+https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/98770197-e2b8-4932-82bf-2641625cad9c.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -255,34 +282,7 @@ https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=69903
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a
-```
-
-</details>
-
----
-
-### 10. 孙晓凡：在日常的细流中，拼贴不宏大的爱
-
-**播客名称**: 周末变奏 Key Change
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4OTU0MCwidCI6MX0.fwGSSgo0LROjNmC8bJI4p-A0W1k/keychangefm/8203887421_240255.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4OTU0MCwidCI6MX0.fwGSSgo0LROjNmC8bJI4p-A0W1k/keychangefm/8203887421_240255.mp3
+https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/98770197-e2b8-4932-82bf-2641625cad9c.mp3
 ```
 
 </details>

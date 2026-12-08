@@ -1,7 +1,7 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-08 01:18  
+> 📅 **更新时间**: 2026-12-08 17:42  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
@@ -34,20 +34,33 @@
 
 ---
 
-### 3. Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？
+### 3. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
 
-**播客**: 文化有限
+**播客**: 硅谷101
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJIO7HC-A1GpmAUIsFld.m4a?channel=rss&album_id=29887212&track_id=1039142968&uid=68693381&jt=https://podcast.xmcdn.com/storages/becf-audiofreehighqps/4C/DF/GKwRIJIO7HC-A1GpmAUIsFld.m4a)
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 4. 谁能成为鉴赏家：一部文化史
+### 4. 189: Hitler’s Yacht
+
+**播客**: This American Life
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 5. 谁能成为鉴赏家：一部文化史
 
 **播客**: 艺术有读
 
@@ -60,7 +73,7 @@
 
 ---
 
-### 5. How Warren Buffett actually got rich 
+### 6. How Warren Buffett actually got rich 
 
 **播客**: Planet Money
 
@@ -73,7 +86,7 @@
 
 ---
 
-### 6. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
+### 7. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
 
 **播客**: 晚点聊 LateTalk
 
@@ -86,7 +99,7 @@
 
 ---
 
-### 7. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
+### 8. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
 
 **播客**: What's Next｜科技早知道
 
@@ -99,7 +112,7 @@
 
 ---
 
-### 8. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
+### 9. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
 
 **播客**: AI炼金术
 
@@ -112,28 +125,15 @@
 
 ---
 
-### 9. BYM 358｜纪录片 you can see everything
+### 10. 【随机波动】在明亮的房间里，重新想象自主和照护的可能
 
-**播客**: Blow Your Mind (BYM S02)
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 孙晓凡：在日常的细流中，拼贴不宏大的爱
-
-**播客**: 周末变奏 Key Change
+**播客**: 随机波动StochasticVolatility
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4OTU0MCwidCI6MX0.fwGSSgo0LROjNmC8bJI4p-A0W1k/keychangefm/8203887421_240255.mp3)
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/98770197-e2b8-4932-82bf-2641625cad9c.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
