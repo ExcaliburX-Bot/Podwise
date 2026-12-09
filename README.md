@@ -1,14 +1,40 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-08 17:42  
+> 📅 **更新时间**: 2026-12-09 03:15  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 喂，好久不见！韦礼安的跨世纪恋曲
+### 1. 第3228期:When the worry can be worse than the thing you are worrying about
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIaIO6UbgABLNxQUHPx1E.m4a?channel=rss&album_id=14812466&track_id=1038469717&uid=83949625&jt=https://podcast.xmcdn.com/storages/007a-audiofreehighqps/71/C6/GKwRIaIO6UbgABLNxQUHPx1E.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. Ezra Collective：爵士乐里生长出灵魂的圣殿
+
+**播客**: 周末变奏 Key Change
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MDkwMiwidCI6MX0.XQlvY9QJ-tJdhk1yfoRI8YjInJ0/keychangefm/8203274145_115904.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 3. 喂，好久不见！韦礼安的跨世纪恋曲
 
 **播客**: Vibration 歪波音室
 
@@ -21,20 +47,7 @@
 
 ---
 
-### 2. 第3227期:Delivery-only restaurant
-
-**播客**: 英语每日一听 | 每天少于5分钟
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEO4WXyABH0cAUDpI87.m4a?channel=rss&album_id=14812466&track_id=1036458747&uid=83949625&jt=https://podcast.xmcdn.com/storages/c84a-audiofreehighqps/EA/97/GKwRIUEO4WXyABH0cAUDpI87.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 3. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+### 4. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
 
 **播客**: 硅谷101
 
@@ -47,7 +60,7 @@
 
 ---
 
-### 4. 189: Hitler’s Yacht
+### 5. 189: Hitler’s Yacht
 
 **播客**: This American Life
 
@@ -60,7 +73,7 @@
 
 ---
 
-### 5. 谁能成为鉴赏家：一部文化史
+### 6. 谁能成为鉴赏家：一部文化史
 
 **播客**: 艺术有读
 
@@ -73,7 +86,7 @@
 
 ---
 
-### 6. How Warren Buffett actually got rich 
+### 7. How Warren Buffett actually got rich 
 
 **播客**: Planet Money
 
@@ -86,7 +99,20 @@
 
 ---
 
-### 7. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
+### 8. S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？
+
+**播客**: 创业内幕 Startup Insider
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119986&track_id=1037912969&uid=103704303&jt=https://podcast.xmcdn.com/storages/3604-audiofreehighqps/17/FA/GKwRIW4O5vucAV4zGwUGUcrs.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 9. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
 
 **播客**: 晚点聊 LateTalk
 
@@ -99,7 +125,7 @@
 
 ---
 
-### 8. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
+### 10. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
 
 **播客**: What's Next｜科技早知道
 
@@ -108,32 +134,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/1e03a6d6-d1cb-479b-b671-5e97dc9289e0.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
-
-**播客**: AI炼金术
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 【随机波动】在明亮的房间里，重新想象自主和照护的可能
-
-**播客**: 随机波动StochasticVolatility
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/98770197-e2b8-4932-82bf-2641625cad9c.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
