@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-09 03:15:36
+> 📅 生成时间: 2026-12-09 19:59:32
 > 📊 总计: 10 个播客
 
 ---
@@ -19,7 +19,61 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3228期:When the worry can be worse than the thing you are worrying about
+### 1. 【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由
+
+**播客名称**: 随机波动StochasticVolatility
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4195c-4990-4284-91c6-9838856b8350.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4195c-4990-4284-91c6-9838856b8350.mp3
+```
+
+</details>
+
+---
+
+### 2. The most important number in the economy is acting weird right now
+
+**播客名称**: Planet Money
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427
+```
+
+</details>
+
+---
+
+### 3. 第3228期:When the worry can be worse than the thing you are worrying about
 
 **播客名称**: 英语每日一听 | 每天少于5分钟
 
@@ -46,7 +100,7 @@ https://jt.ximalaya.com//GKwRIaIO6UbgABLNxQUHPx1E.m4a?channel=rss&album_id=14812
 
 ---
 
-### 2. Ezra Collective：爵士乐里生长出灵魂的圣殿
+### 4. Ezra Collective：爵士乐里生长出灵魂的圣殿
 
 **播客名称**: 周末变奏 Key Change
 
@@ -73,7 +127,7 @@ https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MDkwMiwidCI6MX0.XQlvY9QJ-tJdhk1yfoRI8Yj
 
 ---
 
-### 3. 喂，好久不见！韦礼安的跨世纪恋曲
+### 5. 喂，好久不见！韦礼安的跨世纪恋曲
 
 **播客名称**: Vibration 歪波音室
 
@@ -100,7 +154,7 @@ https://tk.wavpub.com/WPTK_7CSJch3ciqo4CKTo.m4a
 
 ---
 
-### 4. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+### 6. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
 
 **播客名称**: 硅谷101
 
@@ -127,7 +181,7 @@ https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990
 
 ---
 
-### 5. 189: Hitler’s Yacht
+### 7. 189: Hitler’s Yacht
 
 **播客名称**: This American Life
 
@@ -154,7 +208,7 @@ https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audi
 
 ---
 
-### 6. 谁能成为鉴赏家：一部文化史
+### 8. 谁能成为鉴赏家：一部文化史
 
 **播客名称**: 艺术有读
 
@@ -181,88 +235,7 @@ https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157
 
 ---
 
-### 7. How Warren Buffett actually got rich 
-
-**播客名称**: Planet Money
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116
-```
-
-</details>
-
----
-
-### 8. S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？
-
-**播客名称**: 创业内幕 Startup Insider
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119986&track_id=1037912969&uid=103704303&jt=https://podcast.xmcdn.com/storages/3604-audiofreehighqps/17/FA/GKwRIW4O5vucAV4zGwUGUcrs.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119986&track_id=1037912969&uid=103704303&jt=https://podcast.xmcdn.com/storages/3604-audiofreehighqps/17/FA/GKwRIW4O5vucAV4zGwUGUcrs.m4a
-```
-
-</details>
-
----
-
-### 9. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
-
-**播客名称**: 晚点聊 LateTalk
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
-```
-
-</details>
-
----
-
-### 10. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
+### 9. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
 
 **播客名称**: What's Next｜科技早知道
 
@@ -283,6 +256,33 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/1e03
 音频链接（点击复制）:
 ```
 https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/1e03a6d6-d1cb-479b-b671-5e97dc9289e0.mp3
+```
+
+</details>
+
+---
+
+### 10. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
+
+**播客名称**: AI炼金术
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a
 ```
 
 </details>

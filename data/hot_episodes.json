@@ -1,5 +1,25 @@
 [
   {
+    "eid": "838856b8350.mp3",
+    "title": "【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由",
+    "podcast": {
+      "title": "随机波动StochasticVolatility"
+    },
+    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4195c-4990-4284-91c6-9838856b8350.mp3",
+    "pubDate": "2026-12-09T12:00:00+08:00",
+    "source_rss": "https://feeds.fireside.fm/stovol/rss"
+  },
+  {
+    "eid": "7&size=20758427",
+    "title": "The most important number in the economy is acting weird right now",
+    "podcast": {
+      "title": "Planet Money"
+    },
+    "enclosureUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427",
+    "pubDate": "2026-12-09T08:00:00+00:00",
+    "source_rss": "https://feeds.npr.org/510289/podcast.xml"
+  },
+  {
     "eid": "BLNxQUHPx1E.m4a",
     "title": "第3228期:When the worry can be worse than the thing you are worrying about",
     "podcast": {
@@ -60,36 +80,6 @@
     "source_rss": "https://feeds.acast.com/public/shows/618ae0957929510012e11e6a"
   },
   {
-    "eid": "8&size=19499116",
-    "title": "How Warren Buffett actually got rich ",
-    "podcast": {
-      "title": "Planet Money"
-    },
-    "enclosureUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
-    "pubDate": "2026-12-04T22:35:02+00:00",
-    "source_rss": "https://feeds.npr.org/510289/podcast.xml"
-  },
-  {
-    "eid": "V4zGwUGUcrs.m4a",
-    "title": "S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？",
-    "podcast": {
-      "title": "创业内幕 Startup Insider"
-    },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119986&track_id=1037912969&uid=103704303&jt=https://podcast.xmcdn.com/storages/3604-audiofreehighqps/17/FA/GKwRIW4O5vucAV4zGwUGUcrs.m4a",
-    "pubDate": "2026-12-03T22:00:00+00:00",
-    "source_rss": "https://www.ximalaya.com/album/20119986.xml"
-  },
-  {
-    "eid": "94632eac334.mp3",
-    "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
-    "podcast": {
-      "title": "晚点聊 LateTalk"
-    },
-    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3",
-    "pubDate": "2026-12-03T06:15:00+08:00",
-    "source_rss": "https://podcast.latepost.com/rss"
-  },
-  {
     "eid": "e97dc9289e0.mp3",
     "title": "年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38",
     "podcast": {
@@ -108,26 +98,6 @@
     "enclosureUrl": "https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a",
     "pubDate": "2026-12-02T14:00:45+00:00",
     "source_rss": "https://www.ximalaya.com/album/74194808.xml"
-  },
-  {
-    "eid": "641625cad9c.mp3",
-    "title": "【随机波动】在明亮的房间里，重新想象自主和照护的可能",
-    "podcast": {
-      "title": "随机波动StochasticVolatility"
-    },
-    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/98770197-e2b8-4932-82bf-2641625cad9c.mp3",
-    "pubDate": "2026-12-02T12:00:00+08:00",
-    "source_rss": "https://feeds.fireside.fm/stovol/rss"
-  },
-  {
-    "eid": "T4KaQUFN5VS.m4a",
-    "title": "BYM 358｜纪录片 you can see everything",
-    "podcast": {
-      "title": "Blow Your Mind (BYM S02)"
-    },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a",
-    "pubDate": "2026-12-01T12:04:11+00:00",
-    "source_rss": "https://www.ximalaya.com/album/6990384.xml"
   },
   {
     "eid": "pital/ep153.mp3",
@@ -160,24 +130,44 @@
     "source_rss": "https://sspai.typlog.io/episodes/feed.xml"
   },
   {
-    "eid": "w-aacv2-48K.m4a",
-    "title": "BYM 职场50: 职场成功，不需要做什么惊天动地的事情【大结局】",
+    "eid": "i15AARpYX8B.m4a",
+    "title": "一位自由译者转型之路和她经历的AI未来",
     "podcast": {
-      "title": "BYM职场系列 | 50个真实的职场干货问答"
+      "title": "二维吾码"
     },
-    "enclosureUrl": "https://jt.ximalaya.com//CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a?channel=rss&album_id=23446672&track_id=420278002&uid=43720750&jt=https://podcast.xmcdn.com/storages/4df6-audiofreehighqps/44/40/CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a",
-    "pubDate": "2021-05-31T02:45:34+00:00",
-    "source_rss": "https://www.ximalaya.com/album/23446672.xml"
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJENYaQrAi15AARpYX8B.m4a?channel=rss&album_id=44299765&track_id=956278605&uid=273061034&jt=https://podcast.xmcdn.com/storages/ae64-audiofreehighqps/53/9C/GKwRIJENYaQrAi15AARpYX8B.m4a",
+    "pubDate": "2026-02-11T06:00:00+00:00",
+    "source_rss": "https://www.ximalaya.com/album/44299765.xml"
   },
   {
-    "eid": "o-aacv2-48K.m4a",
-    "title": "00.美音磨耳朵28句（词汇简单）",
+    "eid": "ZwgVQQePavV.m4a",
+    "title": "71. AI x 肿瘤社区 | 当癌症患者开始自救：小x宝开源项目的诞生",
     "podcast": {
-      "title": "高效磨耳朵 | 最好的英语听力资源"
+      "title": "扩博智聊 | 有AI味道的访谈节目"
     },
-    "enclosureUrl": "https://jt.ximalaya.com//CKwRINsEAmKjAE5qdQCIedho-aacv2-48K.m4a?channel=rss&album_id=46602128&track_id=386545338&uid=16647096&jt=https://podcast.xmcdn.com/storages/52ff-audiofreehighqps/A9/FA/CKwRINsEAmKjAE5qdQCIedho-aacv2-48K.m4a",
-    "pubDate": "2021-02-17T04:46:18+00:00",
-    "source_rss": "https://www.ximalaya.com/album/46602128.xml"
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIDoMu5LbAZwgVQQePavV.m4a?channel=rss&album_id=58531642&track_id=918653265&uid=395843527&jt=https://podcast.xmcdn.com/storages/1fe4-audiofreehighqps/7B/EE/GKwRIDoMu5LbAZwgVQQePavV.m4a",
+    "pubDate": "2025-10-09T23:30:00+00:00",
+    "source_rss": "https://www.ximalaya.com/album/58531642.xml"
+  },
+  {
+    "eid": "a7e460d19ed.mp3",
+    "title": "好词，若龙",
+    "podcast": {
+      "title": "8090有限公司"
+    },
+    "enclosureUrl": "https://sw.soundon.fm/p/WJBXP2/aphid.fireside.fm/d/1437767933/a2a4d3d1-b8dc-4db4-b6d9-013a5534a6f1/d5061e29-f3e0-4e6f-96a6-0a7e460d19ed.mp3",
+    "pubDate": "2025-09-18T13:15:00+08:00",
+    "source_rss": "https://feeds.fireside.fm/8090/rss"
+  },
+  {
+    "eid": "y=172BB350-0089",
+    "title": "塑造非洲的震撼历史 | 古思·卡斯利-哈尔福德",
+    "podcast": {
+      "title": "TEDTalks 社会与文化"
+    },
+    "enclosureUrl": "https://download.ted.com/products/87061.mp4?apikey=172BB350-0089",
+    "pubDate": "2017-10-20T15:11:09+00:00",
+    "source_rss": "http://feeds.feedburner.com/ChinesePodcastSocietyAndCulture"
   },
   {
     "eid": "y=172BB350-0090",
@@ -188,5 +178,25 @@
     "enclosureUrl": "https://download.ted.com/talks/ChrisGerdes_2012X-480p-zh-cn.mp4?apikey=172BB350-0090",
     "pubDate": "2012-07-11T15:00:23+00:00",
     "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastTechnology.xml"
+  },
+  {
+    "eid": "y=172BB350-0086",
+    "title": "Robert Gupta:音乐是良药，音乐令人心智健全 | Robert Gupta",
+    "podcast": {
+      "title": "TEDTalks 音乐"
+    },
+    "enclosureUrl": "https://download.ted.com/talks/RobertGupta_2010U-480p-zh-cn.mp4?apikey=172BB350-0086",
+    "pubDate": "2010-03-26T08:54:00+00:00",
+    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastMusic.xml"
+  },
+  {
+    "eid": "y=172BB350-0088",
+    "title": "丹尼尔·卡纳曼：经验与记忆之谜 | Daniel Kahneman",
+    "podcast": {
+      "title": "TEDTalks 科学与医疗"
+    },
+    "enclosureUrl": "https://download.ted.com/talks/DanielKahneman_2010-480p-zh-cn.mp4?apikey=172BB350-0088",
+    "pubDate": "2010-03-01T09:05:00+00:00",
+    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastScienceAndMedicine.xml"
   }
 ]
