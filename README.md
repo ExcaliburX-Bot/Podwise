@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-09 19:59  
+> 📅 **更新时间**: 2026-12-10 13:07  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由
+### 1. 第3229期:Elephants treat themselves with medicinal plants, researchers find
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIaIO6Uj_AANGtgUHQGfl.m4a?channel=rss&album_id=14812466&track_id=1038471458&uid=83949625&jt=https://podcast.xmcdn.com/storages/4b41-audiofreehighqps/8A/AF/GKwRIaIO6Uj_AANGtgUHQGfl.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. 【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由
 
 **播客**: 随机波动StochasticVolatility
 
@@ -21,7 +34,7 @@
 
 ---
 
-### 2. The most important number in the economy is acting weird right now
+### 3. The most important number in the economy is acting weird right now
 
 **播客**: Planet Money
 
@@ -34,33 +47,7 @@
 
 ---
 
-### 3. 第3228期:When the worry can be worse than the thing you are worrying about
-
-**播客**: 英语每日一听 | 每天少于5分钟
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIaIO6UbgABLNxQUHPx1E.m4a?channel=rss&album_id=14812466&track_id=1038469717&uid=83949625&jt=https://podcast.xmcdn.com/storages/007a-audiofreehighqps/71/C6/GKwRIaIO6UbgABLNxQUHPx1E.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 4. Ezra Collective：爵士乐里生长出灵魂的圣殿
-
-**播客**: 周末变奏 Key Change
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MDkwMiwidCI6MX0.XQlvY9QJ-tJdhk1yfoRI8YjInJ0/keychangefm/8203274145_115904.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 5. 喂，好久不见！韦礼安的跨世纪恋曲
+### 4. 喂，好久不见！韦礼安的跨世纪恋曲
 
 **播客**: Vibration 歪波音室
 
@@ -69,6 +56,19 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://tk.wavpub.com/WPTK_7CSJch3ciqo4CKTo.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 5. Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？
+
+**播客**: 文化有限
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJIO7HC-A1GpmAUIsFld.m4a?channel=rss&album_id=29887212&track_id=1039142968&uid=68693381&jt=https://podcast.xmcdn.com/storages/becf-audiofreehighqps/4C/DF/GKwRIJIO7HC-A1GpmAUIsFld.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
@@ -86,46 +86,33 @@
 
 ---
 
-### 7. 189: Hitler’s Yacht
+### 7. S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？
 
-**播客**: This American Life
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 8. 谁能成为鉴赏家：一部文化史
-
-**播客**: 艺术有读
+**播客**: 创业内幕 Startup Insider
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119986&track_id=1037912969&uid=103704303&jt=https://podcast.xmcdn.com/storages/3604-audiofreehighqps/17/FA/GKwRIW4O5vucAV4zGwUGUcrs.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 9. 年终总结2：AI 奇点已过？Agent、中美模型与人类的下一步 | S10E38
+### 8. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
 
-**播客**: What's Next｜科技早知道
+**播客**: 晚点聊 LateTalk
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/1e03a6d6-d1cb-479b-b671-5e97dc9289e0.mp3)
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 10. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
+### 9. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
 
 **播客**: AI炼金术
 
@@ -134,6 +121,19 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 10. 153 ✪ 轻医美是暴利生意吗？
+
+**播客**: 疯投圈
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep153.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
