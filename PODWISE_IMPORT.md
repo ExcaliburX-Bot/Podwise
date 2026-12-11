@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-10 13:07:07
+> 📅 生成时间: 2026-12-11 08:54:50
 > 📊 总计: 10 个播客
 
 ---
@@ -19,15 +19,15 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3229期:Elephants treat themselves with medicinal plants, researchers find
+### 1. Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？
 
-**播客名称**: 英语每日一听 | 每天少于5分钟
+**播客名称**: What's Next｜科技早知道
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIaIO6Uj_AANGtgUHQGfl.m4a?channel=rss&album_id=14812466&track_id=1038471458&uid=83949625&jt=https://podcast.xmcdn.com/storages/4b41-audiofreehighqps/8A/AF/GKwRIaIO6Uj_AANGtgUHQGfl.m4a
+https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/48886a6b-5b6b-4c22-8db0-e7faf9135409.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -39,22 +39,22 @@ https://jt.ximalaya.com//GKwRIaIO6Uj_AANGtgUHQGfl.m4a?channel=rss&album_id=14812
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIaIO6Uj_AANGtgUHQGfl.m4a?channel=rss&album_id=14812466&track_id=1038471458&uid=83949625&jt=https://podcast.xmcdn.com/storages/4b41-audiofreehighqps/8A/AF/GKwRIaIO6Uj_AANGtgUHQGfl.m4a
+https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/48886a6b-5b6b-4c22-8db0-e7faf9135409.mp3
 ```
 
 </details>
 
 ---
 
-### 2. 【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由
+### 2. S8 Vol.35 历经6个经济周期，我们如何看这一轮AI？｜2026基金年会实录
 
-**播客名称**: 随机波动StochasticVolatility
+**播客名称**: 创业内幕 Startup Insider
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4195c-4990-4284-91c6-9838856b8350.mp3
+https://jt.ximalaya.com//GKwRIMAO7_UKALco0gUKoP8z.m4a?channel=rss&album_id=20119986&track_id=1039930339&uid=103704303&jt=https://podcast.xmcdn.com/storages/89e9-audiofreehighqps/EA/C2/GKwRIMAO7_UKALco0gUKoP8z.m4a
 ```
 
 **导入状态**: ⬜ 待导入
@@ -66,7 +66,7 @@ https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4
 
 音频链接（点击复制）:
 ```
-https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4195c-4990-4284-91c6-9838856b8350.mp3
+https://jt.ximalaya.com//GKwRIMAO7_UKALco0gUKoP8z.m4a?channel=rss&album_id=20119986&track_id=1039930339&uid=103704303&jt=https://podcast.xmcdn.com/storages/89e9-audiofreehighqps/EA/C2/GKwRIMAO7_UKALco0gUKoP8z.m4a
 ```
 
 </details>
@@ -100,7 +100,34 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 ---
 
-### 4. 喂，好久不见！韦礼安的跨世纪恋曲
+### 4. Ezra Collective：爵士乐里生长出灵魂的圣殿
+
+**播客名称**: 周末变奏 Key Change
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MDkwMiwidCI6MX0.XQlvY9QJ-tJdhk1yfoRI8YjInJ0/keychangefm/8203274145_115904.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MDkwMiwidCI6MX0.XQlvY9QJ-tJdhk1yfoRI8YjInJ0/keychangefm/8203274145_115904.mp3
+```
+
+</details>
+
+---
+
+### 5. 喂，好久不见！韦礼安的跨世纪恋曲
 
 **播客名称**: Vibration 歪波音室
 
@@ -127,7 +154,7 @@ https://tk.wavpub.com/WPTK_7CSJch3ciqo4CKTo.m4a
 
 ---
 
-### 5. Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？
+### 6. Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？
 
 **播客名称**: 文化有限
 
@@ -154,15 +181,15 @@ https://jt.ximalaya.com//GKwRIJIO7HC-A1GpmAUIsFld.m4a?channel=rss&album_id=29887
 
 ---
 
-### 6. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+### 7. 189: Hitler’s Yacht
 
-**播客名称**: 硅谷101
+**播客名称**: This American Life
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache
 ```
 
 **导入状态**: ⬜ 待导入
@@ -174,22 +201,22 @@ https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990
 
 音频链接（点击复制）:
 ```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/90a73264-f87f-4924-b878-a0619f04cfad/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=90a73264-f87f-4924-b878-a0619f04cfad&nocache
 ```
 
 </details>
 
 ---
 
-### 7. S8 Vol.34 k-ID王若斯：年龄合规，为什么是全球App的新基建？
+### 8. 谁能成为鉴赏家：一部文化史
 
-**播客名称**: 创业内幕 Startup Insider
+**播客名称**: 艺术有读
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119986&track_id=1037912969&uid=103704303&jt=https://podcast.xmcdn.com/storages/3604-audiofreehighqps/17/FA/GKwRIW4O5vucAV4zGwUGUcrs.m4a
+https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -201,14 +228,14 @@ https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIW4O5vucAV4zGwUGUcrs.m4a?channel=rss&album_id=20119986&track_id=1037912969&uid=103704303&jt=https://podcast.xmcdn.com/storages/3604-audiofreehighqps/17/FA/GKwRIW4O5vucAV4zGwUGUcrs.m4a
+https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3
 ```
 
 </details>
 
 ---
 
-### 8. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
+### 9. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
 
 **播客名称**: 晚点聊 LateTalk
 
@@ -235,15 +262,15 @@ https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa9
 
 ---
 
-### 9. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
+### 10. BYM 358｜纪录片 you can see everything
 
-**播客名称**: AI炼金术
+**播客名称**: Blow Your Mind (BYM S02)
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a
+https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a
 ```
 
 **导入状态**: ⬜ 待导入
@@ -255,34 +282,7 @@ https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a
-```
-
-</details>
-
----
-
-### 10. 153 ✪ 轻医美是暴利生意吗？
-
-**播客名称**: 疯投圈
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://rio.xyzcdn.net/crazycapital/ep153.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://rio.xyzcdn.net/crazycapital/ep153.mp3
+https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a
 ```
 
 </details>
