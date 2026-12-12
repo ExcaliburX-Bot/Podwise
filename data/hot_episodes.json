@@ -1,5 +1,35 @@
 [
   {
+    "eid": "hnuCgUL1ZAC.m4a",
+    "title": "BYM 359｜播客的灵魂不是降噪",
+    "podcast": {
+      "title": "Blow Your Mind (BYM S02)"
+    },
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a",
+    "pubDate": "2026-12-12T01:01:36+00:00",
+    "source_rss": "https://www.ximalaya.com/album/6990384.xml"
+  },
+  {
+    "eid": "4&size=25347619",
+    "title": "Beach houses are falling into the ocean. And you’re paying for it",
+    "podcast": {
+      "title": "Planet Money"
+    },
+    "enclosureUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
+    "pubDate": "2026-12-12T01:00:00+00:00",
+    "source_rss": "https://feeds.npr.org/510289/podcast.xml"
+  },
+  {
+    "eid": "A58CwUHysOJ.m4a",
+    "title": "第3231期:El Salvador puts 500-member criminal gang on trial.",
+    "podcast": {
+      "title": "英语每日一听 | 每天少于5分钟"
+    },
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIaIO6ocrAA58CwUHysOJ.m4a?channel=rss&album_id=14812466&track_id=1038736939&uid=83949625&jt=https://podcast.xmcdn.com/storages/beee-audiofreehighqps/85/E1/GKwRIaIO6ocrAA58CwUHysOJ.m4a",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "source_rss": "https://www.ximalaya.com/album/14812466.xml"
+  },
+  {
     "eid": "7faf9135409.mp3",
     "title": "Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？",
     "podcast": {
@@ -20,24 +50,14 @@
     "source_rss": "https://www.ximalaya.com/album/20119986.xml"
   },
   {
-    "eid": "7&size=20758427",
-    "title": "The most important number in the economy is acting weird right now",
+    "eid": "838856b8350.mp3",
+    "title": "【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由",
     "podcast": {
-      "title": "Planet Money"
+      "title": "随机波动StochasticVolatility"
     },
-    "enclosureUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427",
-    "pubDate": "2026-12-09T08:00:00+00:00",
-    "source_rss": "https://feeds.npr.org/510289/podcast.xml"
-  },
-  {
-    "eid": "4145_115904.mp3",
-    "title": "Ezra Collective：爵士乐里生长出灵魂的圣殿",
-    "podcast": {
-      "title": "周末变奏 Key Change"
-    },
-    "enclosureUrl": "https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MDkwMiwidCI6MX0.XQlvY9QJ-tJdhk1yfoRI8YjInJ0/keychangefm/8203274145_115904.mp3",
-    "pubDate": "2026-12-08T10:54:19+00:00",
-    "source_rss": "https://keychange.xyz/episodes/feed.xml"
+    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4195c-4990-4284-91c6-9838856b8350.mp3",
+    "pubDate": "2026-12-09T12:00:00+08:00",
+    "source_rss": "https://feeds.fireside.fm/stovol/rss"
   },
   {
     "eid": "h3ciqo4CKTo.m4a",
@@ -80,24 +100,24 @@
     "source_rss": "https://feeds.acast.com/public/shows/618ae0957929510012e11e6a"
   },
   {
-    "eid": "94632eac334.mp3",
-    "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
+    "eid": "TBLzwUF7dWb.m4a",
+    "title": "AIAgent工程实战：瓶颈不在模型，而在人适应的速度",
     "podcast": {
-      "title": "晚点聊 LateTalk"
+      "title": "AI炼金术"
     },
-    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3",
-    "pubDate": "2026-12-03T06:15:00+08:00",
-    "source_rss": "https://podcast.latepost.com/rss"
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a",
+    "pubDate": "2026-12-02T14:00:45+00:00",
+    "source_rss": "https://www.ximalaya.com/album/74194808.xml"
   },
   {
-    "eid": "T4KaQUFN5VS.m4a",
-    "title": "BYM 358｜纪录片 you can see everything",
+    "eid": "pital/ep153.mp3",
+    "title": "153 ✪ 轻医美是暴利生意吗？",
     "podcast": {
-      "title": "Blow Your Mind (BYM S02)"
+      "title": "疯投圈"
     },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJEO5HsoAT4KaQUFN5VS.m4a?channel=rss&album_id=6990384&track_id=1037128030&uid=43720750&jt=https://podcast.xmcdn.com/storages/dfe0-audiofreehighqps/61/72/GKwRIJEO5HsoAT4KaQUFN5VS.m4a",
-    "pubDate": "2026-12-01T12:04:11+00:00",
-    "source_rss": "https://www.ximalaya.com/album/6990384.xml"
+    "enclosureUrl": "https://rio.xyzcdn.net/crazycapital/ep153.mp3",
+    "pubDate": "2026-11-27T22:00:00+00:00",
+    "source_rss": "https://crazy.capital/feed"
   },
   {
     "eid": "472f5f81dba.mp3",
@@ -130,6 +150,16 @@
     "source_rss": "https://www.ximalaya.com/album/58531642.xml"
   },
   {
+    "eid": "a7e460d19ed.mp3",
+    "title": "好词，若龙",
+    "podcast": {
+      "title": "8090有限公司"
+    },
+    "enclosureUrl": "https://sw.soundon.fm/p/WJBXP2/aphid.fireside.fm/d/1437767933/a2a4d3d1-b8dc-4db4-b6d9-013a5534a6f1/d5061e29-f3e0-4e6f-96a6-0a7e460d19ed.mp3",
+    "pubDate": "2025-09-18T13:15:00+08:00",
+    "source_rss": "https://feeds.fireside.fm/8090/rss"
+  },
+  {
     "eid": "w-aacv2-48K.m4a",
     "title": "BYM 职场50: 职场成功，不需要做什么惊天动地的事情【大结局】",
     "podcast": {
@@ -138,16 +168,6 @@
     "enclosureUrl": "https://jt.ximalaya.com//CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a?channel=rss&album_id=23446672&track_id=420278002&uid=43720750&jt=https://podcast.xmcdn.com/storages/4df6-audiofreehighqps/44/40/CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a",
     "pubDate": "2021-05-31T02:45:34+00:00",
     "source_rss": "https://www.ximalaya.com/album/23446672.xml"
-  },
-  {
-    "eid": "o-aacv2-48K.m4a",
-    "title": "00.美音磨耳朵28句（词汇简单）",
-    "podcast": {
-      "title": "高效磨耳朵 | 最好的英语听力资源"
-    },
-    "enclosureUrl": "https://jt.ximalaya.com//CKwRINsEAmKjAE5qdQCIedho-aacv2-48K.m4a?channel=rss&album_id=46602128&track_id=386545338&uid=16647096&jt=https://podcast.xmcdn.com/storages/52ff-audiofreehighqps/A9/FA/CKwRINsEAmKjAE5qdQCIedho-aacv2-48K.m4a",
-    "pubDate": "2021-02-17T04:46:18+00:00",
-    "source_rss": "https://www.ximalaya.com/album/46602128.xml"
   },
   {
     "eid": "y=172BB350-0089",
@@ -178,5 +198,15 @@
     "enclosureUrl": "https://download.ted.com/talks/RobertGupta_2010U-480p-zh-cn.mp4?apikey=172BB350-0086",
     "pubDate": "2010-03-26T08:54:00+00:00",
     "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastMusic.xml"
+  },
+  {
+    "eid": "y=172BB350-0088",
+    "title": "丹尼尔·卡纳曼：经验与记忆之谜 | Daniel Kahneman",
+    "podcast": {
+      "title": "TEDTalks 科学与医疗"
+    },
+    "enclosureUrl": "https://download.ted.com/talks/DanielKahneman_2010-480p-zh-cn.mp4?apikey=172BB350-0088",
+    "pubDate": "2010-03-01T09:05:00+00:00",
+    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastScienceAndMedicine.xml"
   }
 ]
