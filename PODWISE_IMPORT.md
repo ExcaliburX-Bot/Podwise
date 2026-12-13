@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-12 21:36:08
+> 📅 生成时间: 2026-12-13 11:47:11
 > 📊 总计: 10 个播客
 
 ---
@@ -19,34 +19,7 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. BYM 359｜播客的灵魂不是降噪
-
-**播客名称**: Blow Your Mind (BYM S02)
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
-```
-
-</details>
-
----
-
-### 2. 第3231期:El Salvador puts 500-member criminal gang on trial.
+### 1. 第3232期:A vessel carrying nearly 400 people capsized at sea.
 
 **播客名称**: 英语每日一听 | 每天少于5分钟
 
@@ -54,7 +27,7 @@ https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=69903
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIaIO6ocrAA58CwUHysOJ.m4a?channel=rss&album_id=14812466&track_id=1038736939&uid=83949625&jt=https://podcast.xmcdn.com/storages/beee-audiofreehighqps/85/E1/GKwRIaIO6ocrAA58CwUHysOJ.m4a
+https://jt.ximalaya.com//GKwRIJIO6olZABB9SwUHy8n3.m4a?channel=rss&album_id=14812466&track_id=1038739026&uid=83949625&jt=https://podcast.xmcdn.com/storages/a501-audiofreehighqps/68/F9/GKwRIJIO6olZABB9SwUHy8n3.m4a
 ```
 
 **导入状态**: ⬜ 待导入
@@ -66,22 +39,22 @@ https://jt.ximalaya.com//GKwRIaIO6ocrAA58CwUHysOJ.m4a?channel=rss&album_id=14812
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIaIO6ocrAA58CwUHysOJ.m4a?channel=rss&album_id=14812466&track_id=1038736939&uid=83949625&jt=https://podcast.xmcdn.com/storages/beee-audiofreehighqps/85/E1/GKwRIaIO6ocrAA58CwUHysOJ.m4a
+https://jt.ximalaya.com//GKwRIJIO6olZABB9SwUHy8n3.m4a?channel=rss&album_id=14812466&track_id=1038739026&uid=83949625&jt=https://podcast.xmcdn.com/storages/a501-audiofreehighqps/68/F9/GKwRIJIO6olZABB9SwUHy8n3.m4a
 ```
 
 </details>
 
 ---
 
-### 3. Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？
+### 2. Beach houses are falling into the ocean. And you’re paying for it
 
-**播客名称**: What's Next｜科技早知道
+**播客名称**: Planet Money
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/48886a6b-5b6b-4c22-8db0-e7faf9135409.mp3
+https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619
 ```
 
 **导入状态**: ⬜ 待导入
@@ -93,7 +66,34 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/4888
 
 音频链接（点击复制）:
 ```
-https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/48886a6b-5b6b-4c22-8db0-e7faf9135409.mp3
+https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619
+```
+
+</details>
+
+---
+
+### 3. S8 Vol.35 历经6个经济周期，我们如何看这一轮AI？｜2026基金年会实录
+
+**播客名称**: 创业内幕 Startup Insider
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIMAO7_UKALco0gUKoP8z.m4a?channel=rss&album_id=20119986&track_id=1039930339&uid=103704303&jt=https://podcast.xmcdn.com/storages/89e9-audiofreehighqps/EA/C2/GKwRIMAO7_UKALco0gUKoP8z.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIMAO7_UKALco0gUKoP8z.m4a?channel=rss&album_id=20119986&track_id=1039930339&uid=103704303&jt=https://podcast.xmcdn.com/storages/89e9-audiofreehighqps/EA/C2/GKwRIMAO7_UKALco0gUKoP8z.m4a
 ```
 
 </details>
@@ -127,7 +127,34 @@ https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4
 
 ---
 
-### 5. 喂，好久不见！韦礼安的跨世纪恋曲
+### 5. Ezra Collective：爵士乐里生长出灵魂的圣殿
+
+**播客名称**: 周末变奏 Key Change
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MDkwMiwidCI6MX0.XQlvY9QJ-tJdhk1yfoRI8YjInJ0/keychangefm/8203274145_115904.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MDkwMiwidCI6MX0.XQlvY9QJ-tJdhk1yfoRI8YjInJ0/keychangefm/8203274145_115904.mp3
+```
+
+</details>
+
+---
+
+### 6. 喂，好久不见！韦礼安的跨世纪恋曲
 
 **播客名称**: Vibration 歪波音室
 
@@ -154,7 +181,7 @@ https://tk.wavpub.com/WPTK_7CSJch3ciqo4CKTo.m4a
 
 ---
 
-### 6. Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？
+### 7. Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？
 
 **播客名称**: 文化有限
 
@@ -181,7 +208,34 @@ https://jt.ximalaya.com//GKwRIJIO7HC-A1GpmAUIsFld.m4a?channel=rss&album_id=29887
 
 ---
 
-### 7. 189: Hitler’s Yacht
+### 8. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+
+**播客名称**: 硅谷101
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
+```
+
+</details>
+
+---
+
+### 9. 189: Hitler’s Yacht
 
 **播客名称**: This American Life
 
@@ -208,15 +262,15 @@ https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audi
 
 ---
 
-### 8. 谁能成为鉴赏家：一部文化史
+### 10. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
 
-**播客名称**: 艺术有读
+**播客名称**: AI炼金术
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3
+https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a
 ```
 
 **导入状态**: ⬜ 待导入
@@ -228,61 +282,7 @@ https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157
 
 音频链接（点击复制）:
 ```
-https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3
-```
-
-</details>
-
----
-
-### 9. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
-
-**播客名称**: 晚点聊 LateTalk
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3
-```
-
-</details>
-
----
-
-### 10. 153 ✪ 轻医美是暴利生意吗？
-
-**播客名称**: 疯投圈
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://rio.xyzcdn.net/crazycapital/ep153.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://rio.xyzcdn.net/crazycapital/ep153.mp3
+https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a
 ```
 
 </details>
