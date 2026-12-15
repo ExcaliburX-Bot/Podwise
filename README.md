@@ -1,14 +1,14 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-14 03:18  
+> 📅 **更新时间**: 2026-12-15 00:37  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3233期:How to celebrate the winter season
+### 1. 第3234期:New device brings hope to people with Tourette's
 
 **播客**: 英语每日一听 | 每天少于5分钟
 
@@ -16,12 +16,25 @@
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJIO8oWaABeKtAUL5xrC.m4a?channel=rss&album_id=14812466&track_id=1040517488&uid=83949625&jt=https://podcast.xmcdn.com/storages/30be-audiofreehighqps/C8/68/GKwRIJIO8oWaABeKtAUL5xrC.m4a)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIDoO8odgAATjVwUL6AU1.m4a?channel=rss&album_id=14812466&track_id=1040518509&uid=83949625&jt=https://podcast.xmcdn.com/storages/4dd3-audiofreehighqps/0E/D3/GKwRIDoO8odgAATjVwUL6AU1.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 2. BYM 359｜播客的灵魂不是降噪
+### 2. 154 ✪ 城市商业新机遇
+
+**播客**: 疯投圈
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep154.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 3. BYM 359｜播客的灵魂不是降噪
 
 **播客**: Blow Your Mind (BYM S02)
 
@@ -34,7 +47,20 @@
 
 ---
 
-### 3. Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？
+### 4. Beach houses are falling into the ocean. And you’re paying for it
+
+**播客**: Planet Money
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 5. Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？
 
 **播客**: What's Next｜科技早知道
 
@@ -47,7 +73,7 @@
 
 ---
 
-### 4. 【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由
+### 6. 【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由
 
 **播客**: 随机波动StochasticVolatility
 
@@ -60,46 +86,7 @@
 
 ---
 
-### 5. 喂，好久不见！韦礼安的跨世纪恋曲
-
-**播客**: Vibration 歪波音室
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tk.wavpub.com/WPTK_7CSJch3ciqo4CKTo.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 6. Vol.364 黑暗的左手：怎样获得纯粹的尊重和评价？
-
-**播客**: 文化有限
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJIO7HC-A1GpmAUIsFld.m4a?channel=rss&album_id=29887212&track_id=1039142968&uid=68693381&jt=https://podcast.xmcdn.com/storages/becf-audiofreehighqps/4C/DF/GKwRIJIO7HC-A1GpmAUIsFld.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
-
-**播客**: 硅谷101
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 8. 谁能成为鉴赏家：一部文化史
+### 7. 谁能成为鉴赏家：一部文化史
 
 **播客**: 艺术有读
 
@@ -112,7 +99,7 @@
 
 ---
 
-### 9. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
+### 8. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
 
 **播客**: 晚点聊 LateTalk
 
@@ -125,7 +112,7 @@
 
 ---
 
-### 10. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
+### 9. AIAgent工程实战：瓶颈不在模型，而在人适应的速度
 
 **播客**: AI炼金术
 
@@ -134,6 +121,19 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJEO5efjATBLzwUF7dWb.m4a?channel=rss&album_id=74194808&track_id=1037648950&uid=28103699&jt=https://podcast.xmcdn.com/storages/d9b5-audiofreehighqps/ED/D3/GKwRIJEO5efjATBLzwUF7dWb.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 10. 69 生命里那些虚惊一场：命运如何温柔地放过了我们？
+
+**播客**: 放学以后After school
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://anchor.fm/s/81d05f80/podcast/play/129976179/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F9df51ffe-fa43-00f1-f885-5472f5f81dba.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
