@@ -40,6 +40,16 @@
     "source_rss": "https://keychange.xyz/episodes/feed.xml"
   },
   {
+    "eid": "OAruq7PaCS2.m4a",
+    "title": "爵士乐到底在听什么？feat. 徐之曈",
+    "podcast": {
+      "title": "Vibration 歪波音室"
+    },
+    "enclosureUrl": "https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a",
+    "pubDate": "2026-12-15T06:00:00+08:00",
+    "source_rss": "https://s2.proxy.wavpub.com/vibration.xml"
+  },
+  {
     "eid": "1wJ_wUMxaP2.m4a",
     "title": "Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？",
     "podcast": {
@@ -60,6 +70,26 @@
     "source_rss": "https://www.thisamericanlife.org/podcast/rss.xml"
   },
   {
+    "eid": "hnuCgUL1ZAC.m4a",
+    "title": "BYM 359｜播客的灵魂不是降噪",
+    "podcast": {
+      "title": "Blow Your Mind (BYM S02)"
+    },
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a",
+    "pubDate": "2026-12-12T01:01:36+00:00",
+    "source_rss": "https://www.ximalaya.com/album/6990384.xml"
+  },
+  {
+    "eid": "7faf9135409.mp3",
+    "title": "Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？",
+    "podcast": {
+      "title": "What's Next｜科技早知道"
+    },
+    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/48886a6b-5b6b-4c22-8db0-e7faf9135409.mp3",
+    "pubDate": "2026-12-11T15:30:00+08:00",
+    "source_rss": "https://feeds.fireside.fm/guiguzaozhidao/rss"
+  },
+  {
     "eid": "Lco0gUKoP8z.m4a",
     "title": "S8 Vol.35 历经6个经济周期，我们如何看这一轮AI？｜2026基金年会实录",
     "podcast": {
@@ -68,46 +98,6 @@
     "enclosureUrl": "https://jt.ximalaya.com//GKwRIMAO7_UKALco0gUKoP8z.m4a?channel=rss&album_id=20119986&track_id=1039930339&uid=103704303&jt=https://podcast.xmcdn.com/storages/89e9-audiofreehighqps/EA/C2/GKwRIMAO7_UKALco0gUKoP8z.m4a",
     "pubDate": "2026-12-10T22:00:00+00:00",
     "source_rss": "https://www.ximalaya.com/album/20119986.xml"
-  },
-  {
-    "eid": "838856b8350.mp3",
-    "title": "【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由",
-    "podcast": {
-      "title": "随机波动StochasticVolatility"
-    },
-    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4195c-4990-4284-91c6-9838856b8350.mp3",
-    "pubDate": "2026-12-09T12:00:00+08:00",
-    "source_rss": "https://feeds.fireside.fm/stovol/rss"
-  },
-  {
-    "eid": "008364eeddf.mp3",
-    "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
-    "podcast": {
-      "title": "硅谷101"
-    },
-    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3",
-    "pubDate": "2026-12-07T15:00:00-08:00",
-    "source_rss": "https://feeds.fireside.fm/sv101/rss"
-  },
-  {
-    "eid": "e689d/media.mp3",
-    "title": "谁能成为鉴赏家：一部文化史",
-    "podcast": {
-      "title": "艺术有读"
-    },
-    "enclosureUrl": "https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3",
-    "pubDate": "2026-12-06T00:32:24+00:00",
-    "source_rss": "https://feeds.acast.com/public/shows/618ae0957929510012e11e6a"
-  },
-  {
-    "eid": "94632eac334.mp3",
-    "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
-    "podcast": {
-      "title": "晚点聊 LateTalk"
-    },
-    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3",
-    "pubDate": "2026-12-03T06:15:00+08:00",
-    "source_rss": "https://podcast.latepost.com/rss"
   },
   {
     "eid": "472f5f81dba.mp3",
@@ -120,14 +110,14 @@
     "source_rss": "https://anchor.fm/s/81d05f80/podcast/rss"
   },
   {
-    "eid": "i15AARpYX8B.m4a",
-    "title": "一位自由译者转型之路和她经历的AI未来",
+    "eid": "2930_348547.mp3",
+    "title": "线索若隐若现：深入 Tim Cook 和 Nike 的商业连接",
     "podcast": {
-      "title": "二维吾码"
+      "title": "少数派播客 SSPAI Podcast"
     },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJENYaQrAi15AARpYX8B.m4a?channel=rss&album_id=44299765&track_id=956278605&uid=273061034&jt=https://podcast.xmcdn.com/storages/ae64-audiofreehighqps/53/9C/GKwRIJENYaQrAi15AARpYX8B.m4a",
-    "pubDate": "2026-02-11T06:00:00+00:00",
-    "source_rss": "https://www.ximalaya.com/album/44299765.xml"
+    "enclosureUrl": "https://r.typlog.com/eyJzIjoxODkzLCJlIjo4Nzg0NCwidCI6MX0.tnM4OCkZPaXBDROwALgWKqbArkk/sspai/8218162930_348547.mp3",
+    "pubDate": "2026-06-16T03:09:31+00:00",
+    "source_rss": "https://sspai.typlog.io/episodes/feed.xml"
   },
   {
     "eid": "ZwgVQQePavV.m4a",
@@ -140,14 +130,24 @@
     "source_rss": "https://www.ximalaya.com/album/58531642.xml"
   },
   {
-    "eid": "a7e460d19ed.mp3",
-    "title": "好词，若龙",
+    "eid": "y=172BB350-0089",
+    "title": "塑造非洲的震撼历史 | 古思·卡斯利-哈尔福德",
     "podcast": {
-      "title": "8090有限公司"
+      "title": "TEDTalks 社会与文化"
     },
-    "enclosureUrl": "https://sw.soundon.fm/p/WJBXP2/aphid.fireside.fm/d/1437767933/a2a4d3d1-b8dc-4db4-b6d9-013a5534a6f1/d5061e29-f3e0-4e6f-96a6-0a7e460d19ed.mp3",
-    "pubDate": "2025-09-18T13:15:00+08:00",
-    "source_rss": "https://feeds.fireside.fm/8090/rss"
+    "enclosureUrl": "https://download.ted.com/products/87061.mp4?apikey=172BB350-0089",
+    "pubDate": "2017-10-20T15:11:09+00:00",
+    "source_rss": "http://feeds.feedburner.com/ChinesePodcastSocietyAndCulture"
+  },
+  {
+    "eid": "y=172BB350-0090",
+    "title": "克里斯·格迪斯: 未来的赛车 -- 每公里150英里, 并且没有司机 | Chris Gerdes",
+    "podcast": {
+      "title": "TEDTalks 科技"
+    },
+    "enclosureUrl": "https://download.ted.com/talks/ChrisGerdes_2012X-480p-zh-cn.mp4?apikey=172BB350-0090",
+    "pubDate": "2012-07-11T15:00:23+00:00",
+    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastTechnology.xml"
   },
   {
     "eid": "y=172BB350-0086",
@@ -158,15 +158,5 @@
     "enclosureUrl": "https://download.ted.com/talks/RobertGupta_2010U-480p-zh-cn.mp4?apikey=172BB350-0086",
     "pubDate": "2010-03-26T08:54:00+00:00",
     "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastMusic.xml"
-  },
-  {
-    "eid": "y=172BB350-0088",
-    "title": "丹尼尔·卡纳曼：经验与记忆之谜 | Daniel Kahneman",
-    "podcast": {
-      "title": "TEDTalks 科学与医疗"
-    },
-    "enclosureUrl": "https://download.ted.com/talks/DanielKahneman_2010-480p-zh-cn.mp4?apikey=172BB350-0088",
-    "pubDate": "2010-03-01T09:05:00+00:00",
-    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastScienceAndMedicine.xml"
   }
 ]
