@@ -1,7 +1,7 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-17 12:25  
+> 📅 **更新时间**: 2026-12-17 21:48  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
@@ -21,20 +21,33 @@
 
 ---
 
-### 2. 第3236期:New York City Mayor calls on wealthy residents to pay more taxes.
+### 2. The rise of gift guides and the shop slop industrial complex
 
-**播客**: 英语每日一听 | 每天少于5分钟
+**播客**: Planet Money
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEO8o0PAA5BTgUL6uK_.m4a?channel=rss&album_id=14812466&track_id=1040522292&uid=83949625&jt=https://podcast.xmcdn.com/storages/33c9-audiofreehighqps/FC/F7/GKwRIUEO8o0PAA5BTgUL6uK_.m4a)
+- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 3. 爵士乐到底在听什么？feat. 徐之曈
+### 3. 说说王菲：二十三年后…本来无一事？
+
+**播客**: 周末变奏 Key Change
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7O2u8/keychangefm/8202649930_285858.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 4. 爵士乐到底在听什么？feat. 徐之曈
 
 **播客**: Vibration 歪波音室
 
@@ -47,7 +60,7 @@
 
 ---
 
-### 4. 154 ✪ 城市商业新机遇
+### 5. 154 ✪ 城市商业新机遇
 
 **播客**: 疯投圈
 
@@ -60,7 +73,7 @@
 
 ---
 
-### 5. 903: The Big Blob of Compute
+### 6. 903: The Big Blob of Compute
 
 **播客**: This American Life
 
@@ -73,20 +86,20 @@
 
 ---
 
-### 6. S8 Vol.35 历经6个经济周期，我们如何看这一轮AI？｜2026基金年会实录
+### 7. BYM 359｜播客的灵魂不是降噪
 
-**播客**: 创业内幕 Startup Insider
+**播客**: Blow Your Mind (BYM S02)
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO7_UKALco0gUKoP8z.m4a?channel=rss&album_id=20119986&track_id=1039930339&uid=103704303&jt=https://podcast.xmcdn.com/storages/89e9-audiofreehighqps/EA/C2/GKwRIMAO7_UKALco0gUKoP8z.m4a)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 7. 【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由
+### 8. 【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由
 
 **播客**: 随机波动StochasticVolatility
 
@@ -99,7 +112,7 @@
 
 ---
 
-### 8. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+### 9. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
 
 **播客**: 硅谷101
 
@@ -112,7 +125,7 @@
 
 ---
 
-### 9. 谁能成为鉴赏家：一部文化史
+### 10. 谁能成为鉴赏家：一部文化史
 
 **播客**: 艺术有读
 
@@ -121,19 +134,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？
-
-**播客**: 晚点聊 LateTalk
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---

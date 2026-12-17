@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:25:03.014166",
+  "generated_at": "2026-12-17T21:48:16.451367",
   "total_count": 10,
   "episodes": [
     {
@@ -14,9 +14,9 @@
     },
     {
       "rank": 2,
-      "title": "第3236期:New York City Mayor calls on wealthy residents to pay more taxes.",
-      "podcast": "英语每日一听 | 每天少于5分钟",
-      "audio_url": "https://jt.ximalaya.com//GKwRIUEO8o0PAA5BTgUL6uK_.m4a?channel=rss&album_id=14812466&track_id=1040522292&uid=83949625&jt=https://podcast.xmcdn.com/storages/33c9-audiofreehighqps/FC/F7/GKwRIUEO8o0PAA5BTgUL6uK_.m4a",
+      "title": "The rise of gift guides and the shop slop industrial complex",
+      "podcast": "Planet Money",
+      "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
@@ -24,6 +24,16 @@
     },
     {
       "rank": 3,
+      "title": "说说王菲：二十三年后…本来无一事？",
+      "podcast": "周末变奏 Key Change",
+      "audio_url": "https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7O2u8/keychangefm/8202649930_285858.mp3",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 4,
       "title": "爵士乐到底在听什么？feat. 徐之曈",
       "podcast": "Vibration 歪波音室",
       "audio_url": "https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a",
@@ -33,7 +43,7 @@
       "notes": ""
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "154 ✪ 城市商业新机遇",
       "podcast": "疯投圈",
       "audio_url": "https://rio.xyzcdn.net/crazycapital/ep154.mp3",
@@ -43,7 +53,7 @@
       "notes": ""
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "903: The Big Blob of Compute",
       "podcast": "This American Life",
       "audio_url": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache",
@@ -53,17 +63,17 @@
       "notes": ""
     },
     {
-      "rank": 6,
-      "title": "S8 Vol.35 历经6个经济周期，我们如何看这一轮AI？｜2026基金年会实录",
-      "podcast": "创业内幕 Startup Insider",
-      "audio_url": "https://jt.ximalaya.com//GKwRIMAO7_UKALco0gUKoP8z.m4a?channel=rss&album_id=20119986&track_id=1039930339&uid=103704303&jt=https://podcast.xmcdn.com/storages/89e9-audiofreehighqps/EA/C2/GKwRIMAO7_UKALco0gUKoP8z.m4a",
+      "rank": 7,
+      "title": "BYM 359｜播客的灵魂不是降噪",
+      "podcast": "Blow Your Mind (BYM S02)",
+      "audio_url": "https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
       "notes": ""
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由",
       "podcast": "随机波动StochasticVolatility",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4195c-4990-4284-91c6-9838856b8350.mp3",
@@ -73,7 +83,7 @@
       "notes": ""
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
       "podcast": "硅谷101",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3",
@@ -83,20 +93,10 @@
       "notes": ""
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "谁能成为鉴赏家：一部文化史",
       "podcast": "艺术有读",
       "audio_url": "https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 10,
-      "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
-      "podcast": "晚点聊 LateTalk",
-      "audio_url": "https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/afa991a9-cbf3-4e71-865a-294632eac334.mp3",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
