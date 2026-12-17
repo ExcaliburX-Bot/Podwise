@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-16 23:46  
+> 📅 **更新时间**: 2026-12-17 04:44  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. The rise of gift guides and the shop slop industrial complex
+### 1. 第3236期:New York City Mayor calls on wealthy residents to pay more taxes.
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEO8o0PAA5BTgUL6uK_.m4a?channel=rss&album_id=14812466&track_id=1040522292&uid=83949625&jt=https://podcast.xmcdn.com/storages/33c9-audiofreehighqps/FC/F7/GKwRIUEO8o0PAA5BTgUL6uK_.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. The rise of gift guides and the shop slop industrial complex
 
 **播客**: Planet Money
 
@@ -21,7 +34,7 @@
 
 ---
 
-### 2. ZooWork胡宁：让企业的AI越跑越懂它
+### 3. ZooWork胡宁：让企业的AI越跑越懂它
 
 **播客**: AI炼金术
 
@@ -30,19 +43,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 3. 第3235期:The new Israeli government will open a new chapter.
-
-**播客**: 英语每日一听 | 每天少于5分钟
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEO8oruABEj7AUL6fsf.m4a?channel=rss&album_id=14812466&track_id=1040521267&uid=83949625&jt=https://podcast.xmcdn.com/storages/f5e9-audiofreehighqps/22/DB/GKwRIUEO8oruABEj7AUL6fsf.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
@@ -86,7 +86,20 @@
 
 ---
 
-### 7. 903: The Big Blob of Compute
+### 7. 154 ✪ 城市商业新机遇
+
+**播客**: 疯投圈
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep154.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 8. 903: The Big Blob of Compute
 
 **播客**: This American Life
 
@@ -99,7 +112,7 @@
 
 ---
 
-### 8. BYM 359｜播客的灵魂不是降噪
+### 9. BYM 359｜播客的灵魂不是降噪
 
 **播客**: Blow Your Mind (BYM S02)
 
@@ -108,19 +121,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？
-
-**播客**: What's Next｜科技早知道
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/48886a6b-5b6b-4c22-8db0-e7faf9135409.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---

@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-16 23:46:16
+> 📅 生成时间: 2026-12-17 04:44:27
 > 📊 总计: 10 个播客
 
 ---
@@ -19,7 +19,34 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. The rise of gift guides and the shop slop industrial complex
+### 1. 第3236期:New York City Mayor calls on wealthy residents to pay more taxes.
+
+**播客名称**: 英语每日一听 | 每天少于5分钟
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIUEO8o0PAA5BTgUL6uK_.m4a?channel=rss&album_id=14812466&track_id=1040522292&uid=83949625&jt=https://podcast.xmcdn.com/storages/33c9-audiofreehighqps/FC/F7/GKwRIUEO8o0PAA5BTgUL6uK_.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIUEO8o0PAA5BTgUL6uK_.m4a?channel=rss&album_id=14812466&track_id=1040522292&uid=83949625&jt=https://podcast.xmcdn.com/storages/33c9-audiofreehighqps/FC/F7/GKwRIUEO8o0PAA5BTgUL6uK_.m4a
+```
+
+</details>
+
+---
+
+### 2. The rise of gift guides and the shop slop industrial complex
 
 **播客名称**: Planet Money
 
@@ -46,7 +73,7 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 ---
 
-### 2. ZooWork胡宁：让企业的AI越跑越懂它
+### 3. ZooWork胡宁：让企业的AI越跑越懂它
 
 **播客名称**: AI炼金术
 
@@ -67,33 +94,6 @@ https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194
 音频链接（点击复制）:
 ```
 https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
-```
-
-</details>
-
----
-
-### 3. 第3235期:The new Israeli government will open a new chapter.
-
-**播客名称**: 英语每日一听 | 每天少于5分钟
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIUEO8oruABEj7AUL6fsf.m4a?channel=rss&album_id=14812466&track_id=1040521267&uid=83949625&jt=https://podcast.xmcdn.com/storages/f5e9-audiofreehighqps/22/DB/GKwRIUEO8oruABEj7AUL6fsf.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIUEO8oruABEj7AUL6fsf.m4a?channel=rss&album_id=14812466&track_id=1040521267&uid=83949625&jt=https://podcast.xmcdn.com/storages/f5e9-audiofreehighqps/22/DB/GKwRIUEO8oruABEj7AUL6fsf.m4a
 ```
 
 </details>
@@ -181,7 +181,34 @@ https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887
 
 ---
 
-### 7. 903: The Big Blob of Compute
+### 7. 154 ✪ 城市商业新机遇
+
+**播客名称**: 疯投圈
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://rio.xyzcdn.net/crazycapital/ep154.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://rio.xyzcdn.net/crazycapital/ep154.mp3
+```
+
+</details>
+
+---
+
+### 8. 903: The Big Blob of Compute
 
 **播客名称**: This American Life
 
@@ -208,7 +235,7 @@ https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audi
 
 ---
 
-### 8. BYM 359｜播客的灵魂不是降噪
+### 9. BYM 359｜播客的灵魂不是降噪
 
 **播客名称**: Blow Your Mind (BYM S02)
 
@@ -229,33 +256,6 @@ https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=69903
 音频链接（点击复制）:
 ```
 https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
-```
-
-</details>
-
----
-
-### 9. Bonus|从 HYROX 聊起：运动是压力的解药，还是另一种压力？
-
-**播客名称**: What's Next｜科技早知道
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/48886a6b-5b6b-4c22-8db0-e7faf9135409.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/48886a6b-5b6b-4c22-8db0-e7faf9135409.mp3
 ```
 
 </details>
