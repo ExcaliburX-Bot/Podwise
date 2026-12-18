@@ -1,14 +1,40 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-18 04:00  
+> 📅 **更新时间**: 2026-12-18 12:00  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3237期:A man has been trapped behind bars
+### 1. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+
+**播客**: 晚点聊 LateTalk
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. 【随机波动184】梁杰财之死
+
+**播客**: 随机波动StochasticVolatility
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 3. 第3237期:A man has been trapped behind bars
 
 **播客**: 英语每日一听 | 每天少于5分钟
 
@@ -21,7 +47,7 @@
 
 ---
 
-### 2. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
+### 4. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
 
 **播客**: 创业内幕 Startup Insider
 
@@ -34,7 +60,7 @@
 
 ---
 
-### 3. The rise of gift guides and the shop slop industrial complex
+### 5. The rise of gift guides and the shop slop industrial complex
 
 **播客**: Planet Money
 
@@ -47,20 +73,7 @@
 
 ---
 
-### 4. ZooWork胡宁：让企业的AI越跑越懂它
-
-**播客**: AI炼金术
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 5. 说说王菲：二十三年后…本来无一事？
+### 6. 说说王菲：二十三年后…本来无一事？
 
 **播客**: 周末变奏 Key Change
 
@@ -73,7 +86,7 @@
 
 ---
 
-### 6. 爵士乐到底在听什么？feat. 徐之曈
+### 7. 爵士乐到底在听什么？feat. 徐之曈
 
 **播客**: Vibration 歪波音室
 
@@ -86,7 +99,7 @@
 
 ---
 
-### 7. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
+### 8. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
 
 **播客**: 文化有限
 
@@ -99,7 +112,7 @@
 
 ---
 
-### 8. 154 ✪ 城市商业新机遇
+### 9. 154 ✪ 城市商业新机遇
 
 **播客**: 疯投圈
 
@@ -112,28 +125,15 @@
 
 ---
 
-### 9. BYM 359｜播客的灵魂不是降噪
+### 10. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
 
-**播客**: Blow Your Mind (BYM S02)
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 【随机波动183】刘天昭：中年让人谦虚，谦虚使人自由
-
-**播客**: 随机波动StochasticVolatility
+**播客**: 硅谷101
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f1e4195c-4990-4284-91c6-9838856b8350.mp3)
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
