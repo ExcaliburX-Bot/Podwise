@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-18 12:00:28
+> 📅 生成时间: 2026-12-18 17:39:08
 > 📊 总计: 10 个播客
 
 ---
@@ -46,34 +46,7 @@ https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7
 
 ---
 
-### 2. 【随机波动184】梁杰财之死
-
-**播客名称**: 随机波动StochasticVolatility
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3
-```
-
-</details>
-
----
-
-### 3. 第3237期:A man has been trapped behind bars
+### 2. 第3237期:A man has been trapped behind bars
 
 **播客名称**: 英语每日一听 | 每天少于5分钟
 
@@ -100,15 +73,15 @@ https://jt.ximalaya.com//GKwRIUEO8o8rAA7ZUQUL69uW.m4a?channel=rss&album_id=14812
 
 ---
 
-### 4. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
+### 3. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
 
-**播客名称**: 创业内幕 Startup Insider
+**播客名称**: What's Next｜科技早知道
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a
+https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/200d4e47-1acc-491a-bcb9-e6717056bf7f.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -120,14 +93,14 @@ https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a
+https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/200d4e47-1acc-491a-bcb9-e6717056bf7f.mp3
 ```
 
 </details>
 
 ---
 
-### 5. The rise of gift guides and the shop slop industrial complex
+### 4. The rise of gift guides and the shop slop industrial complex
 
 **播客名称**: Planet Money
 
@@ -154,7 +127,7 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 ---
 
-### 6. 说说王菲：二十三年后…本来无一事？
+### 5. 说说王菲：二十三年后…本来无一事？
 
 **播客名称**: 周末变奏 Key Change
 
@@ -181,61 +154,7 @@ https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7
 
 ---
 
-### 7. 爵士乐到底在听什么？feat. 徐之曈
-
-**播客名称**: Vibration 歪波音室
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a
-```
-
-</details>
-
----
-
-### 8. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
-
-**播客名称**: 文化有限
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887212&track_id=1040844047&uid=68693381&jt=https://podcast.xmcdn.com/storages/99b0-audiofreehighqps/E7/3B/GKwRIDoO9GIkA1wJ_wUMxaP2.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887212&track_id=1040844047&uid=68693381&jt=https://podcast.xmcdn.com/storages/99b0-audiofreehighqps/E7/3B/GKwRIDoO9GIkA1wJ_wUMxaP2.m4a
-```
-
-</details>
-
----
-
-### 9. 154 ✪ 城市商业新机遇
+### 6. 154 ✪ 城市商业新机遇
 
 **播客名称**: 疯投圈
 
@@ -262,7 +181,34 @@ https://rio.xyzcdn.net/crazycapital/ep154.mp3
 
 ---
 
-### 10. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+### 7. 903: The Big Blob of Compute
+
+**播客名称**: This American Life
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache
+```
+
+</details>
+
+---
+
+### 8. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
 
 **播客名称**: 硅谷101
 
@@ -283,6 +229,60 @@ https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990
 音频链接（点击复制）:
 ```
 https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
+```
+
+</details>
+
+---
+
+### 9. 谁能成为鉴赏家：一部文化史
+
+**播客名称**: 艺术有读
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3
+```
+
+</details>
+
+---
+
+### 10. 线索若隐若现：深入 Tim Cook 和 Nike 的商业连接
+
+**播客名称**: 少数派播客 SSPAI Podcast
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://r.typlog.com/eyJzIjoxODkzLCJlIjo4Nzg0NCwidCI6MX0.tnM4OCkZPaXBDROwALgWKqbArkk/sspai/8218162930_348547.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://r.typlog.com/eyJzIjoxODkzLCJlIjo4Nzg0NCwidCI6MX0.tnM4OCkZPaXBDROwALgWKqbArkk/sspai/8218162930_348547.mp3
 ```
 
 </details>
