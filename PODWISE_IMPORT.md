@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-18 21:37:07
+> 📅 生成时间: 2026-12-19 03:56:43
 > 📊 总计: 10 个播客
 
 ---
@@ -19,15 +19,15 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 【随机波动184】梁杰财之死
+### 1. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
 
-**播客名称**: 随机波动StochasticVolatility
+**播客名称**: 晚点聊 LateTalk
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3
+https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -39,41 +39,14 @@ https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e2
 
 音频链接（点击复制）:
 ```
-https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3
+https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3
 ```
 
 </details>
 
 ---
 
-### 2. 第3237期:A man has been trapped behind bars
-
-**播客名称**: 英语每日一听 | 每天少于5分钟
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIUEO8o8rAA7ZUQUL69uW.m4a?channel=rss&album_id=14812466&track_id=1040523364&uid=83949625&jt=https://podcast.xmcdn.com/storages/3644-audiofreehighqps/EA/A8/GKwRIUEO8o8rAA7ZUQUL69uW.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIUEO8o8rAA7ZUQUL69uW.m4a?channel=rss&album_id=14812466&track_id=1040523364&uid=83949625&jt=https://podcast.xmcdn.com/storages/3644-audiofreehighqps/EA/A8/GKwRIUEO8o8rAA7ZUQUL69uW.m4a
-```
-
-</details>
-
----
-
-### 3. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
+### 2. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
 
 **播客名称**: 创业内幕 Startup Insider
 
@@ -100,7 +73,7 @@ https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119
 
 ---
 
-### 4. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
+### 3. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
 
 **播客名称**: What's Next｜科技早知道
 
@@ -127,15 +100,15 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/200d
 
 ---
 
-### 5. The rise of gift guides and the shop slop industrial complex
+### 4. ZooWork胡宁：让企业的AI越跑越懂它
 
-**播客名称**: Planet Money
+**播客名称**: AI炼金术
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676
+https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
 ```
 
 **导入状态**: ⬜ 待导入
@@ -147,14 +120,14 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 音频链接（点击复制）:
 ```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676
+https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
 ```
 
 </details>
 
 ---
 
-### 6. 说说王菲：二十三年后…本来无一事？
+### 5. 说说王菲：二十三年后…本来无一事？
 
 **播客名称**: 周末变奏 Key Change
 
@@ -181,7 +154,7 @@ https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7
 
 ---
 
-### 7. 爵士乐到底在听什么？feat. 徐之曈
+### 6. 爵士乐到底在听什么？feat. 徐之曈
 
 **播客名称**: Vibration 歪波音室
 
@@ -208,34 +181,7 @@ https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a
 
 ---
 
-### 8. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
-
-**播客名称**: 文化有限
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887212&track_id=1040844047&uid=68693381&jt=https://podcast.xmcdn.com/storages/99b0-audiofreehighqps/E7/3B/GKwRIDoO9GIkA1wJ_wUMxaP2.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887212&track_id=1040844047&uid=68693381&jt=https://podcast.xmcdn.com/storages/99b0-audiofreehighqps/E7/3B/GKwRIDoO9GIkA1wJ_wUMxaP2.m4a
-```
-
-</details>
-
----
-
-### 9. 154 ✪ 城市商业新机遇
+### 7. 154 ✪ 城市商业新机遇
 
 **播客名称**: 疯投圈
 
@@ -262,7 +208,7 @@ https://rio.xyzcdn.net/crazycapital/ep154.mp3
 
 ---
 
-### 10. 903: The Big Blob of Compute
+### 8. 903: The Big Blob of Compute
 
 **播客名称**: This American Life
 
@@ -283,6 +229,60 @@ https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audi
 音频链接（点击复制）:
 ```
 https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache
+```
+
+</details>
+
+---
+
+### 9. BYM 359｜播客的灵魂不是降噪
+
+**播客名称**: Blow Your Mind (BYM S02)
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
+```
+
+</details>
+
+---
+
+### 10. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+
+**播客名称**: 硅谷101
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
 ```
 
 </details>
