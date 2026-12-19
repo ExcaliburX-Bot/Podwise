@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-19 16:33:03
+> 📅 生成时间: 2026-12-19 20:54:24
 > 📊 总计: 10 个播客
 
 ---
@@ -19,15 +19,15 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. Beware: the skincare sales trap
+### 1. 第3238期:Drone strike in Sudan kills 23
 
-**播客名称**: Planet Money
+**播客名称**: 英语每日一听 | 每天少于5分钟
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236
+https://jt.ximalaya.com//GKwRIMAO8rOYAA6E2AUL_Tw3.m4a?channel=rss&album_id=14812466&track_id=1040542995&uid=83949625&jt=https://podcast.xmcdn.com/storages/6c9b-audiofreehighqps/26/8B/GKwRIMAO8rOYAA6E2AUL_Tw3.m4a
 ```
 
 **导入状态**: ⬜ 待导入
@@ -39,7 +39,7 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 音频链接（点击复制）:
 ```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236
+https://jt.ximalaya.com//GKwRIMAO8rOYAA6E2AUL_Tw3.m4a?channel=rss&album_id=14812466&track_id=1040542995&uid=83949625&jt=https://podcast.xmcdn.com/storages/6c9b-audiofreehighqps/26/8B/GKwRIMAO8rOYAA6E2AUL_Tw3.m4a
 ```
 
 </details>
@@ -100,34 +100,7 @@ https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e2
 
 ---
 
-### 4. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
-
-**播客名称**: 创业内幕 Startup Insider
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a
-```
-
-</details>
-
----
-
-### 5. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
+### 4. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
 
 **播客名称**: What's Next｜科技早知道
 
@@ -154,7 +127,7 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/200d
 
 ---
 
-### 6. ZooWork胡宁：让企业的AI越跑越懂它
+### 5. ZooWork胡宁：让企业的AI越跑越懂它
 
 **播客名称**: AI炼金术
 
@@ -181,15 +154,15 @@ https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194
 
 ---
 
-### 7. 爵士乐到底在听什么？feat. 徐之曈
+### 6. 说说王菲：二十三年后…本来无一事？
 
-**播客名称**: Vibration 歪波音室
+**播客名称**: 周末变奏 Key Change
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7O2u8/keychangefm/8202649930_285858.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -201,14 +174,14 @@ https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a
 
 音频链接（点击复制）:
 ```
-https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7O2u8/keychangefm/8202649930_285858.mp3
 ```
 
 </details>
 
 ---
 
-### 8. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
+### 7. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
 
 **播客名称**: 文化有限
 
@@ -235,7 +208,7 @@ https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887
 
 ---
 
-### 9. 154 ✪ 城市商业新机遇
+### 8. 154 ✪ 城市商业新机遇
 
 **播客名称**: 疯投圈
 
@@ -262,15 +235,15 @@ https://rio.xyzcdn.net/crazycapital/ep154.mp3
 
 ---
 
-### 10. BYM 359｜播客的灵魂不是降噪
+### 9. 903: The Big Blob of Compute
 
-**播客名称**: Blow Your Mind (BYM S02)
+**播客名称**: This American Life
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache
 ```
 
 **导入状态**: ⬜ 待导入
@@ -282,7 +255,34 @@ https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=69903
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache
+```
+
+</details>
+
+---
+
+### 10. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+
+**播客名称**: 硅谷101
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
 ```
 
 </details>

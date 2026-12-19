@@ -1,22 +1,22 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-19 16:33  
+> 📅 **更新时间**: 2026-12-19 20:54  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. Beware: the skincare sales trap
+### 1. 第3238期:Drone strike in Sudan kills 23
 
-**播客**: Planet Money
+**播客**: 英语每日一听 | 每天少于5分钟
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO8rOYAA6E2AUL_Tw3.m4a?channel=rss&album_id=14812466&track_id=1040542995&uid=83949625&jt=https://podcast.xmcdn.com/storages/6c9b-audiofreehighqps/26/8B/GKwRIMAO8rOYAA6E2AUL_Tw3.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
@@ -47,20 +47,7 @@
 
 ---
 
-### 4. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
-
-**播客**: 创业内幕 Startup Insider
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 5. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
+### 4. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
 
 **播客**: What's Next｜科技早知道
 
@@ -73,7 +60,7 @@
 
 ---
 
-### 6. ZooWork胡宁：让企业的AI越跑越懂它
+### 5. ZooWork胡宁：让企业的AI越跑越懂它
 
 **播客**: AI炼金术
 
@@ -86,20 +73,20 @@
 
 ---
 
-### 7. 爵士乐到底在听什么？feat. 徐之曈
+### 6. 说说王菲：二十三年后…本来无一事？
 
-**播客**: Vibration 歪波音室
+**播客**: 周末变奏 Key Change
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a)
+- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7O2u8/keychangefm/8202649930_285858.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 8. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
+### 7. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
 
 **播客**: 文化有限
 
@@ -112,7 +99,7 @@
 
 ---
 
-### 9. 154 ✪ 城市商业新机遇
+### 8. 154 ✪ 城市商业新机遇
 
 **播客**: 疯投圈
 
@@ -125,15 +112,28 @@
 
 ---
 
-### 10. BYM 359｜播客的灵魂不是降噪
+### 9. 903: The Big Blob of Compute
 
-**播客**: Blow Your Mind (BYM S02)
+**播客**: This American Life
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
+- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 10. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+
+**播客**: 硅谷101
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
