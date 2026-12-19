@@ -1,7 +1,7 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-19 11:31  
+> 📅 **更新时间**: 2026-12-19 16:33  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
@@ -21,20 +21,7 @@
 
 ---
 
-### 2. 第3238期:Drone strike in Sudan kills 23
-
-**播客**: 英语每日一听 | 每天少于5分钟
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO8rOYAA6E2AUL_Tw3.m4a?channel=rss&album_id=14812466&track_id=1040542995&uid=83949625&jt=https://podcast.xmcdn.com/storages/6c9b-audiofreehighqps/26/8B/GKwRIMAO8rOYAA6E2AUL_Tw3.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 3. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+### 2. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
 
 **播客**: 晚点聊 LateTalk
 
@@ -47,7 +34,7 @@
 
 ---
 
-### 4. 【随机波动184】梁杰财之死
+### 3. 【随机波动184】梁杰财之死
 
 **播客**: 随机波动StochasticVolatility
 
@@ -60,7 +47,7 @@
 
 ---
 
-### 5. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
+### 4. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
 
 **播客**: 创业内幕 Startup Insider
 
@@ -73,7 +60,7 @@
 
 ---
 
-### 6. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
+### 5. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
 
 **播客**: What's Next｜科技早知道
 
@@ -86,20 +73,20 @@
 
 ---
 
-### 7. 说说王菲：二十三年后…本来无一事？
+### 6. ZooWork胡宁：让企业的AI越跑越懂它
 
-**播客**: 周末变奏 Key Change
+**播客**: AI炼金术
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7O2u8/keychangefm/8202649930_285858.mp3)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 8. 爵士乐到底在听什么？feat. 徐之曈
+### 7. 爵士乐到底在听什么？feat. 徐之曈
 
 **播客**: Vibration 歪波音室
 
@@ -112,7 +99,7 @@
 
 ---
 
-### 9. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
+### 8. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
 
 **播客**: 文化有限
 
@@ -125,7 +112,7 @@
 
 ---
 
-### 10. 154 ✪ 城市商业新机遇
+### 9. 154 ✪ 城市商业新机遇
 
 **播客**: 疯投圈
 
@@ -134,6 +121,19 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep154.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 10. BYM 359｜播客的灵魂不是降噪
+
+**播客**: Blow Your Mind (BYM S02)
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
