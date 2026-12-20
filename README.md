@@ -1,7 +1,7 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-20 11:40  
+> 📅 **更新时间**: 2026-12-20 16:51  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
@@ -73,7 +73,20 @@
 
 ---
 
-### 6. 说说王菲：二十三年后…本来无一事？
+### 6. ZooWork胡宁：让企业的AI越跑越懂它
+
+**播客**: AI炼金术
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 7. 说说王菲：二十三年后…本来无一事？
 
 **播客**: 周末变奏 Key Change
 
@@ -82,19 +95,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7O2u8/keychangefm/8202649930_285858.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. 爵士乐到底在听什么？feat. 徐之曈
-
-**播客**: Vibration 歪波音室
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
@@ -112,28 +112,28 @@
 
 ---
 
-### 9. BYM 359｜播客的灵魂不是降噪
+### 9. 154 ✪ 城市商业新机遇
 
-**播客**: Blow Your Mind (BYM S02)
+**播客**: 疯投圈
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
+- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep154.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 10. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+### 10. 903: The Big Blob of Compute
 
-**播客**: 硅谷101
+**播客**: This American Life
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3)
+- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---

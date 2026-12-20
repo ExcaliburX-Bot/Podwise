@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-20 11:40:24
+> 📅 生成时间: 2026-12-20 16:51:59
 > 📊 总计: 10 个播客
 
 ---
@@ -154,7 +154,34 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/200d
 
 ---
 
-### 6. 说说王菲：二十三年后…本来无一事？
+### 6. ZooWork胡宁：让企业的AI越跑越懂它
+
+**播客名称**: AI炼金术
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
+```
+
+</details>
+
+---
+
+### 7. 说说王菲：二十三年后…本来无一事？
 
 **播客名称**: 周末变奏 Key Change
 
@@ -175,33 +202,6 @@ https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7
 音频链接（点击复制）:
 ```
 https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7O2u8/keychangefm/8202649930_285858.mp3
-```
-
-</details>
-
----
-
-### 7. 爵士乐到底在听什么？feat. 徐之曈
-
-**播客名称**: Vibration 歪波音室
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a
 ```
 
 </details>
@@ -235,15 +235,15 @@ https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887
 
 ---
 
-### 9. BYM 359｜播客的灵魂不是降噪
+### 9. 154 ✪ 城市商业新机遇
 
-**播客名称**: Blow Your Mind (BYM S02)
+**播客名称**: 疯投圈
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
+https://rio.xyzcdn.net/crazycapital/ep154.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -255,22 +255,22 @@ https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=69903
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
+https://rio.xyzcdn.net/crazycapital/ep154.mp3
 ```
 
 </details>
 
 ---
 
-### 10. E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来
+### 10. 903: The Big Blob of Compute
 
-**播客名称**: 硅谷101
+**播客名称**: This American Life
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache
 ```
 
 **导入状态**: ⬜ 待导入
@@ -282,7 +282,7 @@ https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990
 
 音频链接（点击复制）:
 ```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/0990e8ed-4754-4506-924b-3008364eeddf.mp3
+https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache
 ```
 
 </details>

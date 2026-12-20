@@ -50,6 +50,16 @@
     "source_rss": "https://feeds.fireside.fm/guiguzaozhidao/rss"
   },
   {
+    "eid": "opOJAUOD5rO.m4a",
+    "title": "ZooWork胡宁：让企业的AI越跑越懂它",
+    "podcast": {
+      "title": "AI炼金术"
+    },
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a",
+    "pubDate": "2026-12-16T00:19:56+00:00",
+    "source_rss": "https://www.ximalaya.com/album/74194808.xml"
+  },
+  {
     "eid": "9930_285858.mp3",
     "title": "说说王菲：二十三年后…本来无一事？",
     "podcast": {
@@ -60,16 +70,6 @@
     "source_rss": "https://keychange.xyz/episodes/feed.xml"
   },
   {
-    "eid": "OAruq7PaCS2.m4a",
-    "title": "爵士乐到底在听什么？feat. 徐之曈",
-    "podcast": {
-      "title": "Vibration 歪波音室"
-    },
-    "enclosureUrl": "https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a",
-    "pubDate": "2026-12-15T06:00:00+08:00",
-    "source_rss": "https://s2.proxy.wavpub.com/vibration.xml"
-  },
-  {
     "eid": "1wJ_wUMxaP2.m4a",
     "title": "Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？",
     "podcast": {
@@ -78,6 +78,26 @@
     "enclosureUrl": "https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887212&track_id=1040844047&uid=68693381&jt=https://podcast.xmcdn.com/storages/99b0-audiofreehighqps/E7/3B/GKwRIDoO9GIkA1wJ_wUMxaP2.m4a",
     "pubDate": "2026-12-14T23:00:00+00:00",
     "source_rss": "https://www.ximalaya.com/album/29887212.xml"
+  },
+  {
+    "eid": "pital/ep154.mp3",
+    "title": "154 ✪ 城市商业新机遇",
+    "podcast": {
+      "title": "疯投圈"
+    },
+    "enclosureUrl": "https://rio.xyzcdn.net/crazycapital/ep154.mp3",
+    "pubDate": "2026-12-14T22:00:00+00:00",
+    "source_rss": "https://crazy.capital/feed"
+  },
+  {
+    "eid": "acf85c5&nocache",
+    "title": "903: The Big Blob of Compute",
+    "podcast": {
+      "title": "This American Life"
+    },
+    "enclosureUrl": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache",
+    "pubDate": "2026-12-13T20:00:00-05:00",
+    "source_rss": "https://www.thisamericanlife.org/podcast/rss.xml"
   },
   {
     "eid": "hnuCgUL1ZAC.m4a",
@@ -130,16 +150,6 @@
     "source_rss": "https://sspai.typlog.io/episodes/feed.xml"
   },
   {
-    "eid": "i15AARpYX8B.m4a",
-    "title": "一位自由译者转型之路和她经历的AI未来",
-    "podcast": {
-      "title": "二维吾码"
-    },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJENYaQrAi15AARpYX8B.m4a?channel=rss&album_id=44299765&track_id=956278605&uid=273061034&jt=https://podcast.xmcdn.com/storages/ae64-audiofreehighqps/53/9C/GKwRIJENYaQrAi15AARpYX8B.m4a",
-    "pubDate": "2026-02-11T06:00:00+00:00",
-    "source_rss": "https://www.ximalaya.com/album/44299765.xml"
-  },
-  {
     "eid": "a7e460d19ed.mp3",
     "title": "好词，若龙",
     "podcast": {
@@ -158,6 +168,16 @@
     "enclosureUrl": "https://jt.ximalaya.com//CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a?channel=rss&album_id=23446672&track_id=420278002&uid=43720750&jt=https://podcast.xmcdn.com/storages/4df6-audiofreehighqps/44/40/CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a",
     "pubDate": "2021-05-31T02:45:34+00:00",
     "source_rss": "https://www.ximalaya.com/album/23446672.xml"
+  },
+  {
+    "eid": "y=172BB350-0089",
+    "title": "塑造非洲的震撼历史 | 古思·卡斯利-哈尔福德",
+    "podcast": {
+      "title": "TEDTalks 社会与文化"
+    },
+    "enclosureUrl": "https://download.ted.com/products/87061.mp4?apikey=172BB350-0089",
+    "pubDate": "2017-10-20T15:11:09+00:00",
+    "source_rss": "http://feeds.feedburner.com/ChinesePodcastSocietyAndCulture"
   },
   {
     "eid": "y=172BB350-0090",
