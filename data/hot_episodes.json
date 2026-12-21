@@ -1,13 +1,13 @@
 [
   {
-    "eid": "QHqDMMR9EDA.m4a",
-    "title": "神专丨王菲《浮躁》：一切都好，只缺烦恼",
+    "eid": "8bb7b894315.mp3",
+    "title": "当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40",
     "podcast": {
-      "title": "Vibration 歪波音室"
+      "title": "What's Next｜科技早知道"
     },
-    "enclosureUrl": "https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a",
-    "pubDate": "2026-12-21T05:30:00+08:00",
-    "source_rss": "https://s2.proxy.wavpub.com/vibration.xml"
+    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3",
+    "pubDate": "2026-12-21T17:00:00+08:00",
+    "source_rss": "https://feeds.fireside.fm/guiguzaozhidao/rss"
   },
   {
     "eid": "A5xwgUMcgXt.m4a",
@@ -50,6 +50,16 @@
     "source_rss": "https://feeds.npr.org/510289/podcast.xml"
   },
   {
+    "eid": "ee3ce2659ca.mp3",
+    "title": "193: 对话妙动杨硕：机器人工程师也可以很浪漫",
+    "podcast": {
+      "title": "晚点聊 LateTalk"
+    },
+    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3",
+    "pubDate": "2026-12-18T15:00:00+08:00",
+    "source_rss": "https://podcast.latepost.com/rss"
+  },
+  {
     "eid": "b8deffdd9a9.mp3",
     "title": "【随机波动184】梁杰财之死",
     "podcast": {
@@ -68,26 +78,6 @@
     "enclosureUrl": "https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a",
     "pubDate": "2026-12-17T22:00:00+00:00",
     "source_rss": "https://www.ximalaya.com/album/20119986.xml"
-  },
-  {
-    "eid": "6717056bf7f.mp3",
-    "title": "年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39",
-    "podcast": {
-      "title": "What's Next｜科技早知道"
-    },
-    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/200d4e47-1acc-491a-bcb9-e6717056bf7f.mp3",
-    "pubDate": "2026-12-17T16:00:00+08:00",
-    "source_rss": "https://feeds.fireside.fm/guiguzaozhidao/rss"
-  },
-  {
-    "eid": "opOJAUOD5rO.m4a",
-    "title": "ZooWork胡宁：让企业的AI越跑越懂它",
-    "podcast": {
-      "title": "AI炼金术"
-    },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a",
-    "pubDate": "2026-12-16T00:19:56+00:00",
-    "source_rss": "https://www.ximalaya.com/album/74194808.xml"
   },
   {
     "eid": "9930_285858.mp3",
@@ -120,14 +110,24 @@
     "source_rss": "https://crazy.capital/feed"
   },
   {
-    "eid": "hnuCgUL1ZAC.m4a",
-    "title": "BYM 359｜播客的灵魂不是降噪",
+    "eid": "e689d/media.mp3",
+    "title": "谁能成为鉴赏家：一部文化史",
     "podcast": {
-      "title": "Blow Your Mind (BYM S02)"
+      "title": "艺术有读"
     },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a",
-    "pubDate": "2026-12-12T01:01:36+00:00",
-    "source_rss": "https://www.ximalaya.com/album/6990384.xml"
+    "enclosureUrl": "https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3",
+    "pubDate": "2026-12-06T00:32:24+00:00",
+    "source_rss": "https://feeds.acast.com/public/shows/618ae0957929510012e11e6a"
+  },
+  {
+    "eid": "472f5f81dba.mp3",
+    "title": "69 生命里那些虚惊一场：命运如何温柔地放过了我们？",
+    "podcast": {
+      "title": "放学以后After school"
+    },
+    "enclosureUrl": "https://anchor.fm/s/81d05f80/podcast/play/129976179/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F9df51ffe-fa43-00f1-f885-5472f5f81dba.mp3",
+    "pubDate": "2026-11-24T16:00:00+00:00",
+    "source_rss": "https://anchor.fm/s/81d05f80/podcast/rss"
   },
   {
     "eid": "2930_348547.mp3",
@@ -138,16 +138,6 @@
     "enclosureUrl": "https://r.typlog.com/eyJzIjoxODkzLCJlIjo4Nzg0NCwidCI6MX0.tnM4OCkZPaXBDROwALgWKqbArkk/sspai/8218162930_348547.mp3",
     "pubDate": "2026-06-16T03:09:31+00:00",
     "source_rss": "https://sspai.typlog.io/episodes/feed.xml"
-  },
-  {
-    "eid": "ZwgVQQePavV.m4a",
-    "title": "71. AI x 肿瘤社区 | 当癌症患者开始自救：小x宝开源项目的诞生",
-    "podcast": {
-      "title": "扩博智聊 | 有AI味道的访谈节目"
-    },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIDoMu5LbAZwgVQQePavV.m4a?channel=rss&album_id=58531642&track_id=918653265&uid=395843527&jt=https://podcast.xmcdn.com/storages/1fe4-audiofreehighqps/7B/EE/GKwRIDoMu5LbAZwgVQQePavV.m4a",
-    "pubDate": "2025-10-09T23:30:00+00:00",
-    "source_rss": "https://www.ximalaya.com/album/58531642.xml"
   },
   {
     "eid": "a7e460d19ed.mp3",
@@ -170,6 +160,16 @@
     "source_rss": "https://www.ximalaya.com/album/23446672.xml"
   },
   {
+    "eid": "o-aacv2-48K.m4a",
+    "title": "00.美音磨耳朵28句（词汇简单）",
+    "podcast": {
+      "title": "高效磨耳朵 | 最好的英语听力资源"
+    },
+    "enclosureUrl": "https://jt.ximalaya.com//CKwRINsEAmKjAE5qdQCIedho-aacv2-48K.m4a?channel=rss&album_id=46602128&track_id=386545338&uid=16647096&jt=https://podcast.xmcdn.com/storages/52ff-audiofreehighqps/A9/FA/CKwRINsEAmKjAE5qdQCIedho-aacv2-48K.m4a",
+    "pubDate": "2021-02-17T04:46:18+00:00",
+    "source_rss": "https://www.ximalaya.com/album/46602128.xml"
+  },
+  {
     "eid": "y=172BB350-0089",
     "title": "塑造非洲的震撼历史 | 古思·卡斯利-哈尔福德",
     "podcast": {
@@ -180,14 +180,14 @@
     "source_rss": "http://feeds.feedburner.com/ChinesePodcastSocietyAndCulture"
   },
   {
-    "eid": "y=172BB350-0090",
-    "title": "克里斯·格迪斯: 未来的赛车 -- 每公里150英里, 并且没有司机 | Chris Gerdes",
+    "eid": "y=172BB350-0086",
+    "title": "Robert Gupta:音乐是良药，音乐令人心智健全 | Robert Gupta",
     "podcast": {
-      "title": "TEDTalks 科技"
+      "title": "TEDTalks 音乐"
     },
-    "enclosureUrl": "https://download.ted.com/talks/ChrisGerdes_2012X-480p-zh-cn.mp4?apikey=172BB350-0090",
-    "pubDate": "2012-07-11T15:00:23+00:00",
-    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastTechnology.xml"
+    "enclosureUrl": "https://download.ted.com/talks/RobertGupta_2010U-480p-zh-cn.mp4?apikey=172BB350-0086",
+    "pubDate": "2010-03-26T08:54:00+00:00",
+    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastMusic.xml"
   },
   {
     "eid": "y=172BB350-0088",
