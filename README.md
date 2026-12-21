@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-20 21:07  
+> 📅 **更新时间**: 2026-12-21 04:03  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3239期:Israeli opposition leader to form government
+### 1. 神专丨王菲《浮躁》：一切都好，只缺烦恼
+
+**播客**: Vibration 歪波音室
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. 第3240期:Germany will provide more air defense missiles to Ukraine
 
 **播客**: 英语每日一听 | 每天少于5分钟
 
@@ -16,12 +29,38 @@
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIDoO8rXwABLlRQUL_ncB.m4a?channel=rss&album_id=14812466&track_id=1040544368&uid=83949625&jt=https://podcast.xmcdn.com/storages/2c64-audiofreehighqps/01/F6/GKwRIDoO8rXwABLlRQUL_ncB.m4a)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIW4O88dPAA5xwgUMcgXt.m4a?channel=rss&album_id=14812466&track_id=1040739283&uid=83949625&jt=https://podcast.xmcdn.com/storages/2355-audiofreehighqps/CA/D3/GKwRIW4O88dPAA5xwgUMcgXt.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 2. Beware: the skincare sales trap
+### 3. 904: There’s a Word for That
+
+**播客**: This American Life
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 4. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+
+**播客**: 硅谷101
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 5. Beware: the skincare sales trap
 
 **播客**: Planet Money
 
@@ -34,7 +73,20 @@
 
 ---
 
-### 3. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
+### 6. 【随机波动184】梁杰财之死
+
+**播客**: 随机波动StochasticVolatility
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 7. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
 
 **播客**: 创业内幕 Startup Insider
 
@@ -47,7 +99,7 @@
 
 ---
 
-### 4. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
+### 8. 年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？| S10E39
 
 **播客**: What's Next｜科技早知道
 
@@ -60,7 +112,7 @@
 
 ---
 
-### 5. ZooWork胡宁：让企业的AI越跑越懂它
+### 9. ZooWork胡宁：让企业的AI越跑越懂它
 
 **播客**: AI炼金术
 
@@ -73,7 +125,7 @@
 
 ---
 
-### 6. 说说王菲：二十三年后…本来无一事？
+### 10. 说说王菲：二十三年后…本来无一事？
 
 **播客**: 周末变奏 Key Change
 
@@ -82,58 +134,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTAyOCwidCI6MX0.eKCs3_pInNM9LU_Zgdw7vf7O2u8/keychangefm/8202649930_285858.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. 爵士乐到底在听什么？feat. 徐之曈
-
-**播客**: Vibration 歪波音室
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tk.wavpub.com/WPTK_GId5qOAruq7PaCS2.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 8. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
-
-**播客**: 文化有限
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887212&track_id=1040844047&uid=68693381&jt=https://podcast.xmcdn.com/storages/99b0-audiofreehighqps/E7/3B/GKwRIDoO9GIkA1wJ_wUMxaP2.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. 154 ✪ 城市商业新机遇
-
-**播客**: 疯投圈
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep154.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 谁能成为鉴赏家：一部文化史
-
-**播客**: 艺术有读
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
