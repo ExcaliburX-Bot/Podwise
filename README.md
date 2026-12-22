@@ -1,7 +1,7 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-21 14:17  
+> 📅 **更新时间**: 2026-12-22 00:04  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
@@ -21,46 +21,20 @@
 
 ---
 
-### 2. 第3240期:Germany will provide more air defense missiles to Ukraine
+### 2. 神专丨王菲《浮躁》：一切都好，只缺烦恼
 
-**播客**: 英语每日一听 | 每天少于5分钟
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIW4O88dPAA5xwgUMcgXt.m4a?channel=rss&album_id=14812466&track_id=1040739283&uid=83949625&jt=https://podcast.xmcdn.com/storages/2355-audiofreehighqps/CA/D3/GKwRIW4O88dPAA5xwgUMcgXt.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 3. 904: There’s a Word for That
-
-**播客**: This American Life
+**播客**: Vibration 歪波音室
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache)
+- 🎵 [音频文件](https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 4. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
-
-**播客**: 硅谷101
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 5. Beware: the skincare sales trap
+### 3. Beware: the skincare sales trap
 
 **播客**: Planet Money
 
@@ -68,25 +42,12 @@
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236)
+- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 6. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
-
-**播客**: 晚点聊 LateTalk
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. 【随机波动184】梁杰财之死
+### 4. 【随机波动184】梁杰财之死
 
 **播客**: 随机波动StochasticVolatility
 
@@ -99,7 +60,7 @@
 
 ---
 
-### 8. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
+### 5. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
 
 **播客**: 创业内幕 Startup Insider
 
@@ -112,7 +73,20 @@
 
 ---
 
-### 9. 说说王菲：二十三年后…本来无一事？
+### 6. ZooWork胡宁：让企业的AI越跑越懂它
+
+**播客**: AI炼金术
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 7. 说说王菲：二十三年后…本来无一事？
 
 **播客**: 周末变奏 Key Change
 
@@ -125,15 +99,41 @@
 
 ---
 
-### 10. Vol.365 乡土中国：剪不断理还乱，为什么我们总被人情困扰？
+### 8. BYM 359｜播客的灵魂不是降噪
 
-**播客**: 文化有限
+**播客**: Blow Your Mind (BYM S02)
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIDoO9GIkA1wJ_wUMxaP2.m4a?channel=rss&album_id=29887212&track_id=1040844047&uid=68693381&jt=https://podcast.xmcdn.com/storages/99b0-audiofreehighqps/E7/3B/GKwRIDoO9GIkA1wJ_wUMxaP2.m4a)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 9. 谁能成为鉴赏家：一部文化史
+
+**播客**: 艺术有读
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 10. 线索若隐若现：深入 Tim Cook 和 Nike 的商业连接
+
+**播客**: 少数派播客 SSPAI Podcast
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxODkzLCJlIjo4Nzg0NCwidCI6MX0.tnM4OCkZPaXBDROwALgWKqbArkk/sspai/8218162930_348547.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
