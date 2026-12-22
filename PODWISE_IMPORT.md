@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-22 13:31:18
+> 📅 生成时间: 2026-12-22 22:45:50
 > 📊 总计: 10 个播客
 
 ---
@@ -73,7 +73,34 @@ https://jt.ximalaya.com//GKwRIUEO88pEAAfOxgUMc4Oh.m4a?channel=rss&album_id=14812
 
 ---
 
-### 3. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
+### 3. Vol.366 冬日特辑：幸好还有这些东西可以喜欢
+
+**播客名称**: 文化有限
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887212&track_id=1042987975&uid=68693381&jt=https://podcast.xmcdn.com/storages/1c4e-audiofreehighqps/61/3C/GKwRIDoO_ulSBAcg_AURLAXq.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887212&track_id=1042987975&uid=68693381&jt=https://podcast.xmcdn.com/storages/1c4e-audiofreehighqps/61/3C/GKwRIDoO_ulSBAcg_AURLAXq.m4a
+```
+
+</details>
+
+---
+
+### 4. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
 
 **播客名称**: What's Next｜科技早知道
 
@@ -100,7 +127,7 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9e
 
 ---
 
-### 4. 神专丨王菲《浮躁》：一切都好，只缺烦恼
+### 5. 神专丨王菲《浮躁》：一切都好，只缺烦恼
 
 **播客名称**: Vibration 歪波音室
 
@@ -127,7 +154,7 @@ https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a
 
 ---
 
-### 5. 904: There’s a Word for That
+### 6. 904: There’s a Word for That
 
 **播客名称**: This American Life
 
@@ -148,33 +175,6 @@ https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audi
 音频链接（点击复制）:
 ```
 https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache
-```
-
-</details>
-
----
-
-### 6. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
-
-**播客名称**: 硅谷101
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
 ```
 
 </details>
@@ -208,7 +208,61 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 ---
 
-### 8. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
+### 8. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+
+**播客名称**: 晚点聊 LateTalk
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3
+```
+
+</details>
+
+---
+
+### 9. 【随机波动184】梁杰财之死
+
+**播客名称**: 随机波动StochasticVolatility
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3
+```
+
+</details>
+
+---
+
+### 10. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
 
 **播客名称**: 创业内幕 Startup Insider
 
@@ -229,60 +283,6 @@ https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119
 音频链接（点击复制）:
 ```
 https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a
-```
-
-</details>
-
----
-
-### 9. ZooWork胡宁：让企业的AI越跑越懂它
-
-**播客名称**: AI炼金术
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
-```
-
-</details>
-
----
-
-### 10. 154 ✪ 城市商业新机遇
-
-**播客名称**: 疯投圈
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://rio.xyzcdn.net/crazycapital/ep154.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://rio.xyzcdn.net/crazycapital/ep154.mp3
 ```
 
 </details>
