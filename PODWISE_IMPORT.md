@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-22 22:45:50
+> 📅 生成时间: 2026-12-23 04:52:40
 > 📊 总计: 10 个播客
 
 ---
@@ -19,7 +19,61 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 波峰波谷，快乐痛苦
+### 1. 第3242期:Japanese PM Sanae Takaichi’s hefty makeup bills spark public backlash
+
+**播客名称**: 英语每日一听 | 每天少于5分钟
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIJIO88y7AAdyRAUMdMlv.m4a?channel=rss&album_id=14812466&track_id=1040743252&uid=83949625&jt=https://podcast.xmcdn.com/storages/7172-audiofreehighqps/48/55/GKwRIJIO88y7AAdyRAUMdMlv.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIJIO88y7AAdyRAUMdMlv.m4a?channel=rss&album_id=14812466&track_id=1040743252&uid=83949625&jt=https://podcast.xmcdn.com/storages/7172-audiofreehighqps/48/55/GKwRIJIO88y7AAdyRAUMdMlv.m4a
+```
+
+</details>
+
+---
+
+### 2. 70 How are you？我真心地希望问一问你
+
+**播客名称**: 放学以后After school
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://anchor.fm/s/81d05f80/podcast/play/131975402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F05484794-11cd-d58a-bd8b-ae6cd211b681.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://anchor.fm/s/81d05f80/podcast/play/131975402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F05484794-11cd-d58a-bd8b-ae6cd211b681.mp3
+```
+
+</details>
+
+---
+
+### 3. 波峰波谷，快乐痛苦
 
 **播客名称**: 周末变奏 Key Change
 
@@ -46,34 +100,7 @@ https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4NzIzOCwidCI6MX0.r0IhWOR3X-sD2G78VYacFBA
 
 ---
 
-### 2. 第3241期:Defying Trump, Fed Sticks to 25-Basis-Point Rate Hike
-
-**播客名称**: 英语每日一听 | 每天少于5分钟
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIUEO88pEAAfOxgUMc4Oh.m4a?channel=rss&album_id=14812466&track_id=1040741245&uid=83949625&jt=https://podcast.xmcdn.com/storages/0282-audiofreehighqps/7B/5B/GKwRIUEO88pEAAfOxgUMc4Oh.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIUEO88pEAAfOxgUMc4Oh.m4a?channel=rss&album_id=14812466&track_id=1040741245&uid=83949625&jt=https://podcast.xmcdn.com/storages/0282-audiofreehighqps/7B/5B/GKwRIUEO88pEAAfOxgUMc4Oh.m4a
-```
-
-</details>
-
----
-
-### 3. Vol.366 冬日特辑：幸好还有这些东西可以喜欢
+### 4. Vol.366 冬日特辑：幸好还有这些东西可以喜欢
 
 **播客名称**: 文化有限
 
@@ -94,33 +121,6 @@ https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887
 音频链接（点击复制）:
 ```
 https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887212&track_id=1042987975&uid=68693381&jt=https://podcast.xmcdn.com/storages/1c4e-audiofreehighqps/61/3C/GKwRIDoO_ulSBAcg_AURLAXq.m4a
-```
-
-</details>
-
----
-
-### 4. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
-
-**播客名称**: What's Next｜科技早知道
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3
 ```
 
 </details>
@@ -154,15 +154,15 @@ https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a
 
 ---
 
-### 6. 904: There’s a Word for That
+### 6. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
 
-**播客名称**: This American Life
+**播客名称**: 硅谷101
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -174,7 +174,7 @@ https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audi
 
 音频链接（点击复制）:
 ```
-https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/d082de6b-9a3b-4309-a6d4-08afe41a8a13/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=d082de6b-9a3b-4309-a6d4-08afe41a8a13&nocache
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
 ```
 
 </details>
