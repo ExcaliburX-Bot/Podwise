@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-23 04:52:40
+> 📅 生成时间: 2026-12-23 13:08:27
 > 📊 总计: 10 个播客
 
 ---
@@ -19,15 +19,15 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3242期:Japanese PM Sanae Takaichi’s hefty makeup bills spark public backlash
+### 1. The Santa Suit (update)
 
-**播客名称**: 英语每日一听 | 每天少于5分钟
+**播客名称**: Planet Money
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIJIO88y7AAdyRAUMdMlv.m4a?channel=rss&album_id=14812466&track_id=1040743252&uid=83949625&jt=https://podcast.xmcdn.com/storages/7172-audiofreehighqps/48/55/GKwRIJIO88y7AAdyRAUMdMlv.m4a
+https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712
 ```
 
 **导入状态**: ⬜ 待导入
@@ -39,7 +39,7 @@ https://jt.ximalaya.com//GKwRIJIO88y7AAdyRAUMdMlv.m4a?channel=rss&album_id=14812
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIJIO88y7AAdyRAUMdMlv.m4a?channel=rss&album_id=14812466&track_id=1040743252&uid=83949625&jt=https://podcast.xmcdn.com/storages/7172-audiofreehighqps/48/55/GKwRIJIO88y7AAdyRAUMdMlv.m4a
+https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712
 ```
 
 </details>
@@ -100,15 +100,15 @@ https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4NzIzOCwidCI6MX0.r0IhWOR3X-sD2G78VYacFBA
 
 ---
 
-### 4. Vol.366 冬日特辑：幸好还有这些东西可以喜欢
+### 4. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
 
-**播客名称**: 文化有限
+**播客名称**: What's Next｜科技早知道
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887212&track_id=1042987975&uid=68693381&jt=https://podcast.xmcdn.com/storages/1c4e-audiofreehighqps/61/3C/GKwRIDoO_ulSBAcg_AURLAXq.m4a
+https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -120,7 +120,7 @@ https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887212&track_id=1042987975&uid=68693381&jt=https://podcast.xmcdn.com/storages/1c4e-audiofreehighqps/61/3C/GKwRIDoO_ulSBAcg_AURLAXq.m4a
+https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3
 ```
 
 </details>
@@ -154,61 +154,7 @@ https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a
 
 ---
 
-### 6. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
-
-**播客名称**: 硅谷101
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
-```
-
-</details>
-
----
-
-### 7. Beware: the skincare sales trap
-
-**播客名称**: Planet Money
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599
-```
-
-</details>
-
----
-
-### 8. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+### 6. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
 
 **播客名称**: 晚点聊 LateTalk
 
@@ -235,7 +181,7 @@ https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7
 
 ---
 
-### 9. 【随机波动184】梁杰财之死
+### 7. 【随机波动184】梁杰财之死
 
 **播客名称**: 随机波动StochasticVolatility
 
@@ -262,7 +208,7 @@ https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e2
 
 ---
 
-### 10. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
+### 8. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
 
 **播客名称**: 创业内幕 Startup Insider
 
@@ -283,6 +229,60 @@ https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119
 音频链接（点击复制）:
 ```
 https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a
+```
+
+</details>
+
+---
+
+### 9. ZooWork胡宁：让企业的AI越跑越懂它
+
+**播客名称**: AI炼金术
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
+```
+
+</details>
+
+---
+
+### 10. 154 ✪ 城市商业新机遇
+
+**播客名称**: 疯投圈
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://rio.xyzcdn.net/crazycapital/ep154.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://rio.xyzcdn.net/crazycapital/ep154.mp3
 ```
 
 </details>
