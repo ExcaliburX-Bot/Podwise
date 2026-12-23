@@ -1,7 +1,7 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-23 13:08  
+> 📅 **更新时间**: 2026-12-23 22:36  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
@@ -21,7 +21,20 @@
 
 ---
 
-### 2. 70 How are you？我真心地希望问一问你
+### 2. Lights, Camera, Christmas!
+
+**播客**: This American Life
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 3. 70 How are you？我真心地希望问一问你
 
 **播客**: 放学以后After school
 
@@ -34,20 +47,20 @@
 
 ---
 
-### 3. 波峰波谷，快乐痛苦
+### 4. Vol.366 冬日特辑：幸好还有这些东西可以喜欢
 
-**播客**: 周末变奏 Key Change
+**播客**: 文化有限
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4NzIzOCwidCI6MX0.r0IhWOR3X-sD2G78VYacFBAxINg/keychangefm/8202078597_034345.mp3)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887212&track_id=1042987975&uid=68693381&jt=https://podcast.xmcdn.com/storages/1c4e-audiofreehighqps/61/3C/GKwRIDoO_ulSBAcg_AURLAXq.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 4. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
+### 5. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
 
 **播客**: What's Next｜科技早知道
 
@@ -60,7 +73,7 @@
 
 ---
 
-### 5. 神专丨王菲《浮躁》：一切都好，只缺烦恼
+### 6. 神专丨王菲《浮躁》：一切都好，只缺烦恼
 
 **播客**: Vibration 歪波音室
 
@@ -73,7 +86,20 @@
 
 ---
 
-### 6. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+### 7. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+
+**播客**: 硅谷101
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 8. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
 
 **播客**: 晚点聊 LateTalk
 
@@ -86,54 +112,28 @@
 
 ---
 
-### 7. 【随机波动184】梁杰财之死
+### 9. BYM 359｜播客的灵魂不是降噪
 
-**播客**: 随机波动StochasticVolatility
+**播客**: Blow Your Mind (BYM S02)
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 8. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
+### 10. 谁能成为鉴赏家：一部文化史
 
-**播客**: 创业内幕 Startup Insider
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. ZooWork胡宁：让企业的AI越跑越懂它
-
-**播客**: AI炼金术
+**播客**: 艺术有读
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 154 ✪ 城市商业新机遇
-
-**播客**: 疯投圈
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep154.mp3)
+- 🎵 [音频文件](https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
