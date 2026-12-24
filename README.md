@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-23 22:36  
+> 📅 **更新时间**: 2026-12-24 04:57  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. The Santa Suit (update)
+### 1. 第3243期:Major study into 'forever chemicals' in people's bodies launched in UK
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIW4O-7EfAARNkAUPwGNO.m4a?channel=rss&album_id=14812466&track_id=1042365198&uid=83949625&jt=https://podcast.xmcdn.com/storages/3acc-audiofreehighqps/DC/55/GKwRIW4O-7EfAARNkAUPwGNO.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. The Santa Suit (update)
 
 **播客**: Planet Money
 
@@ -21,7 +34,7 @@
 
 ---
 
-### 2. Lights, Camera, Christmas!
+### 3. Lights, Camera, Christmas!
 
 **播客**: This American Life
 
@@ -34,7 +47,7 @@
 
 ---
 
-### 3. 70 How are you？我真心地希望问一问你
+### 4. 70 How are you？我真心地希望问一问你
 
 **播客**: 放学以后After school
 
@@ -47,7 +60,20 @@
 
 ---
 
-### 4. Vol.366 冬日特辑：幸好还有这些东西可以喜欢
+### 5. 波峰波谷，快乐痛苦
+
+**播客**: 周末变奏 Key Change
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4NzIzOCwidCI6MX0.r0IhWOR3X-sD2G78VYacFBAxINg/keychangefm/8202078597_034345.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 6. Vol.366 冬日特辑：幸好还有这些东西可以喜欢
 
 **播客**: 文化有限
 
@@ -60,7 +86,7 @@
 
 ---
 
-### 5. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
+### 7. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
 
 **播客**: What's Next｜科技早知道
 
@@ -73,20 +99,7 @@
 
 ---
 
-### 6. 神专丨王菲《浮躁》：一切都好，只缺烦恼
-
-**播客**: Vibration 歪波音室
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+### 8. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
 
 **播客**: 硅谷101
 
@@ -99,7 +112,7 @@
 
 ---
 
-### 8. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+### 9. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
 
 **播客**: 晚点聊 LateTalk
 
@@ -112,28 +125,15 @@
 
 ---
 
-### 9. BYM 359｜播客的灵魂不是降噪
+### 10. 【随机波动184】梁杰财之死
 
-**播客**: Blow Your Mind (BYM S02)
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 谁能成为鉴赏家：一部文化史
-
-**播客**: 艺术有读
+**播客**: 随机波动StochasticVolatility
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3)
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
