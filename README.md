@@ -1,22 +1,22 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-24 13:17  
+> 📅 **更新时间**: 2026-12-24 22:30  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. The Santa Suit (update)
+### 1. S8 Vol.37 中科院祁楠&硅光概念验证平台杨丰赫：OCI标准来了，微环凭什么站上 C 位？
 
-**播客**: Planet Money
+**播客**: 创业内幕 Startup Insider
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIDoPAnA_Afqz4wUSVYnh.m4a?channel=rss&album_id=20119986&track_id=1043844164&uid=103704303&jt=https://podcast.xmcdn.com/storages/2470-audiofreehighqps/61/C8/GKwRIDoPAnA_Afqz4wUSVYnh.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
@@ -60,7 +60,46 @@
 
 ---
 
-### 5. 【随机波动184】梁杰财之死
+### 5. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
+
+**播客**: What's Next｜科技早知道
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 6. 神专丨王菲《浮躁》：一切都好，只缺烦恼
+
+**播客**: Vibration 歪波音室
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 7. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+
+**播客**: 晚点聊 LateTalk
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 8. 【随机波动184】梁杰财之死
 
 **播客**: 随机波动StochasticVolatility
 
@@ -73,20 +112,7 @@
 
 ---
 
-### 6. S8 Vol.36 超磁新能王超：「永远还差50年」的核聚变，这次可能只差20年
-
-**播客**: 创业内幕 Startup Insider
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJEO-bNbATHqygUO96Gj.m4a?channel=rss&album_id=20119986&track_id=1041949908&uid=103704303&jt=https://podcast.xmcdn.com/storages/7ab0-audiofreehighqps/F6/AA/GKwRIJEO-bNbATHqygUO96Gj.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. ZooWork胡宁：让企业的AI越跑越懂它
+### 9. ZooWork胡宁：让企业的AI越跑越懂它
 
 **播客**: AI炼金术
 
@@ -99,7 +125,7 @@
 
 ---
 
-### 8. 154 ✪ 城市商业新机遇
+### 10. 154 ✪ 城市商业新机遇
 
 **播客**: 疯投圈
 
@@ -108,32 +134,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep154.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. BYM 359｜播客的灵魂不是降噪
-
-**播客**: Blow Your Mind (BYM S02)
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 谁能成为鉴赏家：一部文化史
-
-**播客**: 艺术有读
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
