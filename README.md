@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-24 22:30  
+> 📅 **更新时间**: 2026-12-25 04:44  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. S8 Vol.37 中科院祁楠&硅光概念验证平台杨丰赫：OCI标准来了，微环凭什么站上 C 位？
+### 1. 第3244期:Pakistan says more than a dozen people have been killed.
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEO-7YrAA40FgUPxEib.m4a?channel=rss&album_id=14812466&track_id=1042368632&uid=83949625&jt=https://podcast.xmcdn.com/storages/aec7-audiofreehighqps/8B/06/GKwRIUEO-7YrAA40FgUPxEib.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. S8 Vol.37 中科院祁楠&硅光概念验证平台杨丰赫：OCI标准来了，微环凭什么站上 C 位？
 
 **播客**: 创业内幕 Startup Insider
 
@@ -21,7 +34,20 @@
 
 ---
 
-### 2. 70 How are you？我真心地希望问一问你
+### 3. The Santa Suit (update)
+
+**播客**: Planet Money
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 4. 70 How are you？我真心地希望问一问你
 
 **播客**: 放学以后After school
 
@@ -34,20 +60,7 @@
 
 ---
 
-### 3. 波峰波谷，快乐痛苦
-
-**播客**: 周末变奏 Key Change
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4NzIzOCwidCI6MX0.r0IhWOR3X-sD2G78VYacFBAxINg/keychangefm/8202078597_034345.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 4. Vol.366 冬日特辑：幸好还有这些东西可以喜欢
+### 5. Vol.366 冬日特辑：幸好还有这些东西可以喜欢
 
 **播客**: 文化有限
 
@@ -60,7 +73,7 @@
 
 ---
 
-### 5. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
+### 6. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
 
 **播客**: What's Next｜科技早知道
 
@@ -73,7 +86,7 @@
 
 ---
 
-### 6. 神专丨王菲《浮躁》：一切都好，只缺烦恼
+### 7. 神专丨王菲《浮躁》：一切都好，只缺烦恼
 
 **播客**: Vibration 歪波音室
 
@@ -86,7 +99,20 @@
 
 ---
 
-### 7. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+### 8. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+
+**播客**: 硅谷101
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 9. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
 
 **播客**: 晚点聊 LateTalk
 
@@ -99,7 +125,7 @@
 
 ---
 
-### 8. 【随机波动184】梁杰财之死
+### 10. 【随机波动184】梁杰财之死
 
 **播客**: 随机波动StochasticVolatility
 
@@ -108,32 +134,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. ZooWork胡宁：让企业的AI越跑越懂它
-
-**播客**: AI炼金术
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 154 ✪ 城市商业新机遇
-
-**播客**: 疯投圈
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep154.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
