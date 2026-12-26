@@ -1,7 +1,7 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-26 12:28  
+> 📅 **更新时间**: 2026-12-26 21:24  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
@@ -73,7 +73,33 @@
 
 ---
 
-### 6. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+### 6. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
+
+**播客**: What's Next｜科技早知道
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 7. 神专丨王菲《浮躁》：一切都好，只缺烦恼
+
+**播客**: Vibration 歪波音室
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 8. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
 
 **播客**: 硅谷101
 
@@ -86,7 +112,7 @@
 
 ---
 
-### 7. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+### 9. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
 
 **播客**: 晚点聊 LateTalk
 
@@ -99,41 +125,15 @@
 
 ---
 
-### 8. ZooWork胡宁：让企业的AI越跑越懂它
+### 10. 【随机波动184】梁杰财之死
 
-**播客**: AI炼金术
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. 154 ✪ 城市商业新机遇
-
-**播客**: 疯投圈
+**播客**: 随机波动StochasticVolatility
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep154.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. BYM 359｜播客的灵魂不是降噪
-
-**播客**: Blow Your Mind (BYM S02)
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
