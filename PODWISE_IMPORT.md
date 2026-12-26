@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-26 04:41:43
+> 📅 生成时间: 2026-12-26 12:28:40
 > 📊 总计: 10 个播客
 
 ---
@@ -154,15 +154,15 @@ https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4NzIzOCwidCI6MX0.r0IhWOR3X-sD2G78VYacFBA
 
 ---
 
-### 6. 神专丨王菲《浮躁》：一切都好，只缺烦恼
+### 6. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
 
-**播客名称**: Vibration 歪波音室
+**播客名称**: 硅谷101
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -174,7 +174,7 @@ https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a
 
 音频链接（点击复制）:
 ```
-https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a
+https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
 ```
 
 </details>
@@ -208,7 +208,34 @@ https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7
 
 ---
 
-### 8. 154 ✪ 城市商业新机遇
+### 8. ZooWork胡宁：让企业的AI越跑越懂它
+
+**播客名称**: AI炼金术
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a
+```
+
+</details>
+
+---
+
+### 9. 154 ✪ 城市商业新机遇
 
 **播客名称**: 疯投圈
 
@@ -235,7 +262,7 @@ https://rio.xyzcdn.net/crazycapital/ep154.mp3
 
 ---
 
-### 9. BYM 359｜播客的灵魂不是降噪
+### 10. BYM 359｜播客的灵魂不是降噪
 
 **播客名称**: Blow Your Mind (BYM S02)
 
@@ -256,33 +283,6 @@ https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=69903
 音频链接（点击复制）:
 ```
 https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
-```
-
-</details>
-
----
-
-### 10. 谁能成为鉴赏家：一部文化史
-
-**播客名称**: 艺术有读
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3
 ```
 
 </details>

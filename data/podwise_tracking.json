@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:41:43.436129",
+  "generated_at": "2026-12-26T12:28:40.606126",
   "total_count": 10,
   "episodes": [
     {
@@ -54,9 +54,9 @@
     },
     {
       "rank": 6,
-      "title": "神专丨王菲《浮躁》：一切都好，只缺烦恼",
-      "podcast": "Vibration 歪波音室",
-      "audio_url": "https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a",
+      "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+      "podcast": "硅谷101",
+      "audio_url": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
@@ -74,6 +74,16 @@
     },
     {
       "rank": 8,
+      "title": "ZooWork胡宁：让企业的AI越跑越懂它",
+      "podcast": "AI炼金术",
+      "audio_url": "https://jt.ximalaya.com//GKwRIMAO95zxAopOJAUOD5rO.m4a?channel=rss&album_id=74194808&track_id=1041524564&uid=28103699&jt=https://podcast.xmcdn.com/storages/cda0-audiofreehighqps/CC/24/GKwRIMAO95zxAopOJAUOD5rO.m4a",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 9,
       "title": "154 ✪ 城市商业新机遇",
       "podcast": "疯投圈",
       "audio_url": "https://rio.xyzcdn.net/crazycapital/ep154.mp3",
@@ -83,20 +93,10 @@
       "notes": ""
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "BYM 359｜播客的灵魂不是降噪",
       "podcast": "Blow Your Mind (BYM S02)",
       "audio_url": "https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 10,
-      "title": "谁能成为鉴赏家：一部文化史",
-      "podcast": "艺术有读",
-      "audio_url": "https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
