@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:27:43.130722",
+  "generated_at": "2026-12-27T12:42:11.784977",
   "total_count": 10,
   "episodes": [
     {
@@ -64,16 +64,6 @@
     },
     {
       "rank": 7,
-      "title": "Vol.366 冬日特辑：幸好还有这些东西可以喜欢",
-      "podcast": "文化有限",
-      "audio_url": "https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887212&track_id=1042987975&uid=68693381&jt=https://podcast.xmcdn.com/storages/1c4e-audiofreehighqps/61/3C/GKwRIDoO_ulSBAcg_AURLAXq.m4a",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 8,
       "title": "当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40",
       "podcast": "What's Next｜科技早知道",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3",
@@ -83,7 +73,7 @@
       "notes": ""
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "神专丨王菲《浮躁》：一切都好，只缺烦恼",
       "podcast": "Vibration 歪波音室",
       "audio_url": "https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a",
@@ -93,10 +83,20 @@
       "notes": ""
     },
     {
-      "rank": 10,
+      "rank": 9,
       "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
       "podcast": "硅谷101",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 10,
+      "title": "193: 对话妙动杨硕：机器人工程师也可以很浪漫",
+      "podcast": "晚点聊 LateTalk",
+      "audio_url": "https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
