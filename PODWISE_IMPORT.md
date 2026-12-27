@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-27 12:42:11
+> 📅 生成时间: 2026-12-27 21:54:04
 > 📊 总计: 10 个播客
 
 ---
@@ -19,7 +19,88 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3246期:NYC Mayor says the Liang Jie Cai case is not a hate crime.
+### 1. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
+
+**播客名称**: Vibration 歪波音室
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://tk.wavpub.com/WPTK_aqtGHh6I7G7Paq7n.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://tk.wavpub.com/WPTK_aqtGHh6I7G7Paq7n.m4a
+```
+
+</details>
+
+---
+
+### 2. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
+
+**播客名称**: 疯投圈
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://rio.xyzcdn.net/crazycapital/ep155.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://rio.xyzcdn.net/crazycapital/ep155.mp3
+```
+
+</details>
+
+---
+
+### 3. 不是圣诞节歌单但是祝你暖暖 🌲
+
+**播客名称**: 周末变奏 Key Change
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTEyOSwidCI6MX0.oi84m3NnwsHo3FJU45il59DeCNE/keychangefm/8201610495_271075.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTEyOSwidCI6MX0.oi84m3NnwsHo3FJU45il59DeCNE/keychangefm/8201610495_271075.mp3
+```
+
+</details>
+
+---
+
+### 4. 第3246期:NYC Mayor says the Liang Jie Cai case is not a hate crime.
 
 **播客名称**: 英语每日一听 | 每天少于5分钟
 
@@ -46,7 +127,7 @@ https://jt.ximalaya.com//GKwRIRwO-7vAAA5V2wUPyXfJ.m4a?channel=rss&album_id=14812
 
 ---
 
-### 2. The most economic holiday movie (Classic)
+### 5. The most economic holiday movie (Classic)
 
 **播客名称**: Planet Money
 
@@ -73,61 +154,7 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 ---
 
-### 3. S8 Vol.37 中科院祁楠&硅光概念验证平台杨丰赫：OCI标准来了，微环凭什么站上 C 位？
-
-**播客名称**: 创业内幕 Startup Insider
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIDoPAnA_Afqz4wUSVYnh.m4a?channel=rss&album_id=20119986&track_id=1043844164&uid=103704303&jt=https://podcast.xmcdn.com/storages/2470-audiofreehighqps/61/C8/GKwRIDoPAnA_Afqz4wUSVYnh.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIDoPAnA_Afqz4wUSVYnh.m4a?channel=rss&album_id=20119986&track_id=1043844164&uid=103704303&jt=https://podcast.xmcdn.com/storages/2470-audiofreehighqps/61/C8/GKwRIDoPAnA_Afqz4wUSVYnh.m4a
-```
-
-</details>
-
----
-
-### 4. Lights, Camera, Christmas!
-
-**播客名称**: This American Life
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache
-```
-
-</details>
-
----
-
-### 5. 70 How are you？我真心地希望问一问你
+### 6. 70 How are you？我真心地希望问一问你
 
 **播客名称**: 放学以后After school
 
@@ -148,33 +175,6 @@ https://anchor.fm/s/81d05f80/podcast/play/131975402/https%3A%2F%2Fd3ctxlq1ktw2nl
 音频链接（点击复制）:
 ```
 https://anchor.fm/s/81d05f80/podcast/play/131975402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F05484794-11cd-d58a-bd8b-ae6cd211b681.mp3
-```
-
-</details>
-
----
-
-### 6. 波峰波谷，快乐痛苦
-
-**播客名称**: 周末变奏 Key Change
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4NzIzOCwidCI6MX0.r0IhWOR3X-sD2G78VYacFBAxINg/keychangefm/8202078597_034345.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4NzIzOCwidCI6MX0.r0IhWOR3X-sD2G78VYacFBAxINg/keychangefm/8202078597_034345.mp3
 ```
 
 </details>
@@ -208,34 +208,7 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9e
 
 ---
 
-### 8. 神专丨王菲《浮躁》：一切都好，只缺烦恼
-
-**播客名称**: Vibration 歪波音室
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a
-```
-
-</details>
-
----
-
-### 9. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+### 8. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
 
 **播客名称**: 硅谷101
 
@@ -262,7 +235,7 @@ https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828b
 
 ---
 
-### 10. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+### 9. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
 
 **播客名称**: 晚点聊 LateTalk
 
@@ -283,6 +256,33 @@ https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7
 音频链接（点击复制）:
 ```
 https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3
+```
+
+</details>
+
+---
+
+### 10. BYM 359｜播客的灵魂不是降噪
+
+**播客名称**: Blow Your Mind (BYM S02)
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a
 ```
 
 </details>

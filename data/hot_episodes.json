@@ -1,5 +1,35 @@
 [
   {
+    "eid": "h6I7G7Paq7n.m4a",
+    "title": "12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！",
+    "podcast": {
+      "title": "Vibration 歪波音室"
+    },
+    "enclosureUrl": "https://tk.wavpub.com/WPTK_aqtGHh6I7G7Paq7n.m4a",
+    "pubDate": "2026-12-28T05:30:00+08:00",
+    "source_rss": "https://s2.proxy.wavpub.com/vibration.xml"
+  },
+  {
+    "eid": "pital/ep155.mp3",
+    "title": "155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼",
+    "podcast": {
+      "title": "疯投圈"
+    },
+    "enclosureUrl": "https://rio.xyzcdn.net/crazycapital/ep155.mp3",
+    "pubDate": "2026-12-27T22:00:00+00:00",
+    "source_rss": "https://crazy.capital/feed"
+  },
+  {
+    "eid": "0495_271075.mp3",
+    "title": "不是圣诞节歌单但是祝你暖暖 🌲",
+    "podcast": {
+      "title": "周末变奏 Key Change"
+    },
+    "enclosureUrl": "https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTEyOSwidCI6MX0.oi84m3NnwsHo3FJU45il59DeCNE/keychangefm/8201610495_271075.mp3",
+    "pubDate": "2026-12-27T16:39:55+00:00",
+    "source_rss": "https://keychange.xyz/episodes/feed.xml"
+  },
+  {
     "eid": "A5V2wUPyXfJ.m4a",
     "title": "第3246期:NYC Mayor says the Liang Jie Cai case is not a hate crime.",
     "podcast": {
@@ -20,26 +50,6 @@
     "source_rss": "https://feeds.npr.org/510289/podcast.xml"
   },
   {
-    "eid": "fqz4wUSVYnh.m4a",
-    "title": "S8 Vol.37 中科院祁楠&硅光概念验证平台杨丰赫：OCI标准来了，微环凭什么站上 C 位？",
-    "podcast": {
-      "title": "创业内幕 Startup Insider"
-    },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIDoPAnA_Afqz4wUSVYnh.m4a?channel=rss&album_id=20119986&track_id=1043844164&uid=103704303&jt=https://podcast.xmcdn.com/storages/2470-audiofreehighqps/61/C8/GKwRIDoPAnA_Afqz4wUSVYnh.m4a",
-    "pubDate": "2026-12-24T22:00:00+00:00",
-    "source_rss": "https://www.ximalaya.com/album/20119986.xml"
-  },
-  {
-    "eid": "c71c8fe&nocache",
-    "title": "Lights, Camera, Christmas!",
-    "podcast": {
-      "title": "This American Life"
-    },
-    "enclosureUrl": "https://npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/f5e6a4af-5a9e-4125-a988-d85eac71c8fe/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=f5e6a4af-5a9e-4125-a988-d85eac71c8fe&nocache",
-    "pubDate": "2026-12-23T00:00:00-05:00",
-    "source_rss": "https://www.thisamericanlife.org/podcast/rss.xml"
-  },
-  {
     "eid": "e6cd211b681.mp3",
     "title": "70 How are you？我真心地希望问一问你",
     "podcast": {
@@ -50,16 +60,6 @@
     "source_rss": "https://anchor.fm/s/81d05f80/podcast/rss"
   },
   {
-    "eid": "8597_034345.mp3",
-    "title": "波峰波谷，快乐痛苦",
-    "podcast": {
-      "title": "周末变奏 Key Change"
-    },
-    "enclosureUrl": "https://r.typlog.com/eyJzIjoxNDAxLCJlIjo4NzIzOCwidCI6MX0.r0IhWOR3X-sD2G78VYacFBAxINg/keychangefm/8202078597_034345.mp3",
-    "pubDate": "2026-12-22T10:45:18+00:00",
-    "source_rss": "https://keychange.xyz/episodes/feed.xml"
-  },
-  {
     "eid": "8bb7b894315.mp3",
     "title": "当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40",
     "podcast": {
@@ -68,16 +68,6 @@
     "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3",
     "pubDate": "2026-12-21T17:00:00+08:00",
     "source_rss": "https://feeds.fireside.fm/guiguzaozhidao/rss"
-  },
-  {
-    "eid": "QHqDMMR9EDA.m4a",
-    "title": "神专丨王菲《浮躁》：一切都好，只缺烦恼",
-    "podcast": {
-      "title": "Vibration 歪波音室"
-    },
-    "enclosureUrl": "https://tk.wavpub.com/WPTK_UZ2ZvQHqDMMR9EDA.m4a",
-    "pubDate": "2026-12-21T05:30:00+08:00",
-    "source_rss": "https://s2.proxy.wavpub.com/vibration.xml"
   },
   {
     "eid": "35074967be7.mp3",
@@ -100,26 +90,6 @@
     "source_rss": "https://podcast.latepost.com/rss"
   },
   {
-    "eid": "b8deffdd9a9.mp3",
-    "title": "【随机波动184】梁杰财之死",
-    "podcast": {
-      "title": "随机波动StochasticVolatility"
-    },
-    "enclosureUrl": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/f6e21cfc-5f41-4de2-9337-ab8deffdd9a9.mp3",
-    "pubDate": "2026-12-18T12:00:00+08:00",
-    "source_rss": "https://feeds.fireside.fm/stovol/rss"
-  },
-  {
-    "eid": "pital/ep154.mp3",
-    "title": "154 ✪ 城市商业新机遇",
-    "podcast": {
-      "title": "疯投圈"
-    },
-    "enclosureUrl": "https://rio.xyzcdn.net/crazycapital/ep154.mp3",
-    "pubDate": "2026-12-14T22:00:00+00:00",
-    "source_rss": "https://crazy.capital/feed"
-  },
-  {
     "eid": "hnuCgUL1ZAC.m4a",
     "title": "BYM 359｜播客的灵魂不是降噪",
     "podcast": {
@@ -138,16 +108,6 @@
     "enclosureUrl": "https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3",
     "pubDate": "2026-12-06T00:32:24+00:00",
     "source_rss": "https://feeds.acast.com/public/shows/618ae0957929510012e11e6a"
-  },
-  {
-    "eid": "lVfduAti0wT.m4a",
-    "title": "线索若隐若现：深入 Tim Cook 和 Nike 的商业连接",
-    "podcast": {
-      "title": "少数派播客 SSPAI Podcast"
-    },
-    "enclosureUrl": "https://tk.wavpub.com/WPTK_uY5Q8lVfduAti0wT.m4a",
-    "pubDate": "2026-06-16T11:09:31+08:00",
-    "source_rss": "https://sspai.typlog.io/episodes/feed.xml"
   },
   {
     "eid": "i15AARpYX8B.m4a",
@@ -180,6 +140,16 @@
     "source_rss": "https://feeds.fireside.fm/8090/rss"
   },
   {
+    "eid": "w-aacv2-48K.m4a",
+    "title": "BYM 职场50: 职场成功，不需要做什么惊天动地的事情【大结局】",
+    "podcast": {
+      "title": "BYM职场系列 | 50个真实的职场干货问答"
+    },
+    "enclosureUrl": "https://jt.ximalaya.com//CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a?channel=rss&album_id=23446672&track_id=420278002&uid=43720750&jt=https://podcast.xmcdn.com/storages/4df6-audiofreehighqps/44/40/CKwRIMAEihDpAJBsfQCy1Ihw-aacv2-48K.m4a",
+    "pubDate": "2021-05-31T02:45:34+00:00",
+    "source_rss": "https://www.ximalaya.com/album/23446672.xml"
+  },
+  {
     "eid": "o-aacv2-48K.m4a",
     "title": "00.美音磨耳朵28句（词汇简单）",
     "podcast": {
@@ -200,13 +170,23 @@
     "source_rss": "http://feeds.feedburner.com/ChinesePodcastSocietyAndCulture"
   },
   {
-    "eid": "y=172BB350-0090",
-    "title": "克里斯·格迪斯: 未来的赛车 -- 每公里150英里, 并且没有司机 | Chris Gerdes",
+    "eid": "y=172BB350-0086",
+    "title": "Robert Gupta:音乐是良药，音乐令人心智健全 | Robert Gupta",
     "podcast": {
-      "title": "TEDTalks 科技"
+      "title": "TEDTalks 音乐"
     },
-    "enclosureUrl": "https://download.ted.com/talks/ChrisGerdes_2012X-480p-zh-cn.mp4?apikey=172BB350-0090",
-    "pubDate": "2012-07-11T15:00:23+00:00",
-    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastTechnology.xml"
+    "enclosureUrl": "https://download.ted.com/talks/RobertGupta_2010U-480p-zh-cn.mp4?apikey=172BB350-0086",
+    "pubDate": "2010-03-26T08:54:00+00:00",
+    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastMusic.xml"
+  },
+  {
+    "eid": "y=172BB350-0088",
+    "title": "丹尼尔·卡纳曼：经验与记忆之谜 | Daniel Kahneman",
+    "podcast": {
+      "title": "TEDTalks 科学与医疗"
+    },
+    "enclosureUrl": "https://download.ted.com/talks/DanielKahneman_2010-480p-zh-cn.mp4?apikey=172BB350-0088",
+    "pubDate": "2010-03-01T09:05:00+00:00",
+    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastScienceAndMedicine.xml"
   }
 ]
