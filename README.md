@@ -1,7 +1,7 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-29 01:30  
+> 📅 **更新时间**: 2026-12-29 14:35  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
@@ -34,20 +34,7 @@
 
 ---
 
-### 3. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
-
-**播客**: 疯投圈
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep155.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 4. 225: Home Movies
+### 3. 225: Home Movies
 
 **播客**: This American Life
 
@@ -60,7 +47,7 @@
 
 ---
 
-### 5. 不是圣诞节歌单但是祝你暖暖 🌲
+### 4. 不是圣诞节歌单但是祝你暖暖 🌲
 
 **播客**: 周末变奏 Key Change
 
@@ -69,6 +56,19 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTEyOSwidCI6MX0.oi84m3NnwsHo3FJU45il59DeCNE/keychangefm/8201610495_271075.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 5. The most economic holiday movie (Classic)
+
+**播客**: Planet Money
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
