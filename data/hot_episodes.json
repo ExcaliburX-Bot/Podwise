@@ -20,6 +20,16 @@
     "source_rss": "https://s2.proxy.wavpub.com/vibration.xml"
   },
   {
+    "eid": "pital/ep155.mp3",
+    "title": "155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼",
+    "podcast": {
+      "title": "疯投圈"
+    },
+    "enclosureUrl": "https://rio.xyzcdn.net/crazycapital/ep155.mp3",
+    "pubDate": "2026-12-27T22:00:00+00:00",
+    "source_rss": "https://crazy.capital/feed"
+  },
+  {
     "eid": "1faa8c4&nocache",
     "title": "225: Home Movies",
     "podcast": {
@@ -40,16 +50,6 @@
     "source_rss": "https://keychange.xyz/episodes/feed.xml"
   },
   {
-    "eid": "6&size=23143720",
-    "title": "The most economic holiday movie (Classic)",
-    "podcast": {
-      "title": "Planet Money"
-    },
-    "enclosureUrl": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720",
-    "pubDate": "2026-12-25T21:00:00+00:00",
-    "source_rss": "https://feeds.npr.org/510289/podcast.xml"
-  },
-  {
     "eid": "fqz4wUSVYnh.m4a",
     "title": "S8 Vol.37 中科院祁楠&硅光概念验证平台杨丰赫：OCI标准来了，微环凭什么站上 C 位？",
     "podcast": {
@@ -68,16 +68,6 @@
     "enclosureUrl": "https://anchor.fm/s/81d05f80/podcast/play/131975402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F05484794-11cd-d58a-bd8b-ae6cd211b681.mp3",
     "pubDate": "2026-12-22T16:00:01+00:00",
     "source_rss": "https://anchor.fm/s/81d05f80/podcast/rss"
-  },
-  {
-    "eid": "Acg_AURLAXq.m4a",
-    "title": "Vol.366 冬日特辑：幸好还有这些东西可以喜欢",
-    "podcast": {
-      "title": "文化有限"
-    },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIDoO_ulSBAcg_AURLAXq.m4a?channel=rss&album_id=29887212&track_id=1042987975&uid=68693381&jt=https://podcast.xmcdn.com/storages/1c4e-audiofreehighqps/61/3C/GKwRIDoO_ulSBAcg_AURLAXq.m4a",
-    "pubDate": "2026-12-21T23:00:00+00:00",
-    "source_rss": "https://www.ximalaya.com/album/29887212.xml"
   },
   {
     "eid": "8bb7b894315.mp3",
@@ -130,6 +120,16 @@
     "source_rss": "https://www.ximalaya.com/album/74194808.xml"
   },
   {
+    "eid": "hnuCgUL1ZAC.m4a",
+    "title": "BYM 359｜播客的灵魂不是降噪",
+    "podcast": {
+      "title": "Blow Your Mind (BYM S02)"
+    },
+    "enclosureUrl": "https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a",
+    "pubDate": "2026-12-12T01:01:36+00:00",
+    "source_rss": "https://www.ximalaya.com/album/6990384.xml"
+  },
+  {
     "eid": "e689d/media.mp3",
     "title": "谁能成为鉴赏家：一部文化史",
     "podcast": {
@@ -138,16 +138,6 @@
     "enclosureUrl": "https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3",
     "pubDate": "2026-12-06T00:32:24+00:00",
     "source_rss": "https://feeds.acast.com/public/shows/618ae0957929510012e11e6a"
-  },
-  {
-    "eid": "i15AARpYX8B.m4a",
-    "title": "一位自由译者转型之路和她经历的AI未来",
-    "podcast": {
-      "title": "二维吾码"
-    },
-    "enclosureUrl": "https://jt.ximalaya.com//GKwRIJENYaQrAi15AARpYX8B.m4a?channel=rss&album_id=44299765&track_id=956278605&uid=273061034&jt=https://podcast.xmcdn.com/storages/ae64-audiofreehighqps/53/9C/GKwRIJENYaQrAi15AARpYX8B.m4a",
-    "pubDate": "2026-02-11T06:00:00+00:00",
-    "source_rss": "https://www.ximalaya.com/album/44299765.xml"
   },
   {
     "eid": "ZwgVQQePavV.m4a",
@@ -198,5 +188,25 @@
     "enclosureUrl": "https://download.ted.com/talks/ChrisGerdes_2012X-480p-zh-cn.mp4?apikey=172BB350-0090",
     "pubDate": "2012-07-11T15:00:23+00:00",
     "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastTechnology.xml"
+  },
+  {
+    "eid": "y=172BB350-0086",
+    "title": "Robert Gupta:音乐是良药，音乐令人心智健全 | Robert Gupta",
+    "podcast": {
+      "title": "TEDTalks 音乐"
+    },
+    "enclosureUrl": "https://download.ted.com/talks/RobertGupta_2010U-480p-zh-cn.mp4?apikey=172BB350-0086",
+    "pubDate": "2010-03-26T08:54:00+00:00",
+    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastMusic.xml"
+  },
+  {
+    "eid": "y=172BB350-0088",
+    "title": "丹尼尔·卡纳曼：经验与记忆之谜 | Daniel Kahneman",
+    "podcast": {
+      "title": "TEDTalks 科学与医疗"
+    },
+    "enclosureUrl": "https://download.ted.com/talks/DanielKahneman_2010-480p-zh-cn.mp4?apikey=172BB350-0088",
+    "pubDate": "2010-03-01T09:05:00+00:00",
+    "source_rss": "http://video.ted.com/distribution/rss/ChinesePodcastScienceAndMedicine.xml"
   }
 ]
