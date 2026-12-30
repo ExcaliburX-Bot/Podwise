@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-30 13:42:20
+> 📅 生成时间: 2026-12-30 23:17:21
 > 📊 总计: 10 个播客
 
 ---
@@ -19,15 +19,15 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3249期:Finger-licking good
+### 1. 徐之曈：鼓棒之下，用时间写一封逍遥家书
 
-**播客名称**: 英语每日一听 | 每天少于5分钟
+**播客名称**: 周末变奏 Key Change
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://jt.ximalaya.com//GKwRIJIO_Qz_ABEsvQUQZl8E.m4a?channel=rss&album_id=14812466&track_id=1042601619&uid=83949625&jt=https://podcast.xmcdn.com/storages/dd32-audiofreehighqps/E7/32/GKwRIJIO_Qz_ABEsvQUQZl8E.m4a
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTE3OCwidCI6MX0.jK5xRarDlnMkkelx6mAwB9N7lN8/keychangefm/8201378339_896453.mp3
 ```
 
 **导入状态**: ⬜ 待导入
@@ -39,22 +39,22 @@ https://jt.ximalaya.com//GKwRIJIO_Qz_ABEsvQUQZl8E.m4a?channel=rss&album_id=14812
 
 音频链接（点击复制）:
 ```
-https://jt.ximalaya.com//GKwRIJIO_Qz_ABEsvQUQZl8E.m4a?channel=rss&album_id=14812466&track_id=1042601619&uid=83949625&jt=https://podcast.xmcdn.com/storages/dd32-audiofreehighqps/E7/32/GKwRIJIO_Qz_ABEsvQUQZl8E.m4a
+https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTE3OCwidCI6MX0.jK5xRarDlnMkkelx6mAwB9N7lN8/keychangefm/8201378339_896453.mp3
 ```
 
 </details>
 
 ---
 
-### 2. 对话 INFTYLAB：一个「设计师团队」的产品哲学
+### 2. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
 
-**播客名称**: 少数派播客 SSPAI Podcast
+**播客名称**: 创业内幕 Startup Insider
 
 **简介**: 暂无简介
 
 **音频链接**:
 ```
-https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a
+https://jt.ximalaya.com//GKwRIW4PCi3xAaDjIgUVpYEk.m4a?channel=rss&album_id=20119986&track_id=1045680864&uid=103704303&jt=https://podcast.xmcdn.com/storages/b6e1-audiofreehighqps/0F/E3/GKwRIW4PCi3xAaDjIgUVpYEk.m4a
 ```
 
 **导入状态**: ⬜ 待导入
@@ -66,14 +66,122 @@ https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a
 
 音频链接（点击复制）:
 ```
-https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a
+https://jt.ximalaya.com//GKwRIW4PCi3xAaDjIgUVpYEk.m4a?channel=rss&album_id=20119986&track_id=1045680864&uid=103704303&jt=https://podcast.xmcdn.com/storages/b6e1-audiofreehighqps/0F/E3/GKwRIW4PCi3xAaDjIgUVpYEk.m4a
 ```
 
 </details>
 
 ---
 
-### 3. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
+### 3. 【随机波动185】一路向北，直到北极
+
+**播客名称**: 随机波动StochasticVolatility
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/fd568cd1-028f-4fc0-8cd3-e60e314ec718.mp3
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/fd568cd1-028f-4fc0-8cd3-e60e314ec718.mp3
+```
+
+</details>
+
+---
+
+### 4. The Rest of the Story, 2026
+
+**播客名称**: Planet Money
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9b152b4e-99d9-46ef-8c84-dd8b86d30917/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9b152b4e-99d9-46ef-8c84-dd8b86d30917&feed=hvWWWzRv&t=podcast&e=nx-s1-6095514&p=510289&d=2047&size=32757618
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9b152b4e-99d9-46ef-8c84-dd8b86d30917/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9b152b4e-99d9-46ef-8c84-dd8b86d30917&feed=hvWWWzRv&t=podcast&e=nx-s1-6095514&p=510289&d=2047&size=32757618
+```
+
+</details>
+
+---
+
+### 5. 一个人的医疗咨询公司：客户买的是行业经验，不是AI
+
+**播客名称**: AI炼金术
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIRwPCRGOAxfwugUVHl9g.m4a?channel=rss&album_id=74194808&track_id=1045374889&uid=28103699&jt=https://podcast.xmcdn.com/storages/92fe-audiofreehighqps/8B/F7/GKwRIRwPCRGOAxfwugUVHl9g.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIRwPCRGOAxfwugUVHl9g.m4a?channel=rss&album_id=74194808&track_id=1045374889&uid=28103699&jt=https://podcast.xmcdn.com/storages/92fe-audiofreehighqps/8B/F7/GKwRIRwPCRGOAxfwugUVHl9g.m4a
+```
+
+</details>
+
+---
+
+### 6. Vol.367 异类：天才为什么总是扎堆出现？
+
+**播客名称**: 文化有限
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIUEPA9zoA4rUAgUS04bN.m4a?channel=rss&album_id=29887212&track_id=1044196991&uid=68693381&jt=https://podcast.xmcdn.com/storages/f9ce-audiofreehighqps/AE/55/GKwRIUEPA9zoA4rUAgUS04bN.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIUEPA9zoA4rUAgUS04bN.m4a?channel=rss&album_id=29887212&track_id=1044196991&uid=68693381&jt=https://podcast.xmcdn.com/storages/f9ce-audiofreehighqps/AE/55/GKwRIUEPA9zoA4rUAgUS04bN.m4a
+```
+
+</details>
+
+---
+
+### 7. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
 
 **播客名称**: Vibration 歪波音室
 
@@ -100,7 +208,7 @@ https://tk.wavpub.com/WPTK_aqtGHh6I7G7Paq7n.m4a
 
 ---
 
-### 4. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
+### 8. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
 
 **播客名称**: 疯投圈
 
@@ -127,7 +235,7 @@ https://rio.xyzcdn.net/crazycapital/ep155.mp3
 
 ---
 
-### 5. 225: Home Movies
+### 9. 225: Home Movies
 
 **播客名称**: This American Life
 
@@ -154,61 +262,7 @@ https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audi
 
 ---
 
-### 6. 不是圣诞节歌单但是祝你暖暖 🌲
-
-**播客名称**: 周末变奏 Key Change
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTEyOSwidCI6MX0.oi84m3NnwsHo3FJU45il59DeCNE/keychangefm/8201610495_271075.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTEyOSwidCI6MX0.oi84m3NnwsHo3FJU45il59DeCNE/keychangefm/8201610495_271075.mp3
-```
-
-</details>
-
----
-
-### 7. S8 Vol.37 中科院祁楠&硅光概念验证平台杨丰赫：OCI标准来了，微环凭什么站上 C 位？
-
-**播客名称**: 创业内幕 Startup Insider
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://jt.ximalaya.com//GKwRIDoPAnA_Afqz4wUSVYnh.m4a?channel=rss&album_id=20119986&track_id=1043844164&uid=103704303&jt=https://podcast.xmcdn.com/storages/2470-audiofreehighqps/61/C8/GKwRIDoPAnA_Afqz4wUSVYnh.m4a
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://jt.ximalaya.com//GKwRIDoPAnA_Afqz4wUSVYnh.m4a?channel=rss&album_id=20119986&track_id=1043844164&uid=103704303&jt=https://podcast.xmcdn.com/storages/2470-audiofreehighqps/61/C8/GKwRIDoPAnA_Afqz4wUSVYnh.m4a
-```
-
-</details>
-
----
-
-### 8. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
+### 10. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
 
 **播客名称**: What's Next｜科技早知道
 
@@ -229,60 +283,6 @@ https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9e
 音频链接（点击复制）:
 ```
 https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3
-```
-
-</details>
-
----
-
-### 9. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
-
-**播客名称**: 硅谷101
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3
-```
-
-</details>
-
----
-
-### 10. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
-
-**播客名称**: 晚点聊 LateTalk
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3
 ```
 
 </details>
