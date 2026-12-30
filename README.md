@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-30 05:01  
+> 📅 **更新时间**: 2026-12-30 13:42  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 对话 INFTYLAB：一个「设计师团队」的产品哲学
+### 1. 第3249期:Finger-licking good
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIJIO_Qz_ABEsvQUQZl8E.m4a?channel=rss&album_id=14812466&track_id=1042601619&uid=83949625&jt=https://podcast.xmcdn.com/storages/dd32-audiofreehighqps/E7/32/GKwRIJIO_Qz_ABEsvQUQZl8E.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. 对话 INFTYLAB：一个「设计师团队」的产品哲学
 
 **播客**: 少数派播客 SSPAI Podcast
 
@@ -21,7 +34,7 @@
 
 ---
 
-### 2. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
+### 3. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
 
 **播客**: Vibration 歪波音室
 
@@ -34,7 +47,7 @@
 
 ---
 
-### 3. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
+### 4. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
 
 **播客**: 疯投圈
 
@@ -47,7 +60,7 @@
 
 ---
 
-### 4. 225: Home Movies
+### 5. 225: Home Movies
 
 **播客**: This American Life
 
@@ -60,7 +73,7 @@
 
 ---
 
-### 5. 不是圣诞节歌单但是祝你暖暖 🌲
+### 6. 不是圣诞节歌单但是祝你暖暖 🌲
 
 **播客**: 周末变奏 Key Change
 
@@ -69,19 +82,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTEyOSwidCI6MX0.oi84m3NnwsHo3FJU45il59DeCNE/keychangefm/8201610495_271075.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 6. The most economic holiday movie (Classic)
-
-**播客**: Planet Money
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
@@ -99,15 +99,15 @@
 
 ---
 
-### 8. 70 How are you？我真心地希望问一问你
+### 8. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
 
-**播客**: 放学以后After school
+**播客**: What's Next｜科技早知道
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://anchor.fm/s/81d05f80/podcast/play/131975402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F05484794-11cd-d58a-bd8b-ae6cd211b681.mp3)
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
