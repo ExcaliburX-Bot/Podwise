@@ -1,22 +1,22 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-31 13:55  
+> 📅 **更新时间**: 2026-12-31 23:11  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3250期:Trump will meet with the new Israeli Prime Minister.
+### 1. 72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？
 
-**播客**: 英语每日一听 | 每天少于5分钟
+**播客**: 扩博智聊 | 有AI味道的访谈节目
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO_RUeAAzCCwUQbeot.m4a?channel=rss&album_id=14812466&track_id=1042607439&uid=83949625&jt=https://podcast.xmcdn.com/storages/0206-audiofreehighqps/C0/2A/GKwRIRwO_RUeAAzCCwUQbeot.m4a)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAPClNMAgn17AUVuCnv.m4a?channel=rss&album_id=58531642&track_id=1045710129&uid=395843527&jt=https://podcast.xmcdn.com/storages/4170-audiofreehighqps/6B/1C/GKwRIMAPClNMAgn17AUVuCnv.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
@@ -60,20 +60,7 @@
 
 ---
 
-### 5. Vol.367 异类：天才为什么总是扎堆出现？
-
-**播客**: 文化有限
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEPA9zoA4rUAgUS04bN.m4a?channel=rss&album_id=29887212&track_id=1044196991&uid=68693381&jt=https://podcast.xmcdn.com/storages/f9ce-audiofreehighqps/AE/55/GKwRIUEPA9zoA4rUAgUS04bN.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 6. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
+### 5. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
 
 **播客**: Vibration 歪波音室
 
@@ -86,7 +73,7 @@
 
 ---
 
-### 7. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
+### 6. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
 
 **播客**: 疯投圈
 
@@ -99,33 +86,7 @@
 
 ---
 
-### 8. 225: Home Movies
-
-**播客**: This American Life
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. 70 How are you？我真心地希望问一问你
-
-**播客**: 放学以后After school
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://anchor.fm/s/81d05f80/podcast/play/131975402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F05484794-11cd-d58a-bd8b-ae6cd211b681.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
+### 7. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
 
 **播客**: What's Next｜科技早知道
 
@@ -134,6 +95,45 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 8. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+
+**播客**: 硅谷101
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 9. BYM 359｜播客的灵魂不是降噪
+
+**播客**: Blow Your Mind (BYM S02)
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 10. 谁能成为鉴赏家：一部文化史
+
+**播客**: 艺术有读
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
