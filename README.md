@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-30 23:17  
+> 📅 **更新时间**: 2026-12-31 05:05  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 徐之曈：鼓棒之下，用时间写一封逍遥家书
+### 1. 第3250期:Trump will meet with the new Israeli Prime Minister.
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO_RUeAAzCCwUQbeot.m4a?channel=rss&album_id=14812466&track_id=1042607439&uid=83949625&jt=https://podcast.xmcdn.com/storages/0206-audiofreehighqps/C0/2A/GKwRIRwO_RUeAAzCCwUQbeot.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. 徐之曈：鼓棒之下，用时间写一封逍遥家书
 
 **播客**: 周末变奏 Key Change
 
@@ -21,7 +34,7 @@
 
 ---
 
-### 2. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
+### 3. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
 
 **播客**: 创业内幕 Startup Insider
 
@@ -34,7 +47,7 @@
 
 ---
 
-### 3. 【随机波动185】一路向北，直到北极
+### 4. 【随机波动185】一路向北，直到北极
 
 **播客**: 随机波动StochasticVolatility
 
@@ -47,7 +60,7 @@
 
 ---
 
-### 4. The Rest of the Story, 2026
+### 5. The Rest of the Story, 2026
 
 **播客**: Planet Money
 
@@ -60,7 +73,7 @@
 
 ---
 
-### 5. 一个人的医疗咨询公司：客户买的是行业经验，不是AI
+### 6. 一个人的医疗咨询公司：客户买的是行业经验，不是AI
 
 **播客**: AI炼金术
 
@@ -73,7 +86,7 @@
 
 ---
 
-### 6. Vol.367 异类：天才为什么总是扎堆出现？
+### 7. Vol.367 异类：天才为什么总是扎堆出现？
 
 **播客**: 文化有限
 
@@ -86,7 +99,20 @@
 
 ---
 
-### 7. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
+### 8. 对话 INFTYLAB：一个「设计师团队」的产品哲学
+
+**播客**: 少数派播客 SSPAI Podcast
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 9. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
 
 **播客**: Vibration 歪波音室
 
@@ -99,7 +125,7 @@
 
 ---
 
-### 8. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
+### 10. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
 
 **播客**: 疯投圈
 
@@ -108,32 +134,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep155.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. 225: Home Movies
-
-**播客**: This American Life
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
-
-**播客**: What's Next｜科技早知道
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---

@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2026-12-30 23:17:21
+> 📅 生成时间: 2026-12-31 05:05:35
 > 📊 总计: 10 个播客
 
 ---
@@ -19,7 +19,34 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 徐之曈：鼓棒之下，用时间写一封逍遥家书
+### 1. 第3250期:Trump will meet with the new Israeli Prime Minister.
+
+**播客名称**: 英语每日一听 | 每天少于5分钟
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIRwO_RUeAAzCCwUQbeot.m4a?channel=rss&album_id=14812466&track_id=1042607439&uid=83949625&jt=https://podcast.xmcdn.com/storages/0206-audiofreehighqps/C0/2A/GKwRIRwO_RUeAAzCCwUQbeot.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIRwO_RUeAAzCCwUQbeot.m4a?channel=rss&album_id=14812466&track_id=1042607439&uid=83949625&jt=https://podcast.xmcdn.com/storages/0206-audiofreehighqps/C0/2A/GKwRIRwO_RUeAAzCCwUQbeot.m4a
+```
+
+</details>
+
+---
+
+### 2. 徐之曈：鼓棒之下，用时间写一封逍遥家书
 
 **播客名称**: 周末变奏 Key Change
 
@@ -46,7 +73,7 @@ https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTE3OCwidCI6MX0.jK5xRarDlnMkkelx6mAwB9N
 
 ---
 
-### 2. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
+### 3. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
 
 **播客名称**: 创业内幕 Startup Insider
 
@@ -73,7 +100,7 @@ https://jt.ximalaya.com//GKwRIW4PCi3xAaDjIgUVpYEk.m4a?channel=rss&album_id=20119
 
 ---
 
-### 3. 【随机波动185】一路向北，直到北极
+### 4. 【随机波动185】一路向北，直到北极
 
 **播客名称**: 随机波动StochasticVolatility
 
@@ -100,7 +127,7 @@ https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/fd56
 
 ---
 
-### 4. The Rest of the Story, 2026
+### 5. The Rest of the Story, 2026
 
 **播客名称**: Planet Money
 
@@ -127,7 +154,7 @@ https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.po
 
 ---
 
-### 5. 一个人的医疗咨询公司：客户买的是行业经验，不是AI
+### 6. 一个人的医疗咨询公司：客户买的是行业经验，不是AI
 
 **播客名称**: AI炼金术
 
@@ -154,7 +181,7 @@ https://jt.ximalaya.com//GKwRIRwPCRGOAxfwugUVHl9g.m4a?channel=rss&album_id=74194
 
 ---
 
-### 6. Vol.367 异类：天才为什么总是扎堆出现？
+### 7. Vol.367 异类：天才为什么总是扎堆出现？
 
 **播客名称**: 文化有限
 
@@ -181,7 +208,34 @@ https://jt.ximalaya.com//GKwRIUEPA9zoA4rUAgUS04bN.m4a?channel=rss&album_id=29887
 
 ---
 
-### 7. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
+### 8. 对话 INFTYLAB：一个「设计师团队」的产品哲学
+
+**播客名称**: 少数派播客 SSPAI Podcast
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a
+```
+
+</details>
+
+---
+
+### 9. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
 
 **播客名称**: Vibration 歪波音室
 
@@ -208,7 +262,7 @@ https://tk.wavpub.com/WPTK_aqtGHh6I7G7Paq7n.m4a
 
 ---
 
-### 8. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
+### 10. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
 
 **播客名称**: 疯投圈
 
@@ -229,60 +283,6 @@ https://rio.xyzcdn.net/crazycapital/ep155.mp3
 音频链接（点击复制）:
 ```
 https://rio.xyzcdn.net/crazycapital/ep155.mp3
-```
-
-</details>
-
----
-
-### 9. 225: Home Movies
-
-**播客名称**: This American Life
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache
-```
-
-</details>
-
----
-
-### 10. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
-
-**播客名称**: What's Next｜科技早知道
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3
 ```
 
 </details>
