@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2026-12-31 23:11  
+> 📅 **更新时间**: 2027-01-01 05:29  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？
+### 1. 第3251期:New Year's resolutions that last
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwPA4-sABI8ZAUSt918.m4a?channel=rss&album_id=14812466&track_id=1044120341&uid=83949625&jt=https://podcast.xmcdn.com/storages/940d-audiofreehighqps/47/70/GKwRIRwPA4-sABI8ZAUSt918.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. 72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？
 
 **播客**: 扩博智聊 | 有AI味道的访谈节目
 
@@ -21,7 +34,20 @@
 
 ---
 
-### 2. 徐之曈：鼓棒之下，用时间写一封逍遥家书
+### 3. 2026AI年终唠嗑：AI更强了，我们也更忙了
+
+**播客**: AI炼金术
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAPC6XeAtNDYwUWTeFH.m4a?channel=rss&album_id=74194808&track_id=1046111790&uid=28103699&jt=https://podcast.xmcdn.com/storages/ec57-audiofreehighqps/A2/E6/GKwRIMAPC6XeAtNDYwUWTeFH.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 4. 徐之曈：鼓棒之下，用时间写一封逍遥家书
 
 **播客**: 周末变奏 Key Change
 
@@ -34,7 +60,20 @@
 
 ---
 
-### 3. 【随机波动185】一路向北，直到北极
+### 5. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
+
+**播客**: 创业内幕 Startup Insider
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIW4PCi3xAaDjIgUVpYEk.m4a?channel=rss&album_id=20119986&track_id=1045680864&uid=103704303&jt=https://podcast.xmcdn.com/storages/b6e1-audiofreehighqps/0F/E3/GKwRIW4PCi3xAaDjIgUVpYEk.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 6. 【随机波动185】一路向北，直到北极
 
 **播客**: 随机波动StochasticVolatility
 
@@ -47,7 +86,7 @@
 
 ---
 
-### 4. The Rest of the Story, 2026
+### 7. The Rest of the Story, 2026
 
 **播客**: Planet Money
 
@@ -60,7 +99,20 @@
 
 ---
 
-### 5. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
+### 8. 对话 INFTYLAB：一个「设计师团队」的产品哲学
+
+**播客**: 少数派播客 SSPAI Podcast
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 9. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
 
 **播客**: Vibration 歪波音室
 
@@ -73,7 +125,7 @@
 
 ---
 
-### 6. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
+### 10. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
 
 **播客**: 疯投圈
 
@@ -82,58 +134,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://rio.xyzcdn.net/crazycapital/ep155.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
-
-**播客**: What's Next｜科技早知道
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 8. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
-
-**播客**: 硅谷101
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 9. BYM 359｜播客的灵魂不是降噪
-
-**播客**: Blow Your Mind (BYM S02)
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 10. 谁能成为鉴赏家：一部文化史
-
-**播客**: 艺术有读
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---

@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-31T23:11:03.413605",
+  "generated_at": "2027-01-01T05:29:41.976889",
   "total_count": 10,
   "episodes": [
     {
       "rank": 1,
+      "title": "第3251期:New Year's resolutions that last",
+      "podcast": "英语每日一听 | 每天少于5分钟",
+      "audio_url": "https://jt.ximalaya.com//GKwRIRwPA4-sABI8ZAUSt918.m4a?channel=rss&album_id=14812466&track_id=1044120341&uid=83949625&jt=https://podcast.xmcdn.com/storages/940d-audiofreehighqps/47/70/GKwRIRwPA4-sABI8ZAUSt918.m4a",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 2,
       "title": "72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？",
       "podcast": "扩博智聊 | 有AI味道的访谈节目",
       "audio_url": "https://jt.ximalaya.com//GKwRIMAPClNMAgn17AUVuCnv.m4a?channel=rss&album_id=58531642&track_id=1045710129&uid=395843527&jt=https://podcast.xmcdn.com/storages/4170-audiofreehighqps/6B/1C/GKwRIMAPClNMAgn17AUVuCnv.m4a",
@@ -13,7 +23,17 @@
       "notes": ""
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "2026AI年终唠嗑：AI更强了，我们也更忙了",
+      "podcast": "AI炼金术",
+      "audio_url": "https://jt.ximalaya.com//GKwRIMAPC6XeAtNDYwUWTeFH.m4a?channel=rss&album_id=74194808&track_id=1046111790&uid=28103699&jt=https://podcast.xmcdn.com/storages/ec57-audiofreehighqps/A2/E6/GKwRIMAPC6XeAtNDYwUWTeFH.m4a",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 4,
       "title": "徐之曈：鼓棒之下，用时间写一封逍遥家书",
       "podcast": "周末变奏 Key Change",
       "audio_url": "https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTE3OCwidCI6MX0.jK5xRarDlnMkkelx6mAwB9N7lN8/keychangefm/8201378339_896453.mp3",
@@ -23,7 +43,17 @@
       "notes": ""
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "title": "S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？",
+      "podcast": "创业内幕 Startup Insider",
+      "audio_url": "https://jt.ximalaya.com//GKwRIW4PCi3xAaDjIgUVpYEk.m4a?channel=rss&album_id=20119986&track_id=1045680864&uid=103704303&jt=https://podcast.xmcdn.com/storages/b6e1-audiofreehighqps/0F/E3/GKwRIW4PCi3xAaDjIgUVpYEk.m4a",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 6,
       "title": "【随机波动185】一路向北，直到北极",
       "podcast": "随机波动StochasticVolatility",
       "audio_url": "https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/fd568cd1-028f-4fc0-8cd3-e60e314ec718.mp3",
@@ -33,7 +63,7 @@
       "notes": ""
     },
     {
-      "rank": 4,
+      "rank": 7,
       "title": "The Rest of the Story, 2026",
       "podcast": "Planet Money",
       "audio_url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9b152b4e-99d9-46ef-8c84-dd8b86d30917/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9b152b4e-99d9-46ef-8c84-dd8b86d30917&feed=hvWWWzRv&t=podcast&e=nx-s1-6095514&p=510289&d=2047&size=32757618",
@@ -43,7 +73,17 @@
       "notes": ""
     },
     {
-      "rank": 5,
+      "rank": 8,
+      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+      "podcast": "少数派播客 SSPAI Podcast",
+      "audio_url": "https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a",
+      "xiaoyuzhou_url": "",
+      "imported": false,
+      "podwise_url": "",
+      "notes": ""
+    },
+    {
+      "rank": 9,
       "title": "12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！",
       "podcast": "Vibration 歪波音室",
       "audio_url": "https://tk.wavpub.com/WPTK_aqtGHh6I7G7Paq7n.m4a",
@@ -53,50 +93,10 @@
       "notes": ""
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼",
       "podcast": "疯投圈",
       "audio_url": "https://rio.xyzcdn.net/crazycapital/ep155.mp3",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 7,
-      "title": "当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40",
-      "podcast": "What's Next｜科技早知道",
-      "audio_url": "https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 8,
-      "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
-      "podcast": "硅谷101",
-      "audio_url": "https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 9,
-      "title": "BYM 359｜播客的灵魂不是降噪",
-      "podcast": "Blow Your Mind (BYM S02)",
-      "audio_url": "https://jt.ximalaya.com//GKwRIRwO8mCTAhnuCgUL1ZAC.m4a?channel=rss&album_id=6990384&track_id=1040492486&uid=43720750&jt=https://podcast.xmcdn.com/storages/8c4a-audiofreehighqps/C4/69/GKwRIRwO8mCTAhnuCgUL1ZAC.m4a",
-      "xiaoyuzhou_url": "",
-      "imported": false,
-      "podwise_url": "",
-      "notes": ""
-    },
-    {
-      "rank": 10,
-      "title": "谁能成为鉴赏家：一部文化史",
-      "podcast": "艺术有读",
-      "audio_url": "https://sphinx.acast.com/p/open/s/618ae0957929510012e11e6a/e/6b14aca51f77d4a3157e689d/media.mp3",
       "xiaoyuzhou_url": "",
       "imported": false,
       "podwise_url": "",
