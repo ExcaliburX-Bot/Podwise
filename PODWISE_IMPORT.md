@@ -1,6 +1,6 @@
 # 🎙️ Podwise 导入清单
 
-> 📅 生成时间: 2027-01-01 14:31:49
+> 📅 生成时间: 2027-01-01 23:16:23
 > 📊 总计: 10 个播客
 
 ---
@@ -19,7 +19,34 @@
 
 ## 🎯 Top 10 热门播客
 
-### 1. 72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？
+### 1. 第3251期:New Year's resolutions that last
+
+**播客名称**: 英语每日一听 | 每天少于5分钟
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://jt.ximalaya.com//GKwRIRwPA4-sABI8ZAUSt918.m4a?channel=rss&album_id=14812466&track_id=1044120341&uid=83949625&jt=https://podcast.xmcdn.com/storages/940d-audiofreehighqps/47/70/GKwRIRwPA4-sABI8ZAUSt918.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://jt.ximalaya.com//GKwRIRwPA4-sABI8ZAUSt918.m4a?channel=rss&album_id=14812466&track_id=1044120341&uid=83949625&jt=https://podcast.xmcdn.com/storages/940d-audiofreehighqps/47/70/GKwRIRwPA4-sABI8ZAUSt918.m4a
+```
+
+</details>
+
+---
+
+### 2. 72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？
 
 **播客名称**: 扩博智聊 | 有AI味道的访谈节目
 
@@ -46,7 +73,7 @@ https://jt.ximalaya.com//GKwRIMAPClNMAgn17AUVuCnv.m4a?channel=rss&album_id=58531
 
 ---
 
-### 2. 2026AI年终唠嗑：AI更强了，我们也更忙了
+### 3. 2026AI年终唠嗑：AI更强了，我们也更忙了
 
 **播客名称**: AI炼金术
 
@@ -73,7 +100,7 @@ https://jt.ximalaya.com//GKwRIMAPC6XeAtNDYwUWTeFH.m4a?channel=rss&album_id=74194
 
 ---
 
-### 3. 徐之曈：鼓棒之下，用时间写一封逍遥家书
+### 4. 徐之曈：鼓棒之下，用时间写一封逍遥家书
 
 **播客名称**: 周末变奏 Key Change
 
@@ -100,7 +127,7 @@ https://r.typlog.com/eyJzIjoxNDAxLCJlIjo5MTE3OCwidCI6MX0.jK5xRarDlnMkkelx6mAwB9N
 
 ---
 
-### 4. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
+### 5. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
 
 **播客名称**: 创业内幕 Startup Insider
 
@@ -127,61 +154,7 @@ https://jt.ximalaya.com//GKwRIW4PCi3xAaDjIgUVpYEk.m4a?channel=rss&album_id=20119
 
 ---
 
-### 5. 【随机波动185】一路向北，直到北极
-
-**播客名称**: 随机波动StochasticVolatility
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/fd568cd1-028f-4fc0-8cd3-e60e314ec718.mp3
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/fd568cd1-028f-4fc0-8cd3-e60e314ec718.mp3
-```
-
-</details>
-
----
-
-### 6. The Rest of the Story, 2026
-
-**播客名称**: Planet Money
-
-**简介**: 暂无简介
-
-**音频链接**:
-```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9b152b4e-99d9-46ef-8c84-dd8b86d30917/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9b152b4e-99d9-46ef-8c84-dd8b86d30917&feed=hvWWWzRv&t=podcast&e=nx-s1-6095514&p=510289&d=2047&size=32757618
-```
-
-**导入状态**: ⬜ 待导入
-
-**Podwise 链接**: _导入后填写_
-
-<details>
-<summary>📋 快速复制</summary>
-
-音频链接（点击复制）:
-```
-https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9b152b4e-99d9-46ef-8c84-dd8b86d30917/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9b152b4e-99d9-46ef-8c84-dd8b86d30917&feed=hvWWWzRv&t=podcast&e=nx-s1-6095514&p=510289&d=2047&size=32757618
-```
-
-</details>
-
----
-
-### 7. Vol.367 异类：天才为什么总是扎堆出现？
+### 6. Vol.367 异类：天才为什么总是扎堆出现？
 
 **播客名称**: 文化有限
 
@@ -202,6 +175,33 @@ https://jt.ximalaya.com//GKwRIUEPA9zoA4rUAgUS04bN.m4a?channel=rss&album_id=29887
 音频链接（点击复制）:
 ```
 https://jt.ximalaya.com//GKwRIUEPA9zoA4rUAgUS04bN.m4a?channel=rss&album_id=29887212&track_id=1044196991&uid=68693381&jt=https://podcast.xmcdn.com/storages/f9ce-audiofreehighqps/AE/55/GKwRIUEPA9zoA4rUAgUS04bN.m4a
+```
+
+</details>
+
+---
+
+### 7. 对话 INFTYLAB：一个「设计师团队」的产品哲学
+
+**播客名称**: 少数派播客 SSPAI Podcast
+
+**简介**: 暂无简介
+
+**音频链接**:
+```
+https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a
+```
+
+**导入状态**: ⬜ 待导入
+
+**Podwise 链接**: _导入后填写_
+
+<details>
+<summary>📋 快速复制</summary>
+
+音频链接（点击复制）:
+```
+https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a
 ```
 
 </details>

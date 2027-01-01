@@ -1,14 +1,27 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2027-01-01 14:31  
+> 📅 **更新时间**: 2027-01-01 23:16  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？
+### 1. 第3251期:New Year's resolutions that last
+
+**播客**: 英语每日一听 | 每天少于5分钟
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwPA4-sABI8ZAUSt918.m4a?channel=rss&album_id=14812466&track_id=1044120341&uid=83949625&jt=https://podcast.xmcdn.com/storages/940d-audiofreehighqps/47/70/GKwRIRwPA4-sABI8ZAUSt918.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 2. 72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？
 
 **播客**: 扩博智聊 | 有AI味道的访谈节目
 
@@ -21,7 +34,7 @@
 
 ---
 
-### 2. 2026AI年终唠嗑：AI更强了，我们也更忙了
+### 3. 2026AI年终唠嗑：AI更强了，我们也更忙了
 
 **播客**: AI炼金术
 
@@ -34,7 +47,7 @@
 
 ---
 
-### 3. 徐之曈：鼓棒之下，用时间写一封逍遥家书
+### 4. 徐之曈：鼓棒之下，用时间写一封逍遥家书
 
 **播客**: 周末变奏 Key Change
 
@@ -47,7 +60,7 @@
 
 ---
 
-### 4. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
+### 5. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
 
 **播客**: 创业内幕 Startup Insider
 
@@ -60,33 +73,7 @@
 
 ---
 
-### 5. 【随机波动185】一路向北，直到北极
-
-**播客**: 随机波动StochasticVolatility
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/a05075d5-4f3a-45ac-afff-580f795c5d77/fd568cd1-028f-4fc0-8cd3-e60e314ec718.mp3)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 6. The Rest of the Story, 2026
-
-**播客**: Planet Money
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9b152b4e-99d9-46ef-8c84-dd8b86d30917/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9b152b4e-99d9-46ef-8c84-dd8b86d30917&feed=hvWWWzRv&t=podcast&e=nx-s1-6095514&p=510289&d=2047&size=32757618)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. Vol.367 异类：天才为什么总是扎堆出现？
+### 6. Vol.367 异类：天才为什么总是扎堆出现？
 
 **播客**: 文化有限
 
@@ -95,6 +82,19 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEPA9zoA4rUAgUS04bN.m4a?channel=rss&album_id=29887212&track_id=1044196991&uid=68693381&jt=https://podcast.xmcdn.com/storages/f9ce-audiofreehighqps/AE/55/GKwRIUEPA9zoA4rUAgUS04bN.m4a)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 7. 对话 INFTYLAB：一个「设计师团队」的产品哲学
+
+**播客**: 少数派播客 SSPAI Podcast
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
