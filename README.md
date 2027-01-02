@@ -1,14 +1,14 @@
 # 🎙️ 小宇宙播客热榜 - AI 智能分析版
 
 > 🤖 **AI 分析**: [Podwise](https://podwise.ai)  
-> 📅 **更新时间**: 2027-01-01 23:16  
+> 📅 **更新时间**: 2027-01-02 04:56  
 > 📊 **分析进度**: 0/10 已完成
 
 ---
 
 ## 🎯 Top 10 热门播客
 
-### 1. 第3251期:New Year's resolutions that last
+### 1. 第3252期:Has AI ruined customer service?
 
 **播客**: 英语每日一听 | 每天少于5分钟
 
@@ -16,12 +16,25 @@
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIRwPA4-sABI8ZAUSt918.m4a?channel=rss&album_id=14812466&track_id=1044120341&uid=83949625&jt=https://podcast.xmcdn.com/storages/940d-audiofreehighqps/47/70/GKwRIRwPA4-sABI8ZAUSt918.m4a)
+- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIDoPA5LYABWgPAUSuSP8.m4a?channel=rss&album_id=14812466&track_id=1044123530&uid=83949625&jt=https://podcast.xmcdn.com/storages/8cf5-audiofreehighqps/F6/79/GKwRIDoPA5LYABWgPAUSuSP8.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
 
-### 2. 72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？
+### 2. AI is killing the web. What’s coming next?
+
+**播客**: Planet Money
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/16280609-9661-4b29-8092-463fb2fb89d9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=16280609-9661-4b29-8092-463fb2fb89d9&feed=hvWWWzRv&t=podcast&e=nx-s1-6082857&p=510289&d=1594&size=25510623)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 3. 72. AI x 超级个体 | 不会写代码，怎么让一群AI帮自己做产品？
 
 **播客**: 扩博智聊 | 有AI味道的访谈节目
 
@@ -30,19 +43,6 @@
 **链接**:
 - 🎧 [小宇宙收听]()
 - 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAPClNMAgn17AUVuCnv.m4a?channel=rss&album_id=58531642&track_id=1045710129&uid=395843527&jt=https://podcast.xmcdn.com/storages/4170-audiofreehighqps/6B/1C/GKwRIMAPClNMAgn17AUVuCnv.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 3. 2026AI年终唠嗑：AI更强了，我们也更忙了
-
-**播客**: AI炼金术
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIMAPC6XeAtNDYwUWTeFH.m4a?channel=rss&album_id=74194808&track_id=1046111790&uid=28103699&jt=https://podcast.xmcdn.com/storages/ec57-audiofreehighqps/A2/E6/GKwRIMAPC6XeAtNDYwUWTeFH.m4a)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
@@ -60,46 +60,7 @@
 
 ---
 
-### 5. S8 Vol.38 重磅收官｜张晓东：AI七十年，人类还是科学进步的唯一主角吗？
-
-**播客**: 创业内幕 Startup Insider
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIW4PCi3xAaDjIgUVpYEk.m4a?channel=rss&album_id=20119986&track_id=1045680864&uid=103704303&jt=https://podcast.xmcdn.com/storages/b6e1-audiofreehighqps/0F/E3/GKwRIW4PCi3xAaDjIgUVpYEk.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 6. Vol.367 异类：天才为什么总是扎堆出现？
-
-**播客**: 文化有限
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://jt.ximalaya.com//GKwRIUEPA9zoA4rUAgUS04bN.m4a?channel=rss&album_id=29887212&track_id=1044196991&uid=68693381&jt=https://podcast.xmcdn.com/storages/f9ce-audiofreehighqps/AE/55/GKwRIUEPA9zoA4rUAgUS04bN.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 7. 对话 INFTYLAB：一个「设计师团队」的产品哲学
-
-**播客**: 少数派播客 SSPAI Podcast
-
-**状态**: ⏳ 等待导入
-
-**链接**:
-- 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://tk.wavpub.com/WPTK_pKVri9vtqDX2ap0C.m4a)
-- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
-
----
-
-### 8. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
+### 5. 12月新歌推荐丨A-LIN、徐佳莹、Loco、TAEYEON…💥年末爆發！
 
 **播客**: Vibration 歪波音室
 
@@ -112,7 +73,7 @@
 
 ---
 
-### 9. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
+### 6. 155 ✪ 小天才小圈层年入百亿、泡泡玛特破圈徒增烦恼
 
 **播客**: 疯投圈
 
@@ -125,15 +86,54 @@
 
 ---
 
-### 10. 225: Home Movies
+### 7. 70 How are you？我真心地希望问一问你
 
-**播客**: This American Life
+**播客**: 放学以后After school
 
 **状态**: ⏳ 等待导入
 
 **链接**:
 - 🎧 [小宇宙收听]()
-- 🎵 [音频文件](https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/4faa0da8-0991-40ba-a1cb-e07c41faa8c4/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=4faa0da8-0991-40ba-a1cb-e07c41faa8c4&nocache)
+- 🎵 [音频文件](https://anchor.fm/s/81d05f80/podcast/play/131975402/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F05484794-11cd-d58a-bd8b-ae6cd211b681.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 8. 当物流和 AI 拉平出海门槛，中国卖家最后拼什么？| S10E40
+
+**播客**: What's Next｜科技早知道
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/4931937e-0184-4c61-a658-6b03c254754d/be9eeab7-577f-4e09-ace0-f8bb7b894315.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 9. E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型
+
+**播客**: 硅谷101
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/f0f20376-8faf-4940-b920-84af6c734e2d/828bcc52-5523-4473-81b9-b35074967be7.mp3)
+- 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
+
+---
+
+### 10. 193: 对话妙动杨硕：机器人工程师也可以很浪漫
+
+**播客**: 晚点聊 LateTalk
+
+**状态**: ⏳ 等待导入
+
+**链接**:
+- 🎧 [小宇宙收听]()
+- 🎵 [音频文件](https://aphid.fireside.fm/d/1437767933/19a49f52-28ee-4e25-b8e9-4f0ee70917e0/4dc7b362-ca94-4be5-92ac-1ee3ce2659ca.mp3)
 - 📥 [去 Podwise 导入](https://podwise.ai) (复制音频链接)
 
 ---
